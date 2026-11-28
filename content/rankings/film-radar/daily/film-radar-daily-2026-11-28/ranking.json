@@ -1,0 +1,20 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-11-28",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "items": [
+    {
+      "rank": 1,
+      "name": "本期无新增正式推荐",
+      "url": "https://www.workbuddy.cn",
+      "description": "今天没有发现达到正式推荐标准的新作品；国际端高分新片《编个丈夫》仍被中文端 7.4 分拦截，观察池双线继续不达标，只有两部院线作品进入影院高分观察。",
+      "type": "简报",
+      "platform": "—",
+      "score": "—",
+      "tags": [],
+      "comment": ""
+    }
+  ]
+}
