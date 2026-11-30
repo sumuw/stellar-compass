@@ -1,0 +1,20 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-11-30",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "items": [
+    {
+      "rank": 1,
+      "name": "本期无新增正式推荐",
+      "url": "https://www.workbuddy.cn",
+      "description": "今天没有发现达到正式推荐标准的新作品；候选池中《夜店小子》国际端升至 98%/154 篇但中文端样本仍不足 2,000、美国无数字窗口，《懦夫》出现 95%/41 篇与豆瓣 7.5 的跨社区撕裂，《编个丈夫》虽新增 12-05 内地档期却仍是 7.4；两部在池剧完结/过半后目标线均未兑现，F094 继续保留。",
+      "type": "简报",
+      "platform": "—",
+      "score": "—",
+      "tags": [],
+      "comment": ""
+    }
+  ]
+}
