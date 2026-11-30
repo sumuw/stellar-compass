@@ -1,0 +1,281 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-11-30",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 30007,
+      "delta": "1,514 stars today",
+      "tags": [
+        "Claude Code",
+        "Agent Skills",
+        "漏洞挖掘",
+        "红队",
+        "安全审计"
+      ],
+      "comment": "把 85 项技能、16 条斜杠命令与 681 份公开漏洞报告模式打包成 Claude Code 技能集，覆盖 24 类核心漏洞及企业身份与基础设施攻击矩阵。11-30 当天仍在推送，日增 1,514 星居全榜第一，反映 AI 辅助安全审计的强需求。"
+    },
+    {
+      "rank": 2,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 330684,
+      "delta": "910 stars today",
+      "tags": [
+        "Agent Skills",
+        "开发方法论",
+        "Shell",
+        "工程纪律",
+        "开源框架"
+      ],
+      "comment": "把头脑风暴、写计划、TDD、验证与代码审查固化为可复用的智能体开发流程，总星已达 33 万仍日增 910。方法论类技能包持续吸粉，最近推送在 11-28，增量并非由当天发版驱动。"
+    },
+    {
+      "rank": 3,
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 68747,
+      "delta": "724 stars today",
+      "tags": [
+        "Agent Native",
+        "CLI",
+        "自动化",
+        "Python",
+        "工具链"
+      ],
+      "comment": "主张把任意软件改造成智能体原生 CLI，并通过 CLI-Hub 集中分发。最近推送停在 11-20，但日增 724 仍排第三，属持续发酵型项目而非当天事件驱动。"
+    },
+    {
+      "rank": 4,
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 73627,
+      "delta": "683 stars today",
+      "tags": [
+        "LLM",
+        "大模型训练",
+        "教学",
+        "Python",
+        "开源模型"
+      ],
+      "comment": "主打两小时从零训练 64M 参数模型，是中文社区门槛最低的 LLM 实操教程之一。日增 683，说明可亲手跑通的小模型训练路径仍有稳定吸引力。"
+    },
+    {
+      "rank": 5,
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 20599,
+      "delta": "249 stars today",
+      "tags": [
+        "Cursor",
+        "插件生态",
+        "TypeScript",
+        "IDE",
+        "开发工具"
+      ],
+      "comment": "Cursor 官方插件规范与官方插件集合，11-30 当天仍有提交。日增 249 排名靠后，但作为编辑器生态标准化的基础仓库，关注增长偏稳态。"
+    },
+    {
+      "rank": 6,
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 213677,
+      "delta": "796 stars today",
+      "tags": [
+        "数据采集",
+        "Agent",
+        "API",
+        "TypeScript",
+        "RAG"
+      ],
+      "comment": "通过单一 API 提供搜索、抓取与 550 多家数据源接入，定位为智能体的知识基础设施。日增 796 为全榜增量第三，只排第 6，排序与增量明显脱钩。"
+    },
+    {
+      "rank": 7,
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 34000,
+      "delta": "145 stars today",
+      "tags": [
+        "Web服务器",
+        "反向代理",
+        "C",
+        "基础设施",
+        "开源"
+      ],
+      "comment": "NGINX 开源主仓库，日增 145、总星 3.4 万，属长期稳定关注度。本期无新事件，上榜更多是基础软件的长尾回流。"
+    },
+    {
+      "rank": 8,
+      "name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 13286,
+      "delta": "144 stars today",
+      "tags": [
+        "推理优化",
+        "边缘计算",
+        "C++",
+        "AI基础设施",
+        "Intel"
+      ],
+      "comment": "Intel 主导的开源推理优化与部署工具链，11-30 仍有提交。日增 144，是端侧与跨硬件推理持续受到关注的信号。"
+    },
+    {
+      "rank": 9,
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 76133,
+      "delta": "685 stars today",
+      "tags": [
+        "图表设计",
+        "Claude Code",
+        "SVG",
+        "HTML",
+        "文档可视化"
+      ],
+      "comment": "面向多家编码智能体提供 52 种编辑级图表模板，输出自包含 HTML + SVG，明确排斥 Mermaid 风格。日增 685，显示给 AI 生成的文档配图正成为新热点。"
+    },
+    {
+      "rank": 10,
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 78136,
+      "delta": "768 stars today",
+      "tags": [
+        "Agent Skills",
+        "信息聚合",
+        "研究自动化",
+        "Python",
+        "社交数据"
+      ],
+      "comment": "跨 Reddit、X、YouTube、HN、Polymarket 与网页检索任意主题并合成有依据的摘要。日增 768 为全榜第四，只排第 10，限时信息雷达类技能正在快速扩散。"
+    },
+    {
+      "rank": 11,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 14815,
+      "delta": "571 stars today",
+      "tags": [
+        "Agent Skills",
+        "Google Labs",
+        "MCP",
+        "TypeScript",
+        "UI设计"
+      ],
+      "comment": "配合 Stitch MCP 服务的官方技能库，遵循 Agent Skills 开放标准并兼容多家编码智能体。日增 571，大厂开始以技能包形式分发设计能力。"
+    },
+    {
+      "rank": 12,
+      "name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 9707,
+      "delta": "539 stars today",
+      "tags": [
+        "应用商店合规",
+        "发布门禁",
+        "隐私合规",
+        "Shell",
+        "清单"
+      ],
+      "comment": "汇总 128 种审核拒绝模式、117 项法规截止时间与隐私清单检查，并附供 AI 编码助手使用的技能。日增 539，反映上架合规正在被清单化与自动化。"
+    },
+    {
+      "rank": 13,
+      "name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars": 16986,
+      "delta": "319 stars today",
+      "tags": [
+        "SRE",
+        "CI/CD",
+        "可观测性",
+        "Python",
+        "可靠性"
+      ],
+      "comment": "以开源智能体处理 CI/CD 可靠性问题，定位是运维闭环中的自动诊断与修复。日增 319，属中等热度信号。"
+    },
+    {
+      "rank": 14,
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 80797,
+      "delta": "535 stars today",
+      "tags": [
+        "知识库",
+        "协作工具",
+        "TypeScript",
+        "开源",
+        "隐私优先"
+      ],
+      "comment": "定位 Notion 与 Miro 的开源替代，把规划、整理和创作合一的下一代知识库。日增 535，老牌项目在技能包扎堆的榜单里重回趋势位。"
+    },
+    {
+      "rank": 15,
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 21901,
+      "delta": "815 stars today",
+      "tags": [
+        "下载器",
+        "Python",
+        "开源工具",
+        "多平台",
+        "生产力"
+      ],
+      "comment": "中文社区的集大成式下载工具，11-30 当天仍有推送。日增 815 为全榜第五，说明实用型桌面工具的热度并未被 AI 项目完全挤占。"
+    },
+    {
+      "rank": 16,
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 19367,
+      "delta": "737 stars today",
+      "tags": [
+        "AI视频剪辑",
+        "短视频",
+        "MCP",
+        "Python",
+        "本地优先"
+      ],
+      "comment": "开源版 OpusClip，本地优先把长视频自动切片并生成字幕、封面与发布文案，适配多家短视频平台。日增 737 为全榜第五，却排末位，排序与增量背离明显。"
+    }
+  ]
+}
