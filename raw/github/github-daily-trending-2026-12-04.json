@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-04",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 10,
+  "items": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339419,
+      "delta": "743 stars today",
+      "rank": 1,
+      "tags": ["Agent Skills", "工程实践", "Shell", "开发者工具", "开源"],
+      "comment": "把作者日常 .agents 目录里的工程技能直接开源，主打「给真正工程师用的技能包」。日增 743 星居全榜第一，且总星已达 33.9 万，是本期唯一「增量第一 + 名次第一」的项目。"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 90988,
+      "delta": "47 stars today",
+      "rank": 2,
+      "tags": ["比特币", "区块链", "C++", "基础设施", "开源"],
+      "comment": "Bitcoin Core 的集成分支仓库，是比特币网络最核心的参考实现。在一份以 AI 智能体为主线的榜单里排到第二，属于罕见的老牌基础设施项目回归；日增 47 星偏温和，排名更多由总热度而非当日增量驱动。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 17079,
+      "delta": "222 stars today",
+      "rank": 3,
+      "tags": ["Generative UI", "前端", "TypeScript", "开放标准", "AI"],
+      "comment": "主张为生成式界面建立开放标准，让模型输出的 UI 组件在不同应用间可复用。日增 222 星，是本期「AI + 前端」方向最靠前的席位，反映生成式 UI 正在从各家私有方案走向标准化尝试。"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "简介来自推测：面向日常工作的 AI 桌面 coworker，同时提供用于构建智能体应用的 Harness SDK（GitHub 页面简介为空，依据仓库 README 补全）。",
+      "language": "Python",
+      "stars": 20352,
+      "delta": "291 stars today",
+      "rank": 4,
+      "tags": ["AI Agent", "桌面应用", "Harness SDK", "Python", "本地模型"],
+      "comment": "GitHub 页面简介为空，README 显示其定位是「日常工作的 AI 同事」桌面应用，配套 Harness SDK 可自建智能体应用，支持自带模型密钥或本地 Ollama。日增 291 星位列增量第三，Andreessen/Andrew Ng 的署名效应与「本地优先 + 权限审批」设计是主要关注度来源。"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars": 21283,
+      "delta": "58 stars today",
+      "rank": 5,
+      "tags": ["计算机教育", "自学资源", "葡萄牙语", "开源课程"],
+      "comment": "葡萄牙语编写的计算机科学自学路线仓库，面向自学开发者提供系统化学习路径。日增 58 星但总星 2.1 万，靠长期积累的口碑留在榜单，是本期唯一的纯教育资源席位。"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 3032,
+      "delta": "134 stars today",
+      "rank": 6,
+      "tags": ["容器运行时", "Android", "Linux", "Kotlin", "虚拟化"],
+      "comment": "面向 Android 与 Linux 的轻量级 LXC 式容器运行时，主打原生运行完整 Linux 发行版且无性能损耗。总星仅 3,032 却日增 134，是本期增长弹性最大的新面孔，属于移动端系统底层的 niche 项目突然破圈。"
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31273,
+      "delta": "102 stars today",
+      "rank": 7,
+      "tags": ["密钥管理", "安全", "证书", "AI Agent", "TypeScript"],
+      "comment": "开源密钥与证书管理平台，近期把能力扩展到访问控制和 AI 智能体凭证。日增 102 星，把传统 DevOps 密钥管理与「Agent 凭据安全」结合是其本期上榜的主要新增叙事。"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21629,
+      "delta": "279 stars today",
+      "rank": 8,
+      "tags": ["Cursor", "插件规范", "开发工具", "TypeScript", "IDE"],
+      "comment": "Cursor 编辑器的插件规范与官方插件仓库。是本期唯一从上期（第 5 名）留存的项目，名次后退三位、日增 279 星，仍是大厂官方生态席位里最有持续性的一个。"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60565,
+      "delta": "156 stars today",
+      "rank": 9,
+      "tags": ["MCP", "Chrome DevTools", "AI Agent", "调试工具", "TypeScript"],
+      "comment": "由 Chrome DevTools 官方团队维护的 MCP 服务，把浏览器调试能力暴露给编码智能体。总星 6 万、日增 156，代表「官方工具链主动适配 Agent」这条线正在成为稳定上榜人群。"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 125024,
+      "delta": "212 stars today",
+      "rank": 10,
+      "tags": ["金融", "多智能体", "LLM", "量化研究", "TypeScript"],
+      "comment": "用多智能体协作做金融研究与交易决策的开源框架，总星已达 12.5 万。日增 212 星，是本期唯一垂直金融方向的席位，「Agent + 专业领域」的落地叙事仍是榜单常青主题。"
+    }
+  ]
+}
