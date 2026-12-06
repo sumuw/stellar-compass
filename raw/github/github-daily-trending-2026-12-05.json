@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-05",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 14,
+  "items": [
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32026,
+      "delta": "499 stars today",
+      "rank": 1,
+      "tags": ["密钥管理", "安全", "证书", "AI Agent", "TypeScript"],
+      "comment": "开源密钥与证书管理平台，近期把权限与 AI Agent 凭据也纳入统一纳管。日增 499 星，从上期第 7 名跃居榜首，「Agent 凭据安全」是主要新增叙事。"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24514,
+      "delta": "81 stars today",
+      "rank": 2,
+      "tags": ["LLM 推理", "Apple Silicon", "连续批处理", "Python", "本地部署"],
+      "comment": "面向 Apple Silicon 的本地 LLM 推理服务，支持连续批处理与 SSD 缓存，并从 macOS 菜单栏管理。日增仅 81 星却排第 2，属本地推理细分方向的高位留存。"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81263,
+      "delta": "181 stars today",
+      "rank": 3,
+      "tags": ["LLM 训练", "本地推理", "GGUF", "Python", "扩散模型"],
+      "comment": "用本地 UI 运行与训练大模型及扩散模型，支持 GGUF、MLX 与 Qwen4、DeepSeek-V4.1 等新模型。日增 181 星，紧跟新模型适配是其主要关注点。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340580,
+      "delta": "1,125 stars today",
+      "rank": 4,
+      "tags": ["Agent Skills", "工程实践", "Shell", "开发者工具", "开源"],
+      "comment": "把作者 .agents 目录里的工程技能直接开源，主打「给真正工程师用的技能包」。日增 1,125 星为全榜第一，较上期 743 星继续加速，总星已达 34 万。"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91332,
+      "delta": "307 stars today",
+      "rank": 5,
+      "tags": ["比特币", "区块链", "C++", "基础设施", "开源"],
+      "comment": "Bitcoin Core 官方集成与暂存分支树，比特币网络最核心的参考实现。日增 307 星，较上期仅 47 星明显回升，名次稳定在第 5。"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52102,
+      "delta": "804 stars today",
+      "rank": 6,
+      "tags": ["LLM 推理", "消费级硬件", "本地部署", "C++", "一键安装"],
+      "comment": "主打在任意消费级硬件上一键运行大模型的推理引擎，覆盖 Intel、AMD、Nvidia 与 Apple 平台。日增 804 星为全榜第二，是本期「大模型搬进个人电脑」主线的代表席位。"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137674,
+      "delta": "173 stars today",
+      "rank": 7,
+      "tags": ["LLM 推理", "C/C++", "本地部署", "基础设施", "开源"],
+      "comment": "用 C/C++ 实现的 LLM 推理引擎，是本地推理生态的长期基础设施。日增 173 星稳定在榜，与 omlx、Strata、unsloth 同属本期本地推理阵营。"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21930,
+      "delta": "274 stars today",
+      "rank": 8,
+      "tags": ["Cursor", "插件规范", "开发工具", "TypeScript", "IDE"],
+      "comment": "Cursor 编辑器的插件规范与官方插件仓库。日增 274 星、名次与上期持平（第 8），是连续两期留存的官方生态席位。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18327,
+      "delta": "964 stars today",
+      "rank": 9,
+      "tags": ["Generative UI", "前端", "TypeScript", "开放标准", "AI"],
+      "comment": "主张为生成式界面建立开放标准，让模型输出的 UI 组件跨应用复用。日增 964 星为全榜第三，较上期 222 星显著放大，标准化关注度在上升。"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77367,
+      "delta": "397 stars today",
+      "rank": 10,
+      "tags": ["编码智能体", "多模型", "免费额度", "Python", "开发者工具"],
+      "comment": "聚合 Claude Code、Codex 等十余套编码智能体入口的免费调用方案，宣称提供 13 亿以上免费 token，并新增浏览器会话支持。日增 397 星，多 harness 与多模型切换是其主要卖点。"
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2417,
+      "delta": "14 stars today",
+      "rank": 11,
+      "tags": ["Figma", "MCP", "设计工具", "Python", "官方指南"],
+      "comment": "Figma 官方的 MCP Server 使用指南。日增仅 14 星为全榜最低，靠「设计工具接入智能体」这一主题与官方身份留在榜上。"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61031,
+      "delta": "345 stars today",
+      "rank": 12,
+      "tags": ["MCP", "Chrome DevTools", "AI Agent", "调试工具", "TypeScript"],
+      "comment": "Chrome DevTools 官方团队维护的 MCP 服务，把浏览器调试能力暴露给编码智能体。日增 345 星较上期 156 星翻倍，名次则从第 9 退至第 12。"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "stars": 134928,
+      "delta": "1,600 stars today",
+      "rank": 13,
+      "tags": ["DESIGN.md", "设计系统", "编码智能体", "UI 生成", "开源清单"],
+      "comment": "汇总流行品牌设计系统的 DESIGN.md 分析，放进项目即可让编码智能体生成风格一致的 UI。日增 1,600 星为全榜第一却只排第 13，是本期最显著的「增量与名次脱钩」。"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3293,
+      "delta": "167 stars today",
+      "rank": 14,
+      "tags": ["CRM", "WhatsApp", "自托管", "TypeScript", "无代码自动化"],
+      "comment": "可自托管的 WhatsApp CRM 模板，含共享收件箱、联系人、销售管道、群发与无代码自动化。日增 167 星，是本期唯一的垂直业务应用席位。"
+    }
+  ]
+}
