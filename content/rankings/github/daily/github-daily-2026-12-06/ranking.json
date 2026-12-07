@@ -1,0 +1,213 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-06",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 53925,
+      "delta": "1,170 stars today",
+      "tags": [
+        "C++",
+        "LLM推理",
+        "本地部署",
+        "跨平台",
+        "推理引擎"
+      ],
+      "comment": "主打“一键在消费级硬件跑大模型”，一套引擎覆盖 Intel、AMD、NVIDIA 与 Apple 四大硬件阵营。本期 +1,170 星登顶，仓库 12-05 仍有推送，本地推理赛道热度延续。"
+    },
+    {
+      "rank": 2,
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91702,
+      "delta": "276 stars today",
+      "tags": [
+        "C++",
+        "区块链",
+        "比特币",
+        "基础设施",
+        "金融"
+      ],
+      "comment": "Bitcoin Core 的开发与集成主树，属于长期在榜的基础设施级项目。本期 +276 星，与当日 AI 主导的榜单主题无关，更像事件驱动的关注回流。"
+    },
+    {
+      "rank": 3,
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "桌面端 AI 工作助手（OpenWorker Desktop App）与 Harness SDK：可调用云端或本地模型、按权限批准 Agent 操作；Trending 页面未提供简介，此条简介来自仓库 README。",
+      "language": "Python",
+      "stars": 21381,
+      "delta": "427 stars today",
+      "tags": [
+        "Python",
+        "Agent",
+        "桌面应用",
+        "SDK",
+        "本地模型"
+      ],
+      "comment": "Andrew Ng 团队的桌面版“AI 同事”，兼具开箱即用的桌面应用与可自建 Agent 应用的 Harness SDK。+427 星首次进入本榜，是本期四个新面孔中星数最高的一个。"
+    },
+    {
+      "rank": 4,
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24763,
+      "delta": "306 stars today",
+      "tags": [
+        "Python",
+        "LLM推理",
+        "Apple Silicon",
+        "SSD缓存",
+        "本地部署"
+      ],
+      "comment": "面向 Apple Silicon 的 LLM 推理服务器，用连续批处理与 SSD 缓存缓解显存压力，并从 macOS 菜单栏直接管理。+306 星，与 Strata 一起构成本期“把大模型塞进个人电脑”的双主线。"
+    },
+    {
+      "rank": 5,
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3425,
+      "delta": "304 stars today",
+      "tags": [
+        "C++",
+        "本地推理",
+        "NVIDIA Blackwell",
+        "硬件加速",
+        "推理引擎"
+      ],
+      "comment": "专为 NVIDIA Blackwell 架构优化的本地推理引擎，总星数仅 3,425 却拿到 +304，属于新硬件红利带来的早期关注。仓库 12-07 仍有推送，迭代活跃。"
+    },
+    {
+      "rank": 6,
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32600,
+      "delta": "702 stars today",
+      "tags": [
+        "TypeScript",
+        "密钥管理",
+        "安全",
+        "证书",
+        "Agent"
+      ],
+      "comment": "开源的密钥、证书与访问管理平台，近期把 AI Agent 凭据也纳入统一管控。+702 星为全榜第三，且从上期留存，说明不是单日脉冲。"
+    },
+    {
+      "rank": 7,
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61354,
+      "delta": "405 stars today",
+      "tags": [
+        "TypeScript",
+        "MCP",
+        "开发工具",
+        "浏览器调试",
+        "Agent"
+      ],
+      "comment": "Chrome DevTools 官方 MCP 服务，把浏览器调试能力直接暴露给编码 Agent。+405 星连续在榜，Agent 工具链仍是稳定增量来源。"
+    },
+    {
+      "rank": 8,
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7334,
+      "delta": "2,723 stars today",
+      "tags": [
+        "Python",
+        "Agent",
+        "Skill",
+        "工作流",
+        "目录结构"
+      ],
+      "comment": "把“文件夹结构即 Agent 架构”的 ICM 工作区做成可复用 skill，可设计或重构流程、想法与问题。本期 +2,723 星为全榜增量第一，但仓库最后推送停在 10-24，热度与代码更新明显脱钩，需留意。"
+    },
+    {
+      "rank": 9,
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81678,
+      "delta": "476 stars today",
+      "tags": [
+        "Python",
+        "微调训练",
+        "LLM",
+        "扩散模型",
+        "本地UI"
+      ],
+      "comment": "本地运行与微调 LLM、扩散模型的统一界面，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等新模型。+476 星，是本期留存的老牌训练工具。"
+    },
+    {
+      "rank": 10,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19331,
+      "delta": "1,056 stars today",
+      "tags": [
+        "TypeScript",
+        "生成式UI",
+        "前端",
+        "开放标准",
+        "Agent"
+      ],
+      "comment": "提出生成式 UI 的开放标准，让模型输出的界面组件可跨框架复用。+1,056 星排全榜第二，与 Agent 需要结构化界面的需求形成共振。"
+    },
+    {
+      "rank": 11,
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3589,
+      "delta": "357 stars today",
+      "tags": [
+        "TypeScript",
+        "CRM",
+        "WhatsApp",
+        "自托管",
+        "无代码自动化"
+      ],
+      "comment": "可自托管的 WhatsApp CRM 模板，共享收件箱、联系人、销售管道、群发与无代码自动化一次给全。+357 星，小基数持续增长，适合看重数据自主的小团队。"
+    },
+    {
+      "rank": 12,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7844,
+      "delta": "73 stars today",
+      "tags": [
+        "Python",
+        "安全",
+        "红队",
+        "Agent",
+        "自动化渗透"
+      ],
+      "comment": "面向红队的自动化攻击 Agent，本期仅 +73 星却仍在榜，说明安全自动化方向有稳定需求。仓库 12-07 有推送，是当日少数当日更新的项目之一。"
+    }
+  ]
+}
