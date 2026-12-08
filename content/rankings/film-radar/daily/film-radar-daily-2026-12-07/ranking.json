@@ -1,0 +1,26 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-07",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "items": [
+    {
+      "rank": 1,
+      "id": "F096",
+      "name": "比莉·艾莉什：温柔重击巡回演唱会电影 / Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D)",
+      "url": "https://www.primevideo.com",
+      "description": "豆瓣8.6(1,324) · IMDb暂无可靠直读数据 · Rotten Tomatoes92%（影评）/ 96%（观众）(84 篇影评 / 2,500+ Ratings) · Metacritic无条目（检索返回 404，不采信转述分数）",
+      "type": "纪录片 / 音乐 · 演唱会电影（3D）",
+      "platform": "Prime Video（12-07 上线，美国区口径）；Apple TV Store / Amazon Video 数字租购（以本地商店片库为准）；中国台湾 Catchplay 可租购。3D 版本另在 Meta Quest 提供数字租借/购买，独家期至 2026-12-31。",
+      "score": "86/100 ⭐",
+      "tags": [
+        "纪录片",
+        "音乐",
+        "演唱会电影",
+        "美国"
+      ],
+      "comment": "詹姆斯·卡梅隆团队为 360 度环形舞台专门开发了远距离立体摄影系统，避开了在表演者与观众之间架机位，让 3D 版本能同时给出舞台正面、歌手视角与观众席反应三种观看位置，这是普通演唱会门票难以获得的视角。口碑不是粉丝单向刷分：Letterboxd 4.25/5 的近 8 万条评分、豆瓣 8.6、RT 观众 96% 三个独立口径同向，专业端 84 篇影评给出 92%。12-07 的 Prime Video 上线是本片首次进入主流订阅流媒体，使这个 5 月院线作品重新获得可观看性。 适合谁：喜欢沉浸式现场影像、想在家补看高规格 3D 演唱会、且对流行音乐演出有兴趣的观众。"
+    }
+  ]
+}
