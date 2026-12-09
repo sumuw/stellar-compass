@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-08",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 21,
+  "items": [
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 62286,
+      "delta": "398 stars today",
+      "rank": 1,
+      "tags": [
+        "TypeScript",
+        "MCP",
+        "开发者工具",
+        "浏览器自动化",
+        "Agent"
+      ],
+      "comment": "把 Chrome DevTools 的调试能力封装成 MCP 服务，供编码 Agent 直接读取页面、网络与运行时状态。本期 +398 星留在榜首，反映“让 Agent 看见浏览器内部”的工具链需求仍在持续。"
+    },
+    {
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30743,
+      "delta": "23 stars today",
+      "rank": 2,
+      "tags": [
+        "Go",
+        "Kubernetes",
+        "包管理",
+        "基础设施",
+        "DevOps"
+      ],
+      "comment": "Kubernetes 的事实标准包管理器，用 Chart 统一应用的打包、版本与发布。日增仅 +23 星，属于长期存量项目的基础流量，本期靠榜单整体换血后留下的稳定席位。"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 10084,
+      "delta": "1,709 stars today",
+      "rank": 3,
+      "tags": [
+        "Python",
+        "Agent",
+        "Skill",
+        "架构设计",
+        "工作流"
+      ],
+      "comment": "把任意流程或想法转换为 ICM 工作区目录结构的 Agent Skill，也可反向重构已有目录。单日 +1,709 星为全榜增量第一，但仓库最后推送停在 10-24，热度主要来自传播而非近期代码活跃。"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars": 83435,
+      "delta": "129 stars today",
+      "rank": 4,
+      "tags": [
+        "TypeScript",
+        "Agent",
+        "多智能体",
+        "RAG",
+        "工作流"
+      ],
+      "comment": "多智能体编排框架，支持 swarm 协作、自适应记忆、向量 RAG 集成及 Claude Code / Codex 等原生接入。83k 星体量下仍有 +129 星，说明多 Agent 编排仍是持续关注方向。"
+    },
+    {
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "stars": 52699,
+      "delta": "19 stars today",
+      "rank": 5,
+      "tags": [
+        "JavaScript",
+        "代码格式化",
+        "前端",
+        "开发工具",
+        "开源"
+      ],
+      "comment": "有明确风格主张的代码格式化工具，覆盖 JavaScript、TypeScript、CSS 等主流前端语言。本期 +19 星，属于长期榜单常客的低波动席位。"
+    },
+    {
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "stars": 8715,
+      "delta": "13 stars today",
+      "rank": 6,
+      "tags": [
+        "Go",
+        "GitOps",
+        "持续交付",
+        "Kubernetes",
+        "基础设施"
+      ],
+      "comment": "基于 GitOps Toolkit 的 Kubernetes 持续交付系统，以 Git 仓库作为部署状态的唯一事实源。日增 +13 星，与 Helm 一同代表本期榜单中的传统云原生基本盘。"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "stars": 82439,
+      "delta": "219 stars today",
+      "rank": 7,
+      "tags": [
+        "Python",
+        "AI工程",
+        "教程",
+        "LLM",
+        "开源课程"
+      ],
+      "comment": "从零学习 AI 工程的实践型教程仓库，强调动手构建并交付可用系统。82k 星的项目本期再获 +219 星，显示入门到落地的学习材料仍有稳定需求。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21589,
+      "delta": "1,187 stars today",
+      "rank": 8,
+      "tags": [
+        "TypeScript",
+        "生成式UI",
+        "开放标准",
+        "前端",
+        "LLM"
+      ],
+      "comment": "面向生成式 UI 的开放标准，试图统一模型输出与界面组件之间的协议。本期 +1,187 星位列增量第三，是“模型生成界面”方向最明显的集中关注。"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79111,
+      "delta": "18 stars today",
+      "rank": 9,
+      "tags": [
+        "Java",
+        "搜索引擎",
+        "数据库",
+        "分布式",
+        "可观测性"
+      ],
+      "comment": "分布式 RESTful 搜索与分析引擎，长期承担日志检索与向量检索底座。本期 +18 星，属于基础设施类的稳态流量。"
+    },
+    {
+      "name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "stars": 123754,
+      "delta": "45 stars today",
+      "rank": 10,
+      "tags": [
+        "JavaScript",
+        "运行时",
+        "后端",
+        "基础设施",
+        "开源"
+      ],
+      "comment": "Node.js 官方运行时仓库，是 JavaScript 服务端生态的核心。本期 +45 星，榜单中出现说明当日趋势榜并非只由 AI 项目占据。"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 13193,
+      "delta": "1,409 stars today",
+      "rank": 11,
+      "tags": [
+        "Rust",
+        "本地推理",
+        "GPU",
+        "LLM",
+        "跨平台"
+      ],
+      "comment": "把模型权重分摊到 GPU、内存和 SSD 的开源推理引擎，目标是让普通 Mac 与 PC 也能运行大模型。本期 +1,409 星排增量第二，且仓库当日仍在推送，属于热度与活跃度同步的项目。"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 9244,
+      "delta": "714 stars today",
+      "rank": 12,
+      "tags": [
+        "Python",
+        "安全",
+        "红队",
+        "Agent",
+        "自动化"
+      ],
+      "comment": "面向红队的自动化渗透攻击 Agent，把攻击链环节编排成可执行流程。本期 +714 星，较上期 +684 星继续小幅走高，安全自动化是当日少数连续升温的方向。"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82566,
+      "delta": "465 stars today",
+      "rank": 13,
+      "tags": [
+        "Python",
+        "LLM",
+        "模型训练",
+        "本地推理",
+        "GGUF"
+      ],
+      "comment": "本地运行与训练大模型、扩散模型的 UI，覆盖 GGUF、MLX 以及 Qwen、DeepSeek、Gemma、FLUX 等模型族。+465 星延续了本地推理方向的稳定关注。"
+    },
+    {
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars": 26228,
+      "delta": "14 stars today",
+      "rank": 14,
+      "tags": [
+        "Go",
+        "Kubernetes",
+        "容器管理",
+        "基础设施",
+        "平台工程"
+      ],
+      "comment": "完整的容器管理平台，提供多集群 Kubernetes 的统一纳管入口。日增 +14 星，与 Helm、Flux、Harbor 一同构成本期六席 Go 云原生项目。"
+    },
+    {
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "stars": 30051,
+      "delta": "24 stars today",
+      "rank": 15,
+      "tags": [
+        "Go",
+        "容器镜像",
+        "制品仓库",
+        "CNCF",
+        "安全"
+      ],
+      "comment": "CNCF 毕业项目，提供带策略、权限、漏洞扫描与签名的 OCI 制品仓库。本期 +24 星，属于容器供应链安全方向的基础席位。"
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "stars": 9325,
+      "delta": "27 stars today",
+      "rank": 16,
+      "tags": [
+        "C++",
+        "图形",
+        "性能优化",
+        "网格压缩",
+        "库"
+      ],
+      "comment": "用于压缩网格数据并加快渲染速度的图形优化库，常见于 WebGL 与实时 3D 场景。本期 +27 星，是榜单中少见的纯图形底层项目。"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4625,
+      "delta": "618 stars today",
+      "rank": 17,
+      "tags": [
+        "C++",
+        "本地推理",
+        "NVIDIA",
+        "性能优化",
+        "LLM"
+      ],
+      "comment": "针对 NVIDIA Blackwell 架构做专门优化的本地推理引擎。本期 +618 星且仓库在 12-08 仍有推送，与 magnitude 一起把“本地推理”推成当日第二大主题。"
+    },
+    {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68416,
+      "delta": "43 stars today",
+      "rank": 18,
+      "tags": [
+        "Go",
+        "监控",
+        "时序数据库",
+        "可观测性",
+        "基础设施"
+      ],
+      "comment": "监控系统与时序数据库的事实标准，以拉取式指标采集和 PromQL 查询著称。本期 +43 星，是可观测性阵营的稳态席位。"
+    },
+    {
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "stars": 29537,
+      "delta": "29 stars today",
+      "rank": 19,
+      "tags": [
+        "Go",
+        "日志系统",
+        "可观测性",
+        "时序",
+        "基础设施"
+      ],
+      "comment": "类似 Prometheus 思路的日志聚合系统，主打按标签索引与低成本存储。日增 +29 星，与 Prometheus 同日上榜，反映可观测性栈仍是基础流量来源。"
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32801,
+      "delta": "575 stars today",
+      "rank": 20,
+      "tags": [
+        "JavaScript",
+        "浏览器自动化",
+        "CLI",
+        "Agent",
+        "MCP"
+      ],
+      "comment": "把任意网站变成 CLI，并复用已登录的 Chrome 供 Claude Code、Cursor 等 Agent 调用，内置 170 多个站点适配器。本期 +575 星，说明“复用真人登录态”的浏览器自动化方案正在获得关注。"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "Unknown",
+      "language": "Python",
+      "stars": 22212,
+      "delta": "247 stars today",
+      "rank": 21,
+      "tags": [
+        "Python",
+        "Agent",
+        "自动化",
+        "生产力",
+        "开源"
+      ],
+      "comment": "仓库简介及 GitHub API 描述均为空，从名称与所属组织推测是与开放工作助手/Agent 相关的实验项目，简介来自推测。本期 +247 星且 12-07 有推送，说明信息不完整也未妨碍短期传播。"
+    }
+  ]
+}
