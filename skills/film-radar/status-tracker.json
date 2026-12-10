@@ -1,7 +1,7 @@
 {
   "$schema": "影视雷达状态追踪模板",
   "$description": "记录所有推荐过的作品及其状态。每次执行时读取此文件进行去重。",
-  "$updatedAt": "2026-12-08T05:05:00+08:00",
+  "$updatedAt": "2026-12-09T05:05:00+08:00",
   "$historyNote": "如当前执行无法完整访问历史推荐状态，必须写明：⚠️ 当前无法完整访问历史推荐状态，本次去重可能不完整。",
   "$lagNote": "本文件已改为**派生索引**：由 scripts/sync-film-tracker.mjs 从 raw/film-radar 归档报告自动同步，不再依赖手工维护（手工维护曾于 2026-10-12 起中断 16 天）。F001–F023 保留早期人工录入的富字段；其后条目为脚本提取，字段粒度较粗，缺失字段可回溯 source 指向的报告原文。",
   "$currentExecution": {
@@ -1950,6 +1950,23 @@
       "releaseDate": "2026-05-08（北美院线上映）／2026-12-07（Prime Video 上线）",
       "regionLimit": "Prime Video 上线按美国区口径；其他地区片库与租购可用性不一，中国大陆无正版上线渠道。",
       "source": "raw/film-radar/daily-film-radar-2026-12-07.md"
+    },
+    {
+      "id": "F097",
+      "title": "荒野丛林 / Wildwood",
+      "type": "电影（动画 / 定格动画 · 奇幻 / 冒险 / 家庭）",
+      "country": "美国",
+      "year": 2026,
+      "platform": "Prime Video 数字购买（美区商店，12-09 起）；Rotten Tomatoes 页面同时给出 Fandango at Home 的 Stream Now 入口；实体碟 2027-01-12 由 Shout! Studios 发行",
+      "score": 88,
+      "tier": "⭐",
+      "status": "NEW",
+      "firstRecommended": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "currentStatus": "院线窗口后段，数字发行已上线（订阅制窗口未开）",
+      "releaseDate": "2026-10-23（北美院线，Fathom Entertainment 发行）／2026-12-09（Prime Video 数字购买，美国区口径）",
+      "regionLimit": "美区数字购买已确认；法国 12-09 为院线上映；中国内地无正版上线，豆瓣条目 10562215 至今 0 分 0 样本。数字购买不等于订阅制免费观看，其他地区片库需以本地商店为准。",
+      "source": "raw/film-radar/daily-film-radar-2026-12-09.md"
     }
   ],
   "statusEnum": {
@@ -1973,14 +1990,14 @@
     "80-84": "🧪 值得关注"
   },
   "stats": {
-    "totalRecommended": 93,
+    "totalRecommended": 94,
     "watchlist": 0,
     "watched": 0,
     "excluded": 0,
     "holding": 0,
     "todayNew": 0,
     "observationPool": 63,
-    "historyNote": "works 由 scripts/sync-film-tracker.mjs 从 raw/film-radar 归档报告派生，已回溯至 2026-12-08（共 104 期，93 部）。已用编号 F001–F096，下一可用 F097。编号水位以报告末尾水位行为准。"
+    "historyNote": "works 由 scripts/sync-film-tracker.mjs 从 raw/film-radar 归档报告派生，已回溯至 2026-12-09（共 105 期，94 部）。已用编号 F001–F097，下一可用 F098。编号水位以报告末尾水位行为准。"
   },
   "$instructions": {
     "update": "每次执行前读取此文件，进行身份归一化和去重。执行后追加新作品、更新状态。",

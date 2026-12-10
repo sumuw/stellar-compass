@@ -1,0 +1,27 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-09",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "items": [
+    {
+      "rank": 1,
+      "id": "F097",
+      "name": "荒野丛林 / Wildwood",
+      "url": "https://www.primevideo.com",
+      "description": "豆瓣0（未开分）(0（条目 10562215，原片名 Wildwood，导演特拉维斯·奈特，身份已核对）) · IMDb6.9（多源转述，条目页 curl 反爬未直读；ID tt2056785 由官方 suggest 接口确认）(约 9,300+（转述值，统计时点不明，不作主判据）) · Rotten Tomatoes影评 97%（avg 8.60/10）/ 观众 96%（avg 4.7/5）(影评 204 篇 / 观众 5,000+ Verified Ratings) · Metacritic87 / 100（Universal acclaim）(39 篇影评)",
+      "type": "电影（动画 / 定格动画 · 奇幻 / 冒险 / 家庭）",
+      "platform": "Prime Video 数字购买（美区商店，12-09 起）；Rotten Tomatoes 页面同时给出 Fandango at Home 的 Stream Now 入口；实体碟 2027-01-12 由 Shout! Studios 发行",
+      "score": "88/100 ⭐",
+      "tags": [
+        "电影（动画",
+        "定格动画",
+        "奇幻",
+        "冒险",
+        "家庭）"
+      ],
+      "comment": "莱卡用 136 个实景布景和 231 个实体木偶完成这部暗黑童话式定格动画，视觉工艺本身就有单独观看价值。专业端 204 篇影评守住 97%、MC 87，观众端 5,000+ 票给到 96%、Letterboxd 70 万条评分维持 4.36，属于少见的\"专业与大众同时认可、且样本极大\"的组合。此前的唯一拦截理由是纯院线、无家庭窗口，12-09 数字购买上线后该缺口已兑现，按 HOLD 升级规则首次转正式推荐。需要接受的是 132 分钟片长、偏暗的童话基调，以及 IMDb 转述分明显低于其他社区的争议。 适合谁：喜欢定格动画、暗黑童话和家庭冒险，愿意为工艺和视觉细节留出一整晚的观众；不适合只想看订阅片库或期待轻松合家欢的观众。"
+    }
+  ]
+}
