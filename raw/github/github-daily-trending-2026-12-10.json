@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-10",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 12,
+  "items": [
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 21778,
+      "delta": "832 stars today",
+      "rank": 1,
+      "tags": [
+        "Python",
+        "聊天机器人",
+        "Agent",
+        "知识库",
+        "插件系统"
+      ],
+      "comment": "面向 Discord、Telegram、企业微信、飞书、钉钉、QQ 等平台的生产级智能机器人框架，支持工作流与知识库编排、插件系统及多家模型接入。本期登顶但日增 +832 只排第 6，说明榜单排序与星增量并不等价；接 openclaw、hermes agent 等生态的集成是其持续吸星的背景。"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 16501,
+      "delta": "1,741 stars today",
+      "rank": 2,
+      "tags": [
+        "Rust",
+        "LLM推理",
+        "本地部署",
+        "异构计算",
+        "开源"
+      ],
+      "comment": "开源推理引擎把模型跨 GPU、内存与 SSD 分层调度，让普通 Mac/PC 在 Apple Silicon、NVIDIA、AMD、Intel 甚至纯 CPU 上也能运行。总星从上期 14,841 升至 16,501，今日 +1,741 为全榜第二，消费级硬件本地推理的热度仍在放大。"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 35859,
+      "delta": "438 stars today",
+      "rank": 3,
+      "tags": [
+        "JavaScript",
+        "Agent",
+        "上下文管理",
+        "开发工具",
+        "SQLite"
+      ],
+      "comment": "本地插件把工具输出隔离在沙箱之外，用 SQLite FTS5 全文检索替代直接灌入上下文，宣称可减少 99% 的字节占用，兼容 Claude Code、Codex、Gemini CLI 等十余种编码 Agent 且零遥测。从上期 +114 跃升到 +438，上下文成本这一编码 Agent 共性痛点正在获得更多关注。"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1345,
+      "delta": "6 stars today",
+      "rank": 4,
+      "tags": [
+        "Python",
+        "Salesforce",
+        "Agent",
+        "技能包",
+        "开发工具"
+      ],
+      "comment": "Salesforce 官方维护的 Agent Skills 合集，针对 Agentforce Vibes 优化并兼容各类 AI 编码工具。今日仅 +6 星、总星 1,345，属大厂新开仓库的低基数上榜，反映技能包正成为厂商争夺 Agent 生态入口的常见形态。"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 270239,
+      "delta": "384 stars today",
+      "rank": 5,
+      "tags": [
+        "Python",
+        "Agent",
+        "LLM",
+        "开源",
+        "NousResearch"
+      ],
+      "comment": "NousResearch 的“与你共同成长”型 Agent 项目，27 万星的存量体量在开源 Agent 中极为罕见。今日 +384 星重新进入趋势榜，说明这类长期记忆/自适应 Agent 的基本盘流量仍在，但增量已不属于第一梯队。"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 69678,
+      "delta": "2,235 stars today",
+      "rank": 6,
+      "tags": [
+        "Python",
+        "Agent",
+        "记忆",
+        "自学习",
+        "基础设施"
+      ],
+      "comment": "主打“会学习的 Agent 记忆”层，为智能体提供可积累的长期记忆与自我改进能力。今日 +2,235 星蝉联增量王（上期 +1,573 为第二），在总榜第 6 的位置反超所有高排名项目，是本期最明确的强势信号。"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": 10997,
+      "delta": "1,184 stars today",
+      "rank": 7,
+      "tags": [
+        "CSS",
+        "AI副业",
+        "中文",
+        "教程",
+        "资源合集"
+      ],
+      "comment": "中英双语的 AI 副业项目合集，整理各类借助 AI 变现的 side gig 路径。仓库以 CSS 为主、主体是静态文档站，今日 +1,184 星较上期 +232 放量约 4 倍，热度来自主题传播而非代码工程本身。"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 4548,
+      "delta": "948 stars today",
+      "rank": 8,
+      "tags": [
+        "Rust",
+        "UI框架",
+        "GPU渲染",
+        "前端",
+        "开源"
+      ],
+      "comment": "Zed 编辑器团队开源的 GPU 加速 Rust UI 框架，同时融合立即模式与保留模式两种范式。4,548 星的低体量项目今日 +948 星冲进前八，是本榜少见的非 AI 类高增量信号，Rust 桌面 UI 基建关注度明显上升。"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 92287,
+      "delta": "239 stars today",
+      "rank": 9,
+      "tags": [
+        "TypeScript",
+        "实时情报",
+        "数据可视化",
+        "MCP",
+        "地缘政治"
+      ],
+      "comment": "开源全球实时情报仪表盘，同时提供 REST API 与 MCP server，覆盖地缘政治、冲突、航运咽喉、市场与国家风险。九万星存量的数据看板项目今日 +239 星，“实时数据 + MCP 接入”的组合正在成为新的工具形态。"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 2995,
+      "delta": "201 stars today",
+      "rank": 10,
+      "tags": [
+        "TypeScript",
+        "AI编程",
+        "编程助手",
+        "LLM",
+        "MiniMax"
+      ],
+      "comment": "MiniMax 面向编码场景的项目，强调在成本与注意力预算约束下交付智能。今日 +201 星首次上榜，国产模型厂商继续加码 coding 赛道，但相对其他 AI 项目仍处早期体量。"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79430,
+      "delta": "238 stars today",
+      "rank": 11,
+      "tags": [
+        "Java",
+        "搜索引擎",
+        "分布式",
+        "数据库",
+        "基础设施"
+      ],
+      "comment": "Elastic 的分布式 RESTful 搜索引擎，长期是日志检索与可观测性的底座。上期第 12 本期第 11，+238 星与昨日基本持平，属存量项目的稳定流量；在 RAG 热潮下检索基础设施保持了持续存在感。"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 7404,
+      "delta": "1,102 stars today",
+      "rank": 12,
+      "tags": [
+        "TypeScript",
+        "本地AI",
+        "图像生成",
+        "视频生成",
+        "桌面应用"
+      ],
+      "comment": "桌面端一体化本地 AI 工作室，把聊天、图像/视频生成与编码 Agent 收进一个开源应用，免 Docker、免命令行、不依赖云。今日 +1,102 星较上期 +504 翻倍以上，隐私与离线优先的本地多模态套件拉新能力不减。"
+    }
+  ]
+}
