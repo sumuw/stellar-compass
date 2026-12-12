@@ -1,0 +1,264 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-11",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 36839,
+      "delta": "468 stars today",
+      "tags": [
+        "JavaScript",
+        "Agent",
+        "上下文管理",
+        "开发工具",
+        "SQLite"
+      ],
+      "comment": "本地插件把工具输出隔离在沙箱之外，用 SQLite FTS5 全文检索替代直接灌入上下文，宣称可减少 99% 字节占用，兼容 Claude Code、Codex、Gemini CLI 等十余种编码 Agent 且零遥测。本期蝉联榜首但日增 +468 只排第 8，榜单排序与星增量继续脱钩。"
+    },
+    {
+      "rank": 2,
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 85251,
+      "delta": "462 stars today",
+      "tags": [
+        "JavaScript",
+        "安全审计",
+        "Agent",
+        "技能包",
+        "Cloudflare"
+      ],
+      "comment": "Cloudflare 官方维护的编码 Agent 技能，主打多阶段安全审计，产出可独立验证、机器可读的审计结论。8.5 万星的存量体量本期 +462 重新上榜，厂商把安全能力封装成 Agent 技能包的趋势延续。"
+    },
+    {
+      "rank": 3,
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23064,
+      "delta": "1,556 stars today",
+      "tags": [
+        "Python",
+        "聊天机器人",
+        "Agent",
+        "知识库",
+        "插件系统"
+      ],
+      "comment": "面向 Discord、Telegram、企业微信、飞书、钉钉、QQ 等平台的生产级智能机器人框架，支持工作流与知识库编排、插件系统及多家模型接入。本期日增 +1,556 为全榜增量王，从上期第 1 退居第 3 但吸星势头明显放量。"
+    },
+    {
+      "rank": 4,
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 92943,
+      "delta": "675 stars today",
+      "tags": [
+        "TypeScript",
+        "实时情报",
+        "数据可视化",
+        "MCP",
+        "地缘政治"
+      ],
+      "comment": "开源全球实时情报仪表盘，同时提供 REST API 与 MCP server，覆盖地缘政治、冲突、航运咽喉、市场与国家风险。九万星存量的数据看板项目本期 +675，\"实时数据 + MCP 接入\"的组合持续吸星。"
+    },
+    {
+      "rank": 5,
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars": 23463,
+      "delta": "178 stars today",
+      "tags": [
+        "Python",
+        "AI技能",
+        "Agent",
+        "中文",
+        "多模型协作"
+      ],
+      "comment": "数字生命卡兹克开源的 AI Skills 合集，含 agent-cast 多模型协作、leader、storage-analyzer 等技能，兼容 Claude Code、Codex 及 40+ Agent。中文技能包赛道代表，本期 +178 星属低基数的稳定上榜。"
+    },
+    {
+      "rank": 6,
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 70825,
+      "delta": "1,279 stars today",
+      "tags": [
+        "Python",
+        "Agent",
+        "记忆",
+        "自学习",
+        "基础设施"
+      ],
+      "comment": "主打\"会学习的 Agent 记忆\"层，为智能体提供可积累的长期记忆与自我改进能力。本期 +1,279 星退居增量第三（上期 +2,235 为增量王），仍处第一梯队但增量回落，需确认是持续需求还是一次性传播。"
+    },
+    {
+      "rank": 7,
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1515,
+      "delta": "213 stars today",
+      "tags": [
+        "Python",
+        "Salesforce",
+        "Agent",
+        "技能包",
+        "开发工具"
+      ],
+      "comment": "Salesforce 官方维护的 Agent Skills 合集，针对 Agentforce Vibes 优化并兼容各类 AI 编码工具。上期仅 +6 星、本期放量到 +213，厂商技能包在低基数和关注回流中继续留存。"
+    },
+    {
+      "rank": 8,
+      "name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 3338,
+      "delta": "413 stars today",
+      "tags": [
+        "TypeScript",
+        "AI编程",
+        "编程助手",
+        "LLM",
+        "MiniMax"
+      ],
+      "comment": "MiniMax 面向编码场景的项目，强调在成本与注意力预算约束下交付智能。本期 +413 星较上期 +201 翻倍，国产模型厂商继续加码 coding 赛道，但相对其他 AI 项目仍处早期体量。"
+    },
+    {
+      "rank": 9,
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10047,
+      "delta": "24 stars today",
+      "tags": [
+        "Python",
+        "Agent",
+        "框架",
+        "隐私",
+        "本地部署"
+      ],
+      "comment": "面向高监管团队与\"想在自己电脑上跑 AI\"用户的开源 Python Agent 框架，可完全离线运行。本期 +24 星以极低增量上榜，属于存量项目的低活跃信号，关注度与上榜位次不匹配。"
+    },
+    {
+      "rank": 10,
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 209423,
+      "delta": "643 stars today",
+      "tags": [
+        "JavaScript",
+        "Agent",
+        "编程助手",
+        "代码质量",
+        "开发工具"
+      ],
+      "comment": "主张\"让 AI Agent 像屋里最懒的资深工程师一样思考——最好的代码是没写的代码\"。20 万星存量的观点型项目本期 +643，呼应了 AI 生成代码膨胀背景下的克制式工程反思。"
+    },
+    {
+      "rank": 11,
+      "name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 6032,
+      "delta": "33 stars today",
+      "tags": [
+        "Go",
+        "Agent",
+        "模型路由",
+        "基础设施",
+        "成本优化"
+      ],
+      "comment": "面向 Agent 系统的模型路由器，宣称在 50 毫秒内把每个 prompt 路由到合适模型、只改一个 endpoint 即可节省 40–70% 成本。本期 +33 星低增量上榜，模型路由正在成为 Agent 基建的新兴细分。"
+    },
+    {
+      "rank": 12,
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "Unknown",
+      "language": "Lua",
+      "stars": 2099,
+      "delta": "17 stars today",
+      "tags": [
+        "Lua",
+        "游戏工具",
+        "流放之路",
+        "桌面应用",
+        "开源"
+      ],
+      "comment": "简介来自推测：从仓库名与 Lua 语言判断，这是《流放之路 2》社区常用的离线角色/天赋规划工具 PathOfBuilding 的 PoE2 分支。本期 +17 星以极小体量上榜，是本期唯一非 AI 类游戏工具。"
+    },
+    {
+      "rank": 13,
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": 12135,
+      "delta": "1,312 stars today",
+      "tags": [
+        "CSS",
+        "AI副业",
+        "中文",
+        "教程",
+        "资源合集"
+      ],
+      "comment": "中英双语的 AI 副业项目合集，整理各类借助 AI 变现的 side gig 路径。本期 +1,312 星较上期 +1,184 继续放量，为全榜增量第二，热度来自主题传播而非代码工程本身。"
+    },
+    {
+      "rank": 14,
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 5413,
+      "delta": "1,080 stars today",
+      "tags": [
+        "Rust",
+        "UI框架",
+        "GPU渲染",
+        "前端",
+        "开源"
+      ],
+      "comment": "Zed 编辑器团队开源的 GPU 加速 Rust UI 框架，同时融合立即模式与保留模式两种范式。本期 +1,080 星较上期 +948 继续攀升，是本期非 AI 类里增量最高的信号，Rust 桌面 UI 基建关注度明显上升。"
+    },
+    {
+      "rank": 15,
+      "name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 17491,
+      "delta": "530 stars today",
+      "tags": [
+        "Swift",
+        "跨平台",
+        "iOS开发",
+        "开发工具",
+        "Xcode"
+      ],
+      "comment": "跨平台的 Xcode 替代品，可在 Linux、Windows、macOS 上用 SwiftPM 构建与部署 iOS 应用。新面孔且本期 +530 星，是本期又一条非 AI 类开发工具信号。"
+    }
+  ]
+}
