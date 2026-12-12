@@ -1,0 +1,20 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-11",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "items": [
+    {
+      "rank": 1,
+      "name": "本期无新增正式推荐",
+      "url": "https://www.workbuddy.cn",
+      "description": "今天没有发现达到正式推荐标准的新作品；12-11 当天的 Netflix 韩剧《梦响年代》与 Apple TV+《Timberlake》纪录片均无成型口碑，观察池里的《第二个信号》样本虽破 5,000 但仅播 3/8 集且国际端零分，不为凑数量放宽标准、不从观察池抽取作品冒充新增。",
+      "type": "简报",
+      "platform": "—",
+      "score": "—",
+      "tags": [],
+      "comment": ""
+    }
+  ]
+}
