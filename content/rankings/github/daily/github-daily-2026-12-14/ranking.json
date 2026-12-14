@@ -1,0 +1,308 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-14",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 103872,
+      "delta": "1,923 stars today",
+      "tags": [
+        "AI",
+        "视频编辑",
+        "TypeScript",
+        "开发工具",
+        "开源"
+      ],
+      "comment": "HeyGen 开源的代码驱动 AI 视频编辑器：写 HTML 即可渲染 MP4，既支持剪辑自有素材，也能通过 Claude Code / Codex 或免费 Studio 应用创作与二创视频。今日以 +1,923 空降榜首，是「编程式剪辑 + AIGC 视频」融合的强信号。",
+      "deltaStars": 1923,
+      "status": "return"
+    },
+    {
+      "rank": 2,
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 40215,
+      "delta": "1,524 stars today",
+      "tags": [
+        "Agent",
+        "上下文管理",
+        "JavaScript",
+        "开发工具",
+        "本地优先"
+      ],
+      "comment": "把工具输出隔离在编码 Agent 上下文窗口之外的本地插件，靠沙箱 + SQLite FTS5 检索实现「上下文体积减少 99%」，兼容十余种主流 CLI Agent 且零遥测。今日 +1,524 蝉联榜单前列，反映上下文成本控制已成 Agent 工程核心痛点。",
+      "deltaStars": 1524,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": -1
+    },
+    {
+      "rank": 3,
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 4875,
+      "delta": "773 stars today",
+      "tags": [
+        "自托管",
+        "客服系统",
+        "Go",
+        "开源",
+        "SaaS替代"
+      ],
+      "comment": "单文件二进制即可自托管的开源客服台，主打轻量与 Intercom / Zendesk / Chatwoot 替代。今日 +773 冲到第三，是「自托管 + 去 SaaS 化」工具持续升温的体现。",
+      "deltaStars": 773,
+      "status": "stay",
+      "prevRank": 12,
+      "rankChange": 9
+    },
+    {
+      "rank": 4,
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 12762,
+      "delta": "131 stars today",
+      "tags": [
+        "Rust",
+        "游戏",
+        "Minecraft",
+        "重写",
+        "开源"
+      ],
+      "comment": "用 Rust 重写的 Minecraft 26.3，属社区对经典游戏的高性能实现尝试。今日 +131 位列第四，排名靠前但增量偏低，热度更多来自话题性而非持续放量。",
+      "deltaStars": 131,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars": 29803,
+      "delta": "185 stars today",
+      "tags": [
+        "AI",
+        "Agent",
+        "技能包",
+        "Python",
+        "OpenAI"
+      ],
+      "comment": "OpenAI 官方为 Codex 维护的 Skills 目录，是 Agent「技能包」生态的官方标准化仓库。今日 +185 进入前五，官方下场制定技能规范，值得持续关注。",
+      "deltaStars": 185,
+      "status": "return"
+    },
+    {
+      "rank": 6,
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 79931,
+      "delta": "500 stars today",
+      "tags": [
+        "AI",
+        "Agent",
+        "免费额度",
+        "Python",
+        "多模型"
+      ],
+      "comment": "聚合 Claude Code、Codex、OpenCode 等十余种 harness 的免费 token 入口（宣称 13 亿+ 免费 token），新增原生浏览器会话与语音支持。回归榜单、今日 +500 近 8 万星，免费多模型路由仍是高关注赛道。",
+      "deltaStars": 500,
+      "status": "return"
+    },
+    {
+      "rank": 7,
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 14827,
+      "delta": "3,388 stars today",
+      "tags": [
+        "内容聚合",
+        "TypeScript",
+        "跨平台",
+        "客户端",
+        "开源"
+      ],
+      "comment": "跨平台成人内容聚合客户端，覆盖图集、视频、音声、小说与游戏资源，提供统一搜索、排行榜、离线下载和隐私保护。今日 +3,388 蝉联增量王（上期 +1,646 近乎翻倍放量），但上榜的是内容聚合类应用而非开发工具，属榜单异类信号。",
+      "deltaStars": 3388,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": -3
+    },
+    {
+      "rank": 8,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40697,
+      "delta": "553 stars today",
+      "tags": [
+        "LLM",
+        "Rust",
+        "本地推理",
+        "硬件选型",
+        "开发工具"
+      ],
+      "comment": "一条命令即可从数百个模型与供应商中筛出当前硬件跑得动的那一个，做本地推理的「选型器」。今日 +553，与端侧 / 本地模型部署热潮同步。",
+      "deltaStars": 553,
+      "status": "stay",
+      "prevRank": 7,
+      "rankChange": -1
+    },
+    {
+      "rank": 9,
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53993,
+      "delta": "672 stars today",
+      "tags": [
+        "安全",
+        "AI",
+        "渗透测试",
+        "TypeScript",
+        "Agent"
+      ],
+      "comment": "面向 Web 应用与 API 的 AI 渗透测试 Agent，能读源码、识别攻击面并执行真实漏洞利用以在上线前验证风险。今日 +672 连续在榜，安全垂类 Agent 热度延续。",
+      "deltaStars": 672,
+      "status": "stay",
+      "prevRank": 6,
+      "rankChange": -3
+    },
+    {
+      "rank": 10,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272230,
+      "delta": "676 stars today",
+      "tags": [
+        "Agent",
+        "Python",
+        "开源",
+        "LLM",
+        "个性化"
+      ],
+      "comment": "NousResearch 主打「随使用成长」的开源 Agent，27 万星是本榜体量最大的项目之一。今日 +676 回归榜单，头部 Agent 项目依靠生态惯性稳定吸星。",
+      "deltaStars": 676,
+      "status": "stay",
+      "prevRank": 8,
+      "rankChange": -2
+    },
+    {
+      "rank": 11,
+      "name": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars": 42567,
+      "delta": "110 stars today",
+      "tags": [
+        "下载工具",
+        "C++",
+        "P2P",
+        "开源",
+        "桌面应用"
+      ],
+      "comment": "经典开源 BitTorrent 客户端，长期稳定的老牌基建项目。今日 +110 再度上榜，属低增量常青树回归，与 AI 主线无关。",
+      "deltaStars": 110,
+      "status": "new"
+    },
+    {
+      "rank": 12,
+      "name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars": 78072,
+      "delta": "70 stars today",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Jupyter Notebook",
+        "开发文档",
+        "示例"
+      ],
+      "comment": "OpenAI 官方 API 示例与指南合集，是开发者接入 OpenAI 生态的入门必读。今日 +70 垫底区间，与 openai/skills 同日上榜，OpenAI 官方内容双席同现。",
+      "deltaStars": 70,
+      "status": "new"
+    },
+    {
+      "rank": 13,
+      "name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars": 157714,
+      "delta": "310 stars today",
+      "tags": [
+        "Android",
+        "C",
+        "设备控制",
+        "开源",
+        "桌面工具"
+      ],
+      "comment": "通过 USB / WiFi 显示并控制安卓设备的经典开源工具，免 root、低延迟。今日 +310 上榜，属与 AI 无关的老牌实用基建回归。",
+      "deltaStars": 310,
+      "status": "new"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-13",
+    "itemCount": 13,
+    "prevItemCount": 12,
+    "deltaTotal": 10815,
+    "prevDeltaTotal": 6605,
+    "deltaChangePct": 64,
+    "retained": 6,
+    "retainedNames": [
+      "mksglu/context-mode",
+      "abhinavxd/libredesk",
+      "twobirdsfly/Hentai-Park",
+      "AlexsJones/llmfit",
+      "KeygraphHQ/shannon",
+      "NousResearch/hermes-agent"
+    ],
+    "newCount": 4,
+    "newNames": [
+      "horizon-rust/horizon",
+      "qbittorrent/qBittorrent",
+      "openai/openai-cookbook",
+      "Genymobile/scrcpy"
+    ],
+    "returning": 3,
+    "returningNames": [
+      "heygen-com/hyperframes",
+      "openai/skills",
+      "Alishahryar1/free-claude-code"
+    ],
+    "dropped": 6,
+    "droppedNames": [
+      "DietrichGebert/ponytail",
+      "cloudflare/security-audit-skill",
+      "koala73/worldmonitor",
+      "shiyu-coder/Kronos",
+      "MervinPraison/PraisonAI",
+      "antoniaci/blackbird"
+    ],
+    "churnRate": 54
+  }
+}
