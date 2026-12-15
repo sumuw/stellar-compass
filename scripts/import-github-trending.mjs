@@ -76,13 +76,20 @@ async function run(sourceDir, targetRoot, overwrite) {
       assertCompleteItems(json, date);
 
       const { items, overview, observation } = await buildFromReport(date, markdown, json);
+      // 跨期数据只给新产出的 bundle：读同 category 已落地的历史 ranking.json 反推，
+      // 不回写任何历史文件。没有上期可对比时一个跨期字段都不写，页面保持空白。
+      const crossPeriod = await buildCrossPeriod(targetRoot, date, items);
+      const rankedItems = crossPeriod
+        ? items.map((entry, index) => ({ ...entry, ...crossPeriod.itemMeta[index] }))
+        : items;
       const ranking = {
         category: CATEGORY,
         period: PERIOD,
         date,
         source: 'github-trending',
         sourceUrl: SOURCE_URL,
-        items,
+        items: rankedItems,
+        ...(crossPeriod ? { summary: crossPeriod.summary } : {}),
       };
       const frontMatter = {
         title: `GitHub 每日趋势榜 ${date}`,
@@ -98,7 +105,7 @@ async function run(sourceDir, targetRoot, overwrite) {
         draft: false,
       };
       const indexContent = matterStringify(
-        renderIndexBody(items, overview, observation),
+        renderIndexBody(rankedItems, overview, observation, crossPeriod?.summary),
         frontMatter,
       );
 
@@ -119,6 +126,110 @@ async function run(sourceDir, targetRoot, overwrite) {
 
   console.log(`\nimport-github-trending: ${written} written, ${skipped} skipped, ${failed} failed`);
   if (failed > 0) process.exitCode = 1;
+}
+
+/**
+ * 从已落地的同 category 历史 ranking.json 反推跨期指标。
+ *
+ * 只读历史、不写历史：新 bundle 据此拿到环比 / 留存 / 新进 / 回归 / 出榜 /
+ * 换血率，以及每个项目的 status、prevRank、rankChange、deltaStars。
+ * 没有上期（例如空仓库或首次导入）时返回 null，字段整体缺席，模板与资料库
+ * 导入脚本都会把跨期模块留空。
+ */
+async function buildCrossPeriod(targetRoot, date, items) {
+  const dailyRoot = path.join(targetRoot, 'content', 'rankings', CATEGORY, PERIOD);
+  let entries;
+  try {
+    entries = await readdir(dailyRoot, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+
+  const history = [];
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
+    const match = /(\d{4}-\d{2}-\d{2})$/.exec(entry.name);
+    if (!match || match[1] >= date) continue;
+    try {
+      const data = JSON.parse(await readFile(path.join(dailyRoot, entry.name, 'ranking.json'), 'utf8'));
+      if (Array.isArray(data.items) && data.items.length > 0) {
+        history.push({ date: match[1], items: data.items });
+      }
+    } catch {
+      // 单个历史 bundle 损坏不该阻断新一期发布，跳过即可。
+    }
+  }
+  if (history.length === 0) return null;
+  history.sort((a, b) => a.date.localeCompare(b.date));
+
+  const prev = history[history.length - 1];
+  const prevNames = new Set(prev.items.map((entry) => entry.name));
+  const seenNames = new Set(history.flatMap((entry) => entry.items.map((item) => item.name)));
+  const currentNames = new Set(items.map((entry) => entry.name));
+  const prevRankByName = new Map(prev.items.map((entry) => [entry.name, entry.rank]));
+
+  const deltaTotal = items.reduce((sum, entry) => sum + deltaValue(entry), 0);
+  const prevDeltaTotal = prev.items.reduce((sum, entry) => sum + deltaValue(entry), 0);
+  const deltaChangePct = prevDeltaTotal > 0
+    ? Math.round(((deltaTotal - prevDeltaTotal) / prevDeltaTotal) * 100)
+    : null;
+
+  const retainedNames = items.filter((entry) => prevNames.has(entry.name)).map((entry) => entry.name);
+  const newNames = items.filter((entry) => !seenNames.has(entry.name)).map((entry) => entry.name);
+  const returningNames = items
+    .filter((entry) => seenNames.has(entry.name) && !prevNames.has(entry.name))
+    .map((entry) => entry.name);
+  const droppedNames = prev.items
+    .filter((entry) => !currentNames.has(entry.name))
+    .map((entry) => entry.name);
+
+  // 缺期时「上期」其实是最近一期有数据的榜单，标注间隔天数避免语义误导。
+  const prevGapDays = Math.round(
+    (Date.parse(`${date}T00:00:00Z`) - Date.parse(`${prev.date}T00:00:00Z`)) / 86400000,
+  );
+
+  const summary = {
+    prevDate: prev.date,
+    prevGapDays,
+    itemCount: items.length,
+    prevItemCount: prev.items.length,
+    deltaTotal,
+    prevDeltaTotal,
+    deltaChangePct,
+    retained: retainedNames.length,
+    retainedNames,
+    newCount: newNames.length,
+    newNames,
+    returning: returningNames.length,
+    returningNames,
+    dropped: droppedNames.length,
+    droppedNames,
+    churnRate: items.length > 0
+      ? Math.round(((newNames.length + returningNames.length) / items.length) * 100)
+      : 0,
+  };
+
+  const itemMeta = items.map((entry) => {
+    const meta = {};
+    const value = deltaValue(entry);
+    if (value > 0) meta.deltaStars = value;
+    if (prevNames.has(entry.name)) {
+      meta.status = 'stay';
+      const prevRank = prevRankByName.get(entry.name);
+      if (typeof prevRank === 'number') {
+        meta.prevRank = prevRank;
+        meta.rankChange = prevRank - entry.rank;
+      }
+    } else if (seenNames.has(entry.name)) {
+      meta.status = 'return';
+    } else {
+      meta.status = 'new';
+    }
+    return meta;
+  });
+
+  return { summary, itemMeta };
 }
 
 /**
@@ -667,7 +778,7 @@ function deltaValue(item) {
 
 // ---- 渲染 ----
 
-function renderIndexBody(items, overview, observation) {
+function renderIndexBody(items, overview, observation, summary) {
   const projects = items
     .map((item) => {
       // 与 skill 模板一致用表格承载字段；引入页 widening 之前先做单元格转义，
@@ -698,6 +809,7 @@ function renderIndexBody(items, overview, observation) {
     '',
     overview,
     '',
+    ...(summary ? [renderCrossPeriodSection(summary), ''] : []),
     '## 重点项目',
     '',
     projects,
@@ -707,6 +819,28 @@ function renderIndexBody(items, overview, observation) {
     observation,
     '',
   ].join('\n');
+}
+
+/** 跨期章节随新 bundle 落地；历史正文没有这一节，不回填。 */
+function renderCrossPeriodSection(summary) {
+  const number = (value) => Number(value ?? 0).toLocaleString('en-US');
+  const names = (values) => (values && values.length > 0 ? values.join('、') : '无');
+  const change = summary.deltaChangePct == null
+    ? '上期无日增数据，环比不适用'
+    : `${summary.deltaChangePct >= 0 ? '+' : ''}${summary.deltaChangePct}%`;
+  const lines = [
+    '## 跨期变化',
+    '',
+    `上期（${summary.prevDate}${summary.prevGapDays > 1 ? `，间隔 ${summary.prevGapDays} 天的最近一期` : ''}）${summary.prevItemCount} 席，本期 ${summary.itemCount} 席。`,
+    '',
+    `- 环比：日增合计 ${number(summary.deltaTotal)} 星，较上期 ${number(summary.prevDeltaTotal)} 星 ${change}。`,
+    `- 留存 ${summary.retained} 席：${names(summary.retainedNames)}。`,
+    `- 新上榜 ${summary.newCount} 个：${names(summary.newNames)}。`,
+  ];
+  if (summary.returning > 0) lines.push(`- 回归 ${summary.returning} 个：${names(summary.returningNames)}。`);
+  lines.push(`- 出榜 ${summary.dropped} 席：${names(summary.droppedNames)}。`);
+  lines.push(`- 换血率 ${summary.churnRate}%（新进含回归占本期比例，上期 ${summary.prevItemCount} 席出榜 ${summary.dropped} 席）。`);
+  return lines.join('\n');
 }
 
 /** 表格单元格里的竖线与换行会破坏 markdown 表格结构，必须转义。 */

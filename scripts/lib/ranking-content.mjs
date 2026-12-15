@@ -189,6 +189,53 @@ function validateRanking(ranking, frontMatter, errors) {
       errors.push(`${itemPath}.url must be an HTTPS URL`);
     }
   });
+
+  // 只有带 summary 的新 bundle 才需要跨期字段；历史 bundle 没有该对象，照常通过。
+  if (ranking.summary !== undefined) {
+    validateSummary(ranking.summary, errors);
+  }
+}
+
+const SUMMARY_NUMBER_FIELDS = [
+  'itemCount', 'prevItemCount', 'deltaTotal', 'prevDeltaTotal',
+  'retained', 'newCount', 'returning', 'dropped', 'churnRate',
+];
+
+const SUMMARY_NAME_FIELDS = [
+  ['retainedNames', 'retained'],
+  ['newNames', 'newCount'],
+  ['returningNames', 'returning'],
+  ['droppedNames', 'dropped'],
+];
+
+function validateSummary(summary, errors) {
+  const prefix = 'ranking.json summary';
+  if (!summary || typeof summary !== 'object' || Array.isArray(summary)) {
+    errors.push(`${prefix} must be an object`);
+    return;
+  }
+
+  if (!isNonEmptyString(summary.prevDate)) {
+    errors.push(`${prefix}.prevDate is required`);
+  }
+  for (const field of SUMMARY_NUMBER_FIELDS) {
+    if (typeof summary[field] !== 'number' || !Number.isFinite(summary[field])) {
+      errors.push(`${prefix}.${field} must be a number`);
+    }
+  }
+  for (const [names, count] of SUMMARY_NAME_FIELDS) {
+    if (!Array.isArray(summary[names])) {
+      errors.push(`${prefix}.${names} must be an array`);
+    } else if (typeof summary[count] === 'number' && summary[names].length !== summary[count]) {
+      errors.push(`${prefix}.${names} length must match ${count}`);
+    }
+  }
+  for (const optional of ['deltaChangePct', 'prevGapDays']) {
+    if (summary[optional] != null &&
+        (typeof summary[optional] !== 'number' || !Number.isFinite(summary[optional]))) {
+      errors.push(`${prefix}.${optional} must be a number or null`);
+    }
+  }
 }
 
 function hasDate(value) {
