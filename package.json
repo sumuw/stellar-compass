@@ -10,7 +10,9 @@
     "validate:content": "node scripts/validate-content.mjs",
     "test:content": "node --test tests/content-validation.test.mjs",
     "test:import": "node --test tests/import-reference-rankings.test.mjs",
-    "test": "npm run test:content && npm run test:import",
+    "test:cross-period": "node --test tests/cross-period.test.mjs",
+    "test:optimization": "node --test tests/optimization-fixes.test.mjs",
+    "test": "npm run test:content && npm run test:import && npm run test:cross-period && npm run test:optimization",
     "build": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/hugo.ps1 --gc --minify",
     "test:site": "node --test tests/site-output.test.mjs",
     "check": "npm run validate:content && npm test && npm run build && npm run test:site"

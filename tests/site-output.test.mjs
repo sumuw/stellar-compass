@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
-import { access, readFile } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+import { access, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
@@ -135,4 +137,114 @@ test('homepage stylesheet and image URLs preserve the project base path', async 
       `expected ${url} to include /stellar-compass/`,
     );
   }
+});
+
+test('历史 github 详情页保留统计层与机器可读层，跨期模块留空', async () => {
+  const detail = await readFile(
+    publicPath('rankings', 'github-daily-2026-12-13', 'index.html'),
+    'utf8',
+  );
+
+  for (const token of [
+    'class=ranking-stats', 'class=stat-card', 'class=bar-row',
+    'application/ld+json', 'class=section-toc', 'class=ranking-neighbors',
+    'og:title', 'og:description', 'aria-hidden=true',
+  ]) {
+    assert.ok(detail.includes(token), `expected ${token} on historical github page`);
+  }
+
+  // 历史没有 summary，所有跨期能力必须整块留空
+  for (const token of ['class=ranking-trend', 'class=rank-badge', '跨期变化']) {
+    assert.ok(!detail.includes(token), `historical page must not contain ${token}`);
+  }
+});
+
+test('film-radar 详情页统计层留空，表格保持原结构', async () => {
+  const detail = await readFile(
+    publicPath('rankings', 'film-radar-daily-2026-12-13', 'index.html'),
+    'utf8',
+  );
+
+  for (const token of [
+    'class=ranking-stats', 'class=stat-card', 'class=bar-row',
+    'class=delta-cell', 'class=lang-dot', 'class=ranking-trend',
+  ]) {
+    assert.ok(!detail.includes(token), `film-radar page must not contain ${token}`);
+  }
+  assert.match(detail, /榜单明细/);
+});
+
+test('带 summary 的新 bundle 按最新优化渲染（隔离构建）', async (t) => {
+  const hugo = join(projectRoot, '.tools', 'hugo', 'hugo.exe');
+  await access(hugo);
+
+  const root = await mkdtemp(join(tmpdir(), 'site-new-bundle-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const bundle = join(root, 'content', 'rankings', 'github', 'daily', 'github-daily-2026-12-14');
+  const out = join(root, 'public');
+  await mkdir(bundle, { recursive: true });
+
+  const mkItem = (rank, name, stars, delta, extra = {}) => ({
+    rank, name, url: `https://github.com/${name}`, description: `${name} 的简介`,
+    language: 'Python', stars, delta: `${delta} stars today`,
+    tags: ['Agent'], comment: `${name} 的简评`, ...extra,
+  });
+  const ranking = {
+    category: 'github', period: 'daily', date: '2026-12-14',
+    source: 'github-trending', sourceUrl: 'https://github.com/trending?since=daily',
+    items: [
+      mkItem(1, 'a/one', 1600, 600, { status: 'stay', prevRank: 3, rankChange: 2, deltaStars: 600 }),
+      mkItem(2, 'h/eight', 1400, 400, { status: 'new', deltaStars: 400 }),
+      mkItem(3, 'c/three', 1200, 300, { status: 'stay', prevRank: 2, rankChange: -1, deltaStars: 300 }),
+      mkItem(4, 'b/two', 1000, 200, { status: 'return', deltaStars: 200 }),
+    ],
+    summary: {
+      prevDate: '2026-12-11', prevGapDays: 3, itemCount: 4, prevItemCount: 4,
+      deltaTotal: 1500, prevDeltaTotal: 1500, deltaChangePct: 0,
+      retained: 2, retainedNames: ['a/one', 'c/three'],
+      newCount: 1, newNames: ['h/eight'],
+      returning: 1, returningNames: ['b/two'],
+      dropped: 2, droppedNames: ['e/five', 'f/six'], churnRate: 50,
+    },
+  };
+  await writeFile(join(bundle, 'ranking.json'), JSON.stringify(ranking), 'utf8');
+  await writeFile(join(bundle, 'index.md'), `---
+title: GitHub 每日趋势榜 2026-12-14
+description: 新 bundle 渲染验证
+date: '2026-12-14'
+rankingKey: '2026-12-14'
+slug: github-daily-2026-12-14
+categories:
+  - github
+periods:
+  - daily
+tags:
+  - GitHub
+---
+
+## 今日概览
+
+本期共 4 个项目。
+
+## 观察
+
+主题稳定。
+`, 'utf8');
+
+  const built = spawnSync(hugo, [
+    '--contentDir', join(root, 'content'), '--destination', out, '--gc', '--minify',
+  ], { cwd: projectRoot, encoding: 'utf8' });
+  assert.equal(built.status, 0, built.stderr + built.stdout);
+
+  const html = await readFile(join(out, 'rankings', 'github-daily-2026-12-14', 'index.html'), 'utf8');
+  assert.match(html, /\+0%/, '环比恰好持平不应显示成 —');
+  assert.match(html, /间隔 3 天/, '缺期时上期文案应标注间隔');
+  assert.match(html, /class=ranking-trend/);
+  assert.match(html, /badge-new/);
+  assert.match(html, /badge-return/);
+  assert.match(html, /↑2/);
+  assert.match(html, /↓1/);
+  assert.match(html, /aria-label=/, '名次徽标需带可访问标签');
+  assert.match(html, /stat-value stat-value-sm" title=/, '增量榜首需带完整名称提示');
+  assert.match(html, /og:title/);
 });
