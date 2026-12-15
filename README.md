@@ -69,7 +69,9 @@ draft: false
 ---
 ```
 
-`ranking.json` 必须包含 `category`、`period`、`date`、`source`、`sourceUrl` 和 `items`。每个榜单项必须提供连续的 `rank`，以及非空的 `name`、HTTPS `url` 和 `description`；可选字段包括 `language`、`stars`、`delta`、`tags` 和 `comment`。分类只允许 `github`、`movie`、`tv`、`ai`、`other`，周期只允许 `daily`、`weekly`、`monthly`。Markdown 与 JSON 中的分类、周期和日期键必须一致。
+`ranking.json` 必须包含 `category`、`period`、`date`、`source`、`sourceUrl` 和 `items`。每个榜单项必须提供连续的 `rank`，以及非空的 `name`、HTTPS `url` 和 `description`；可选字段包括 `language`、`stars`、`delta`、`tags`、`comment`，以及由导入脚本为**新生成 bundle** 计算的 `deltaStars`、`prevRank`、`status` 和 `rankChange`。分类只允许 `github`、`film-radar`、`movie`、`tv`、`ai`、`other`，周期只允许 `daily`、`weekly`、`monthly`。Markdown 与 JSON 中的分类、周期和日期键必须一致。
+
+新生成的 GitHub 日榜 bundle 还带顶层 `summary` 对象：`prevDate`、`prevGapDays`、`itemCount`、`prevItemCount`、`deltaTotal`、`prevDeltaTotal`、`deltaChangePct`、`retained`、`newCount`、`returning`、`dropped`、`churnRate`，以及 `retainedNames`、`newNames`、`returningNames`、`droppedNames` 四组名单。它由 `scripts/import-github-trending.mjs` 只读同分类已落地的历史 bundle 反推，用于页面的跨期变化模块；`summary` 存在时 `validate:content` 会校验数值字段与名单长度一致性。历史 bundle 不带 `summary` 属合法状态，对应模块在页面上留空，无需回填历史 JSON。
 
 新增或修改 bundle 后运行：
 
@@ -108,7 +110,7 @@ node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推�
 
 两个榜单互不影响：单个失败不会中断另一个；某榜当日没有产出（例如影视雷达零新增，导入脚本会跳过生成 bundle）时跳过发布，不算失败。
 
-定时任务只需产出两份原始报告到 `raw/` 下，再执行上面的命令即可。
+定时任务只需产出两份原始报告到 `raw/` 下，再执行上面的命令即可；新 bundle 的跨期指标、跨期正文章节与 NEW/↑↓ 徽标数据由导入脚本自动计算，不需要额外产出，也不需要回填历史 JSON。
 
 ## GitHub Pages
 
