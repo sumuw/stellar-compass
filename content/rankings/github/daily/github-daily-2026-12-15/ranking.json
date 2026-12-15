@@ -1,0 +1,269 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-15",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 15717,
+      "delta": "1,689 stars today",
+      "tags": [
+        "安全",
+        "AI",
+        "Agent",
+        "渗透测试",
+        "Python"
+      ],
+      "comment": "面向红队的自主黑客 Agent，可自动化串联攻击链以验证防御。今日 +1,689 空降榜首，安全垂类 Agent 在上期短暂退潮后以新形态重回顶端。",
+      "deltaStars": 1689,
+      "status": "return"
+    },
+    {
+      "rank": 2,
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 106490,
+      "delta": "3,188 stars today",
+      "tags": [
+        "AI",
+        "视频编辑",
+        "TypeScript",
+        "开发工具",
+        "开源"
+      ],
+      "comment": "HeyGen 开源的代码驱动 AI 视频编辑器，写 HTML 即可渲染 MP4，也支持剪辑自有素材与二创。今日 +3,188 蝉联增量王、较上期放量约 66%，编程式剪辑持续升温。",
+      "deltaStars": 3188,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": -1
+    },
+    {
+      "rank": 3,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272932,
+      "delta": "671 stars today",
+      "tags": [
+        "Agent",
+        "Python",
+        "开源",
+        "LLM",
+        "个性化"
+      ],
+      "comment": "NousResearch 主打「随使用成长」的开源 Agent，27 万星是本榜体量最大的项目之一。今日 +671 连续在榜（上期 +676 基本持平），头部 Agent 靠生态惯性稳定吸星。",
+      "deltaStars": 671,
+      "status": "stay",
+      "prevRank": 10,
+      "rankChange": 7
+    },
+    {
+      "rank": 4,
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 13863,
+      "delta": "1,215 stars today",
+      "tags": [
+        "Rust",
+        "游戏",
+        "Minecraft",
+        "重写",
+        "开源"
+      ],
+      "comment": "社区用 Rust 重写的 Minecraft 26.3。今日 +1,215 较上期 +131 暴涨约 9 倍，从上期的话题性上榜转为真实放量，Rust 游戏重写赛道关注度陡升。",
+      "deltaStars": 1215,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": 0
+    },
+    {
+      "rank": 5,
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 17230,
+      "delta": "2,655 stars today",
+      "tags": [
+        "内容聚合",
+        "TypeScript",
+        "跨平台",
+        "客户端",
+        "开源"
+      ],
+      "comment": "跨平台成人内容聚合客户端，覆盖图集、视频、音声、小说与游戏资源，提供统一搜索、离线下载和隐私保护。今日 +2,655 贡献全榜第二增量，但较上期 +3,388 回落约 22%，仍是榜单最显眼的异类应用。",
+      "deltaStars": 2655,
+      "status": "stay",
+      "prevRank": 7,
+      "rankChange": 2
+    },
+    {
+      "rank": 6,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338434,
+      "delta": "589 stars today",
+      "tags": [
+        "开发方法论",
+        "Agent",
+        "技能框架",
+        "Shell",
+        "开源"
+      ],
+      "comment": "把 Agent 技能框架与软件开发方法论打包的开源仓库，33 万星。今日 +589 回归榜单，技能/方法论类项目在头部持续占有一席之地。",
+      "deltaStars": 589,
+      "status": "return"
+    },
+    {
+      "rank": 7,
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 41083,
+      "delta": "970 stars today",
+      "tags": [
+        "Agent",
+        "上下文管理",
+        "JavaScript",
+        "开发工具",
+        "本地优先"
+      ],
+      "comment": "把工具输出隔离在编码 Agent 上下文窗口之外的本地插件，靠沙箱 + SQLite FTS5 检索实现上下文体积减少 99%。今日 +970 连续在榜（上期 +1,524 回落约 36%），上下文成本控制仍是刚需。",
+      "deltaStars": 970,
+      "status": "stay",
+      "prevRank": 2,
+      "rankChange": -5
+    },
+    {
+      "rank": 8,
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49416,
+      "delta": "109 stars today",
+      "tags": [
+        "金融",
+        "LLM",
+        "Python",
+        "基础模型",
+        "开源"
+      ],
+      "comment": "面向金融市场「语言」的基础模型，做金融时序与行情建模。今日 +109 重回榜单（上期出榜），低增量回归，属话题性常青项目。",
+      "deltaStars": 109,
+      "status": "return"
+    },
+    {
+      "rank": 9,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 348141,
+      "delta": "904 stars today",
+      "tags": [
+        "技能包",
+        "Agent",
+        "Shell",
+        "开发方法论",
+        "开源"
+      ],
+      "comment": "Matt Pocock 从个人 .agents 目录整理的「给真正工程师的技能包」。今日 +904 上榜，与 superpowers 形成技能/方法论双席，个人头部开发者的经验沉淀持续受追捧。",
+      "deltaStars": 904,
+      "status": "return"
+    },
+    {
+      "rank": 10,
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 1754,
+      "delta": "616 stars today",
+      "tags": [
+        "Rust",
+        "桌面客户端",
+        "Teams",
+        "开源",
+        "即时通讯"
+      ],
+      "comment": "原生微软 Teams 聊天客户端，主打快速与轻量。今日 +616 首次上榜，与 horizon 形成 Rust 双席，Rust 桌面客户端重写赛道再添一员。",
+      "deltaStars": 616,
+      "status": "new"
+    },
+    {
+      "rank": 11,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9107,
+      "delta": "232 stars today",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "插件",
+        "JavaScript",
+        "官方"
+      ],
+      "comment": "OpenAI 官方插件仓库。今日 +232 回归榜单，与技能包/方法论类项目同现，OpenAI 生态的插件规范再度进入视野。",
+      "deltaStars": 232,
+      "status": "return"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-14",
+    "prevGapDays": 1,
+    "itemCount": 11,
+    "prevItemCount": 13,
+    "deltaTotal": 12838,
+    "prevDeltaTotal": 10815,
+    "deltaChangePct": 19,
+    "retained": 5,
+    "retainedNames": [
+      "heygen-com/hyperframes",
+      "NousResearch/hermes-agent",
+      "horizon-rust/horizon",
+      "twobirdsfly/Hentai-Park",
+      "mksglu/context-mode"
+    ],
+    "newCount": 1,
+    "newNames": [
+      "danieldaeschle/rusty-teams"
+    ],
+    "returning": 5,
+    "returningNames": [
+      "BitterSecurity/Decepticon",
+      "obra/superpowers",
+      "shiyu-coder/Kronos",
+      "mattpocock/skills",
+      "openai/plugins"
+    ],
+    "dropped": 8,
+    "droppedNames": [
+      "abhinavxd/libredesk",
+      "openai/skills",
+      "Alishahryar1/free-claude-code",
+      "AlexsJones/llmfit",
+      "KeygraphHQ/shannon",
+      "qbittorrent/qBittorrent",
+      "openai/openai-cookbook",
+      "Genymobile/scrcpy"
+    ],
+    "churnRate": 55
+  }
+}
