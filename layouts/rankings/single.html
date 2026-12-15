@@ -1,4 +1,7 @@
 {{ define "main" }}
+  {{- $rankingResource := .Resources.Get "ranking.json" -}}
+  {{- $ranking := dict -}}
+  {{- with $rankingResource }}{{ $ranking = .Content | transform.Unmarshal }}{{ end -}}
   <article class="ranking-detail">
     <header class="ranking-detail-header">
       <p class="eyebrow">排行榜详情</p>
@@ -28,10 +31,55 @@
       {{- end }}
     </header>
 
+    {{ partial "ranking-stats.html" . }}
+    {{ partial "ranking-trend.html" . }}
+
+    {{- with .TableOfContents }}
+      <nav class="section-toc" aria-label="本页目录">
+        {{ . | replaceRE "</?nav[^>]*>" "" | safeHTML }}
+        <a href="#ranking-table-title">榜单明细</a>
+      </nav>
+    {{- end }}
+
     <div class="prose">
       {{ .Content }}
     </div>
 
     {{ partial "ranking-table.html" . }}
+
+    <footer class="ranking-detail-footer">
+      <div class="ranking-source">
+        {{- with index $ranking "sourceUrl" }}
+          <a href="{{ . }}" target="_blank" rel="noreferrer">数据来源</a>
+        {{- end }}
+        {{- with index $ranking "date" }}
+          <span>榜单归属日 {{ . }}</span>
+        {{- end }}
+        {{- with $rankingResource }}
+          <a href="{{ .RelPermalink }}">下载 ranking.json</a>
+        {{- end }}
+      </div>
+      {{- $category := index .Params.categories 0 -}}
+      {{- $siblings := where (where site.RegularPages "Type" "rankings") "Params.categories" "intersect" (slice $category) -}}
+      {{- $sorted := $siblings.ByDate -}}
+      {{- $prev := false -}}
+      {{- $next := false -}}
+      {{- range $position, $page := $sorted -}}
+        {{- if eq $page.RelPermalink $.RelPermalink -}}
+          {{- if gt $position 0 }}{{ $prev = index $sorted (sub $position 1) }}{{ end -}}
+          {{- if lt $position (sub (len $sorted) 1) }}{{ $next = index $sorted (add $position 1) }}{{ end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if or $prev $next }}
+        <nav class="ranking-neighbors" aria-label="相邻榜单">
+          {{- with $prev }}
+            <a href="{{ .RelPermalink }}">上一期 · {{ .Date.Format "2006-01-02" }}</a>
+          {{- end }}
+          {{- with $next }}
+            <a href="{{ .RelPermalink }}">下一期 · {{ .Date.Format "2006-01-02" }}</a>
+          {{- end }}
+        </nav>
+      {{- end }}
+    </footer>
   </article>
 {{ end }}

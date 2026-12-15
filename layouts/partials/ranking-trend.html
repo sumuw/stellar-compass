@@ -1,0 +1,79 @@
+{{- /*
+  跨期模块：只在 ranking.json 带 summary 的新 bundle 上渲染。
+  历史页面没有 summary，整块留空（不输出占位符、不显示破折号）。
+*/ -}}
+{{- $rankingResource := .Resources.Get "ranking.json" -}}
+{{- if $rankingResource -}}
+  {{- $ranking := $rankingResource.Content | transform.Unmarshal -}}
+  {{- with index $ranking "summary" -}}
+    {{- if .prevDate -}}
+      {{- $pct := index . "deltaChangePct" -}}
+      {{- $pctText := "—" -}}
+      {{- $pctClass := "" -}}
+      {{- if ne $pct nil -}}
+        {{- $pctText = printf "%+d%%" (int $pct) -}}
+        {{- if gt (int $pct) 0 }}{{ $pctClass = "is-up" }}{{ else if lt (int $pct) 0 }}{{ $pctClass = "is-down" }}{{ end -}}
+      {{- end -}}
+      {{- $gap := index . "prevGapDays" -}}
+      <section class="ranking-trend" aria-labelledby="ranking-trend-title">
+        <h2 id="ranking-trend-title">跨期变化</h2>
+        <p class="trend-caption">对比{{ if and $gap (gt (int $gap) 1) }}最近一期（间隔 {{ $gap }} 天）{{ else }}上期{{ end }} {{ .prevDate }}（{{ .prevItemCount }} 席 → 本期 {{ .itemCount }} 席）</p>
+        <div class="trend-grid">
+          <div class="trend-card">
+            <span class="trend-label">日增环比</span>
+            <span class="trend-value {{ $pctClass }}">{{ $pctText }}</span>
+            <span class="trend-note">{{ lang.FormatNumber 0 .deltaTotal }} / {{ lang.FormatNumber 0 .prevDeltaTotal }}</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">留存</span>
+            <span class="trend-value">{{ .retained }}</span>
+            <span class="trend-note">上期在榜</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">新进</span>
+            <span class="trend-value">{{ add .newCount .returning }}</span>
+            <span class="trend-note">新 {{ .newCount }} · 回归 {{ .returning }}</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">出榜</span>
+            <span class="trend-value">{{ .dropped }}</span>
+            <span class="trend-note">上期席位</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">换血率</span>
+            <span class="trend-value">{{ .churnRate }}%</span>
+            <span class="trend-note">新进占本期</span>
+          </div>
+        </div>
+        <div class="trend-names">
+          <div class="trend-name-group">
+            <h3>留存</h3>
+            <ul class="trend-name-list">
+              {{- range .retainedNames }}<li>{{ . }}</li>{{ else }}<li class="trend-empty">无</li>{{ end }}
+            </ul>
+          </div>
+          <div class="trend-name-group">
+            <h3>新上榜</h3>
+            <ul class="trend-name-list">
+              {{- range .newNames }}<li><span class="rank-badge badge-new">NEW</span>{{ . }}</li>{{ else }}<li class="trend-empty">无</li>{{ end }}
+            </ul>
+          </div>
+          {{- if .returningNames }}
+            <div class="trend-name-group">
+              <h3>回归</h3>
+              <ul class="trend-name-list">
+                {{- range .returningNames }}<li><span class="rank-badge badge-return">回归</span>{{ . }}</li>{{ end }}
+              </ul>
+            </div>
+          {{- end }}
+          <div class="trend-name-group">
+            <h3>出榜</h3>
+            <ul class="trend-name-list">
+              {{- range .droppedNames }}<li>{{ . }}</li>{{ else }}<li class="trend-empty">无</li>{{ end }}
+            </ul>
+          </div>
+        </div>
+      </section>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

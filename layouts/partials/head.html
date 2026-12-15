@@ -8,10 +8,25 @@
 <title>{{ $pageTitle }}</title>
 <meta name="description" content="{{ $description }}">
 <link rel="canonical" href="{{ .RelPermalink }}">
+<meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $pageTitle }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary">
 {{- with .OutputFormats.Get "rss" }}
   <link rel="alternate" type="{{ .MediaType.Type }}" title="{{ $pageTitle }}" href="{{ .RelPermalink }}">
 {{- end }}
 {{- with resources.Get "css/main.css" }}
   {{- $styles := . | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
+{{- end }}
+{{- with .Resources.Get "ranking.json" }}
+  {{- $ranking := .Content | transform.Unmarshal -}}
+  {{- $elements := slice -}}
+  {{- range $ranking.items -}}
+    {{- $elements = $elements | append (dict "@type" "ListItem" "position" .rank "name" .name "url" .url) -}}
+  {{- end -}}
+  {{- $schema := dict "@context" "https://schema.org" "@type" "ItemList" "name" $.Title "datePublished" $ranking.date "numberOfItems" (len $ranking.items) "itemListElement" $elements -}}
+  <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 {{- end }}

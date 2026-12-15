@@ -46,6 +46,13 @@
           {{- end }}
         </tbody>
         {{- else }}
+        {{- $maxDelta := 0 -}}
+        {{- range $ranking.items -}}
+          {{- $digits := replaceRE "[^0-9]" "" (index . "delta" | default "") -}}
+          {{- if $digits -}}
+            {{- with int $digits }}{{ if gt . $maxDelta }}{{ $maxDelta = . }}{{ end }}{{ end -}}
+          {{- end -}}
+        {{- end -}}
         <thead>
           <tr>
             <th scope="col">排名</th>
@@ -59,15 +66,46 @@
         </thead>
         <tbody>
           {{- range $ranking.items }}
+            {{- $item := . -}}
             <tr>
               <th scope="row">#{{ .rank }}</th>
               <td>
                 <a href="{{ .url }}" target="_blank" rel="noreferrer">{{ .name }}</a>
+                {{- $status := index $item "status" -}}
+                {{- if eq $status "new" -}}
+                  <span class="rank-badge badge-new" aria-label="新上榜">NEW</span>
+                {{- else if eq $status "return" -}}
+                  <span class="rank-badge badge-return" aria-label="回归上榜">回归</span>
+                {{- else if eq $status "stay" -}}
+                  {{- with index $item "rankChange" -}}
+                    {{- if gt . 0 -}}<span class="rank-badge badge-up" aria-label="名次上升 {{ . }} 位">↑{{ . }}</span>
+                    {{- else if lt . 0 -}}<span class="rank-badge badge-down" aria-label="名次下降 {{ mul . -1 }} 位">↓{{ mul . -1 }}</span>
+                    {{- end -}}
+                  {{- end -}}
+                {{- end -}}
                 {{- with .description }}<p>{{ . }}</p>{{ end }}
               </td>
-              <td>{{ .language | default "未标注" }}</td>
-              <td>{{ .stars | default "—" }}</td>
-              <td>{{ .delta | default "—" }}</td>
+              <td>
+                {{- with .language }}
+                  <span class="lang-cell"><span class="lang-dot" data-lang="{{ . }}" aria-hidden="true"></span>{{ . }}</span>
+                {{- else }}
+                  <span class="lang-cell"><span class="lang-dot" aria-hidden="true"></span>未标注</span>
+                {{- end }}
+              </td>
+              <td>{{ with index . "stars" }}{{ lang.FormatNumber 0 . }}{{ end }}</td>
+              <td>
+                {{- $raw := index . "delta" | default "" -}}
+                {{- $digits := replaceRE "[^0-9]" "" $raw -}}
+                {{- if and $digits (gt $maxDelta 0) -}}
+                  {{- $n := int $digits -}}
+                  <span class="delta-cell">
+                    <span class="delta-value">+{{ lang.FormatNumber 0 $n }}</span>
+                    <span class="delta-track"><span class="delta-fill" style="width: {{ div (mul $n 100) $maxDelta }}%"></span></span>
+                  </span>
+                {{- else -}}
+                  <span>{{ $raw }}</span>
+                {{- end -}}
+              </td>
               <td>
                 {{- with .tags }}
                   <ul class="tag-list">

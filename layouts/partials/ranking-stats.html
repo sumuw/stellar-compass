@@ -1,0 +1,114 @@
+{{- /*
+  榜单统计层：只从各 bundle 自带的 ranking.json 反推，不改历史数据、不改抓取脚本。
+  历史页面缺少数值字段时对应模块留空（不渲染），不显示占位破折号。
+*/ -}}
+{{- $rankingResource := .Resources.Get "ranking.json" -}}
+{{- if $rankingResource -}}
+  {{- $ranking := $rankingResource.Content | transform.Unmarshal -}}
+  {{- $category := index .Params.categories 0 -}}
+  {{- if eq $category "github" -}}
+    {{- $items := $ranking.items -}}
+    {{- $rows := slice -}}
+    {{- $total := newScratch -}}
+    {{- range $items -}}
+      {{- $raw := index . "delta" | default "" -}}
+      {{- $digits := replaceRE "[^0-9]" "" $raw -}}
+      {{- $n := 0 -}}
+      {{- if $digits }}{{ $n = int $digits }}{{ end -}}
+      {{- $rows = $rows | append (dict "name" .name "n" $n) -}}
+      {{- $total.Add "sum" $n -}}
+    {{- end -}}
+    {{- $sum := $total.Get "sum" | default 0 -}}
+
+    {{- $langCount := newScratch -}}
+    {{- range $items -}}
+      {{- $language := .language | default "未标注" -}}
+      {{- $current := 0 -}}
+      {{- with $langCount.Get "langs" -}}
+        {{- with index . $language }}{{ $current = . }}{{ end -}}
+      {{- end -}}
+      {{- $langCount.SetInMap "langs" $language (add $current 1) -}}
+    {{- end -}}
+    {{- $langRows := slice -}}
+    {{- range $language, $count := ($langCount.Get "langs") -}}
+      {{- $langRows = $langRows | append (dict "label" $language "count" $count) -}}
+    {{- end -}}
+    {{- $langRows = sort $langRows "count" "desc" -}}
+
+    {{- $top := sort $rows "n" "desc" | first 5 -}}
+    {{- $deltaMax := 0 -}}
+    {{- range $top }}{{ if gt .n $deltaMax }}{{ $deltaMax = .n }}{{ end }}{{ end -}}
+    {{- $langMax := 0 -}}
+    {{- range $langRows }}{{ if gt .count $langMax }}{{ $langMax = .count }}{{ end }}{{ end -}}
+
+    {{- if or (gt $sum 0) (gt (len $langRows) 0) -}}
+      <section class="ranking-stats" aria-labelledby="ranking-stats-title">
+        <h2 id="ranking-stats-title" class="sr-only">本期数据概览</h2>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span class="stat-label">上榜项目</span>
+            <span class="stat-value">{{ len $items }}</span>
+            <span class="stat-note">{{ $ranking.date }}</span>
+          </div>
+          {{- if gt $sum 0 -}}
+            <div class="stat-card">
+              <span class="stat-label">日增合计</span>
+              <span class="stat-value">{{ lang.FormatNumber 0 $sum }}</span>
+              <span class="stat-note">stars today</span>
+            </div>
+          {{- end -}}
+          {{- if gt (len $langRows) 0 -}}
+            <div class="stat-card">
+              <span class="stat-label">语言种类</span>
+              <span class="stat-value">{{ len $langRows }}</span>
+              <span class="stat-note">主导 {{ (index $langRows 0).label }}</span>
+            </div>
+          {{- end -}}
+          {{- if gt $sum 0 -}}
+            <div class="stat-card">
+              <span class="stat-label">增量榜首</span>
+              <span class="stat-value stat-value-sm" title="{{ (index $top 0).name }}">{{ (index $top 0).name }}</span>
+              <span class="stat-note">+{{ lang.FormatNumber 0 (index $top 0).n }}</span>
+            </div>
+          {{- end -}}
+        </div>
+
+        <div class="chart-grid">
+          {{- if gt (len $langRows) 0 -}}
+            <div class="chart-card">
+              <h3>语言分布</h3>
+              <ul class="bar-list">
+                {{- range $langRows -}}
+                  {{- $width := 0 -}}
+                  {{- if gt $langMax 0 }}{{ $width = div (mul .count 100) $langMax }}{{ end -}}
+                  <li class="bar-row">
+                    <span class="bar-label">{{ .label }}</span>
+                    <span class="bar-track"><span class="bar-fill bar-fill-lang" style="width: {{ $width }}%"></span></span>
+                    <span class="bar-value">{{ .count }}</span>
+                  </li>
+                {{- end -}}
+              </ul>
+            </div>
+          {{- end -}}
+          {{- if gt $deltaMax 0 -}}
+            <div class="chart-card">
+              <h3>日增 Top 5</h3>
+              <ul class="bar-list">
+                {{- range $top -}}
+                  {{- if gt .n 0 -}}
+                    {{- $width := div (mul .n 100) $deltaMax -}}
+                    <li class="bar-row bar-row-wide">
+                      <span class="bar-label bar-label-wide" title="{{ .name }}">{{ .name }}</span>
+                      <span class="bar-track"><span class="bar-fill bar-fill-delta" style="width: {{ $width }}%"></span></span>
+                      <span class="bar-value">{{ lang.FormatNumber 0 .n }}</span>
+                    </li>
+                  {{- end -}}
+                {{- end -}}
+              </ul>
+            </div>
+          {{- end -}}
+        </div>
+      </section>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
