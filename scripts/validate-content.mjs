@@ -14,6 +14,8 @@ const rankingsRoot = path.join(projectRoot, 'content', 'rankings');
 try {
   const bundlePaths = await discoverBundles(rankingsRoot);
   const errors = [];
+  // F 编号是影视库跨期唯一标识，重复会让档案页/去重/编号水位同时失真。
+  const seenFilmIds = new Map();
 
   for (const bundlePath of bundlePaths) {
     const bundle = await readBundle(bundlePath);
@@ -21,6 +23,19 @@ try {
 
     for (const error of validateBundle(bundle)) {
       errors.push(`${relativePath}: ${error}`);
+    }
+
+    if (bundle.ranking?.category === 'film-radar') {
+      for (const item of bundle.ranking.items ?? []) {
+        if (!item?.id) continue;
+        const id = String(item.id);
+        const owner = seenFilmIds.get(id);
+        if (owner) {
+          errors.push(`${relativePath}: F 编号 ${id} 与 ${owner} 重复`);
+        } else {
+          seenFilmIds.set(id, relativePath);
+        }
+      }
     }
   }
 

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "category": "film-radar",
+  "note": "影视雷达字段契约：importer 产出、validate-content 结构校验、validate-item-quality 内容质量校验三处共享。历史 bundle 不带 enhanced 字段与 summary 属合法状态，对应页面模块留空。",
+  "item": {
+    "required": ["rank", "name", "url", "description", "type", "platform", "score", "tags"],
+    "enhanced": ["id", "scoreValue", "scoreTier", "country", "year", "currentStatus", "releaseDate", "regionLimit"]
+  },
+  "score": {
+    "valueField": "scoreValue",
+    "tierField": "scoreTier",
+    "min": 0,
+    "max": 100,
+    "tiers": ["🏆", "🔥", "⭐", "🧪"]
+  },
+  "summary": {
+    "required": ["prevDate", "prevGapDays", "itemCount", "prevItemCount", "newCount", "newNames", "cumulativeRecommended", "observationPool", "nextId"],
+    "numberFields": ["prevGapDays", "itemCount", "prevItemCount", "newCount", "cumulativeRecommended", "observationPool"],
+    "stringFields": ["prevDate", "nextId"],
+    "listFields": [["newNames", "newCount"]]
+  },
+  "sources": [
+    "https://movie.douban.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.metacritic.com/"
+  ]
+}

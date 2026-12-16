@@ -23,13 +23,17 @@
 
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 import matter from 'gray-matter';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.join(__dirname, '..');
+
+const FILM_CONTRACT = JSON.parse(
+  readFileSync(path.join(projectRoot, 'skills', 'film-radar', 'fields.json'), 'utf8'),
+);
 
 const BRIEFING_PLACEHOLDER = '本期无新增正式推荐';
 
@@ -156,6 +160,18 @@ function filmRadarRules(items, errors) {
     }
     if (!Array.isArray(item?.tags) || item.tags.length === 0) {
       errors.push(`${label}: 缺少标签`);
+    }
+    // 新 bundle 的增强字段一旦出现就必须合法，避免图表/档案页拿到脏数值。
+    const score = FILM_CONTRACT.score;
+    if (item?.scoreValue !== undefined) {
+      const value = item.scoreValue;
+      if (typeof value !== 'number' || !Number.isFinite(value) ||
+          value < score.min || value > score.max) {
+        errors.push(`${label}: scoreValue 越界（${score.min}–${score.max}）`);
+      }
+    }
+    if (item?.scoreTier !== undefined && !score.tiers.includes(item.scoreTier)) {
+      errors.push(`${label}: scoreTier 不在契约等级内`);
     }
   });
 }

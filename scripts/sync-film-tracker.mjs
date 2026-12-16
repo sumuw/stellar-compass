@@ -22,7 +22,7 @@
  *   node scripts/sync-film-tracker.mjs --verbose       # 打印每期的提取结果
  */
 
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -30,6 +30,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const RAW_DIR = path.join(ROOT, 'raw', 'film-radar');
 const TRACKER_PATH = path.join(ROOT, 'skills', 'film-radar', 'status-tracker.json');
+// 影视库档案页的数据源：由状态库派生，不修改任何历史报告或 bundle。
+const LIBRARY_PATH = path.join(ROOT, 'data', 'film_library.json');
 
 const argv = process.argv.slice(2);
 const DRY_RUN = argv.includes('--dry-run');
@@ -341,6 +343,7 @@ async function main() {
   }
 
   await writeFile(TRACKER_PATH, `${JSON.stringify(trackerNext, null, 2)}\n`, 'utf8');
+  await writeFilmLibrary(trackerNext);
   console.log(`✓ 状态库已同步：${summary.worksBefore} → ${summary.worksAfter} 部（新增 ${summary.added}）`);
   console.log(`  报告覆盖：${summary.reports} 期，最新 ${summary.latestReportDate}`);
   console.log(`  编号水位：works 最大 ${summary.maxIdInWorks}，下一可用 ${summary.nextAvailable}`);
@@ -348,6 +351,33 @@ async function main() {
     const preview = added.slice(0, 12).join('、');
     console.log(`  新增编号：${preview}${added.length > 12 ? ` …等 ${added.length} 个` : ''}`);
   }
+}
+
+/** 从状态库派生影视库档案页数据；纯新增文件，不动历史内容。 */
+async function writeFilmLibrary(tracker) {
+  const works = (tracker.works ?? []).map((work) => ({
+    id: work.id ?? null,
+    title: work.title ?? '',
+    type: work.type ?? '',
+    country: work.country ?? '',
+    year: work.year ?? null,
+    platform: work.platform ?? '',
+    score: work.score ?? null,
+    tier: work.tier ?? null,
+    status: work.status ?? '',
+    firstRecommended: work.firstRecommended ?? '',
+    lastUpdated: work.lastUpdated ?? '',
+    currentStatus: work.currentStatus ?? '',
+    releaseDate: work.releaseDate ?? '',
+    source: work.source ?? '',
+  }));
+  await mkdir(path.dirname(LIBRARY_PATH), { recursive: true });
+  await writeFile(
+    LIBRARY_PATH,
+    `${JSON.stringify({ generatedFrom: 'skills/film-radar/status-tracker.json', total: works.length, works }, null, 2)}\n`,
+    'utf8',
+  );
+  console.log(`✓ 影视库档案数据已派生：${works.length} 部 → data/film_library.json`);
 }
 
 main().catch((err) => {

@@ -166,19 +166,48 @@ def stats_section(ranking):
             lines.append("")
         return "\n".join(lines)
 
-    platforms = {}
-    scores = []
-    for i in items:
-        platform = i.get("platform") or "未标注"
+    return film_stats_section(ranking)
+
+
+def film_score_value(item):
+    """优先用新 bundle 的数值字段；历史字符串 score 用正则反推，绝不编造。"""
+    value = item.get("scoreValue")
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return float(value)
+    match = re.search(r"(\d{1,3})\s*/\s*100", str(item.get("score") or ""))
+    return float(match.group(1)) if match else None
+
+
+def film_stats_section(ranking):
+    """影视渠道本期数据。站点统计层留空，资料库按影视字段输出（口径见文件头）。"""
+    items = ranking.get("items") or []
+    if not items:
+        return ""
+    real = [i for i in items if not i.get("briefing") and i.get("name") != "本期无新增正式推荐"]
+    if not real:
+        return ""
+    platforms, scores, tiers = {}, [], {}
+    for item in real:
+        platform = item.get("platform") or "未标注"
         platforms[platform] = platforms.get(platform, 0) + 1
-        score = i.get("score")
-        if isinstance(score, (int, float)):
-            scores.append(score)
+        value = film_score_value(item)
+        if value is not None:
+            scores.append(value)
+        tier = item.get("scoreTier")
+        if tier:
+            tiers[tier] = tiers.get(tier, 0) + 1
     lines = ["## 本期数据", "", "| 指标 | 数值 |", "|------|------|",
-             f"| 收录作品 | {len(items)} |", f"| 平台数 | {len(platforms)} |"]
+             f"| 收录作品 | {len(real)} |", f"| 平台数 | {len(platforms)} |"]
     if scores:
         lines.append(f"| 平均评分 | {round(sum(scores) / len(scores), 1)} |")
     lines.append("")
+    if tiers:
+        ordered = sorted(tiers.items(), key=lambda pair: (-pair[1], pair[0]))
+        maximum = ordered[0][1]
+        lines += ["### 推荐等级分布", "", "| 等级 | 作品数 | 分布 |", "|------|--------|------|"]
+        for tier, count in ordered:
+            lines.append(f"| {tier} | {count} | {bar(count, maximum)} |")
+        lines.append("")
     return "\n".join(lines)
 
 

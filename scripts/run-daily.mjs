@@ -56,7 +56,7 @@ const CATEGORIES = [
     importer: 'scripts/import-film-radar.mjs',
     slug: (date) => `film-radar-daily-${date}`,
     // 跨日状态：F 编号、观察池、去重的唯一事实源，必须跟着每天的记录入库
-    statePaths: ['skills/film-radar/status-tracker.json'],
+    statePaths: ['skills/film-radar/status-tracker.json', 'data/film_library.json'],
     // 状态库曾依赖 Agent 手工维护，2026-10-12 起中断 16 天（滞后→弃用→更滞后的
     // 死循环）。改为每天由脚本从归档报告派生，Agent 不再需要手写 JSON。
     stateSync: 'scripts/sync-film-tracker.mjs',

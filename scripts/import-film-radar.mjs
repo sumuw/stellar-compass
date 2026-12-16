@@ -18,7 +18,7 @@
  */
 
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -33,6 +33,14 @@ const SOURCE = 'automation-film-radar';
 const SOURCE_URL = 'https://www.workbuddy.cn';
 const FILE_PATTERN = /^daily-film-radar-(\d{4}-\d{2}-\d{2})\.md$/;
 const FULLWIDTH_SPACE = '\u3000';
+
+// 字段契约由 importer、validate-content、validate-item-quality 三处共享。
+// 历史 bundle 没有 enhanced 字段与 summary，页面据此留空，不回写历史。
+const FIELD_CONTRACT = JSON.parse(
+  readFileSync(path.join(projectRoot, 'skills', 'film-radar', 'fields.json'), 'utf8'),
+);
+const SOURCES = FIELD_CONTRACT.sources;
+const TRACKER_PATH = path.join(projectRoot, 'skills', 'film-radar', 'status-tracker.json');
 
 // 报告只给出平台名，不给出深链，因此映射到平台主页；不臆造具体播放页地址。
 const PLATFORM_URLS = [
@@ -94,8 +102,12 @@ async function main() {
         date,
         source: SOURCE,
         sourceUrl: SOURCE_URL,
+        sources: SOURCES,
         items: finalItems,
       };
+      // 只对新生成的 bundle 计算影视版跨期数据；历史 ranking.json 一律只读。
+      const summary = buildFilmSummary(targetRoot, date, finalItems);
+      if (summary) ranking.summary = summary;
       const frontMatter = {
         title: `今日全球高分影视雷达 ${date}`,
         description: buildDescription(finalItems, date, isBriefing),
@@ -181,6 +193,7 @@ function buildBriefingItem(markdown, date) {
     extractOneLiner(markdown) || `2026-${date.slice(5, 7)}-${date.slice(8)} 无新增正式推荐。`;
   return {
     rank: 1,
+    briefing: true,
     name: '本期无新增正式推荐',
     url: SOURCE_URL,
     description: summary,
@@ -238,21 +251,26 @@ function splitEntries(sectionLines) {
 const ID_FIELD_PATTERN = /^(?:[-*]\s+|\|\s*)?(?:\*\*)?\s*作品编号\s*(?:\*\*)?\s*(?::|\uFF1A)/;
 
 // 顶格纯文本字段（`作品编号：**F073**`）用白名单识别，避免把正文句子里的冒号当字段。
+// 同一份白名单也用于正文排版：把连续字段行转成两列表格，避免 Goldmark 把它们合成一整段。
+const FIELD_LABELS = [
+  '作品编号',
+  '综合推荐指数',
+  '推荐等级',
+  '类型',
+  '国家/地区',
+  '年份',
+  '当前状态',
+  '首播/上线日期',
+  '首播日期',
+  '当前播出进度',
+  '可观看平台',
+  '流媒体地区限制',
+];
 const PLAIN_FIELD_PATTERN = new RegExp(
-  `^(?:\\*\\*)?(${[
-    '作品编号',
-    '综合推荐指数',
-    '推荐等级',
-    '类型',
-    '国家/地区',
-    '年份',
-    '当前状态',
-    '首播/上线日期',
-    '首播日期',
-    '当前播出进度',
-    '可观看平台',
-    '流媒体地区限制',
-  ].join('|')})(?:\\*\\*)?\\s*(?::|\\uFF1A)\\s*(.+)$`,
+  `^(?:\\*\\*)?(${FIELD_LABELS.join('|')})(?:\\*\\*)?\\s*(?::|\\uFF1A)\\s*(.+)$`,
+);
+const WORK_FIELD_LINE = new RegExp(
+  `^(?:[-*]\\s+|\\|\\s*)?(?:\\*\\*)?(${FIELD_LABELS.join('|')})(?:\\*\\*)?\\s*(?::|\\uFF1A)\\s*(.+)$`,
 );
 
 function isWorkBlock(block) {
@@ -272,9 +290,9 @@ function buildItem(entry, fallbackRank) {
   const type = cleanValue(fields.get('类型'));
   const region = cleanValue(fields.get('国家/地区'));
   const platform = cleanValue(fields.get('可观看平台'));
-  const score = buildScore(fields);
+  const parsedScore = parseScore(fields);
 
-  return {
+  const item = {
     rank: fallbackRank,
     ...(id ? { id } : {}),
     name,
@@ -282,10 +300,26 @@ function buildItem(entry, fallbackRank) {
     description: buildItemDescription(ratings, fields),
     type: type || '未标注',
     platform: platform || '暂无可靠数据',
-    score: score || '暂无可靠数据',
+    score: parsedScore.score || '暂无可靠数据',
     tags: buildTags(type, region),
     comment: [why, audience ? `适合谁：${audience}` : ''].filter(Boolean).join(' '),
   };
+
+  // enhanced 字段：只在新生成的 bundle 上写入，供统计层/图表/档案/排序使用。
+  // 历史 bundle 没有这些字段，模板据此留空，不做回填。
+  if (parsedScore.scoreValue !== null) item.scoreValue = parsedScore.scoreValue;
+  if (parsedScore.scoreTier) item.scoreTier = parsedScore.scoreTier;
+  const year = Number.parseInt(cleanValue(fields.get('年份')), 10);
+  if (Number.isFinite(year)) item.year = year;
+  for (const [key, value] of Object.entries({
+    country: region,
+    currentStatus: cleanValue(fields.get('当前状态')),
+    releaseDate: cleanValue(fields.get('首播/上线日期') || fields.get('首播日期')),
+    regionLimit: cleanValue(fields.get('流媒体地区限制')),
+  })) {
+    if (value) item[key] = value;
+  }
+  return item;
 }
 
 function parseHeading(heading) {
@@ -411,15 +445,76 @@ function normalizeId(value) {
   return match ? match[1] : null;
 }
 
-function buildScore(fields) {
+/**
+ * 推荐指数同时产出展示字符串与可计算字段。
+ * 历史上 score 有 8 种写法（92/100 🔥、92 / 100 🔥、87/100 ⭐ 推荐…），
+ * 全部字符串导致排序、图表、平均评分都做不了。
+ */
+function parseScore(fields) {
   const index = cleanValue(fields.get('综合推荐指数'));
   const level = cleanValue(fields.get('推荐等级'));
-  if (!index) return '';
+  if (!index) return { score: '', scoreValue: null, scoreTier: null };
   // 等级图标跨多个 Unicode 区间：🏆🔥🧪 在 1F3xx/1F9xx，⭐ 在 2B50。
   const emoji = level
     ? (level.match(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}]/gu) ?? [])[0]
     : null;
-  return emoji ? `${index} ${emoji}` : index;
+  const tier = emoji && FIELD_CONTRACT.score.tiers.includes(emoji) ? emoji : null;
+  const match = /(\d{1,3})/.exec(index);
+  let scoreValue = match ? Number.parseInt(match[1], 10) : null;
+  if (scoreValue !== null &&
+      (scoreValue < FIELD_CONTRACT.score.min || scoreValue > FIELD_CONTRACT.score.max)) {
+    scoreValue = null;
+  }
+  return {
+    score: emoji ? `${index} ${emoji}` : index,
+    scoreValue,
+    scoreTier: tier,
+  };
+}
+
+/**
+ * 影视版跨期数据：只读同分类已落地的历史 ranking.json 与脚本派生的状态库，
+ * 不写任何历史文件。没有上期可对比时整体缺席，页面对应模块留空。
+ */
+function buildFilmSummary(targetRoot, date, items) {
+  const dailyRoot = path.join(targetRoot, 'content', 'rankings', CATEGORY, PERIOD);
+  let previous = null;
+  try {
+    for (const slug of readdirSync(dailyRoot).sort()) {
+      const jsonPath = path.join(dailyRoot, slug, 'ranking.json');
+      if (!existsSync(jsonPath)) continue;
+      const candidate = JSON.parse(readFileSync(jsonPath, 'utf8'));
+      if (candidate.date && candidate.date < date && (!previous || candidate.date > previous.date)) {
+        previous = candidate;
+      }
+    }
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  if (!previous) return null;
+
+  const tracker = JSON.parse(readFileSync(TRACKER_PATH, 'utf8'));
+  const stats = tracker.stats ?? {};
+  const maxId = (tracker.works ?? []).reduce((max, work) => {
+    const num = /^F(\d{2,4})$/.exec(work.id ?? '')?.[1];
+    return num ? Math.max(max, Number.parseInt(num, 10)) : max;
+  }, 0);
+  const realItems = items.filter((item) => !item.briefing);
+  const prevItems = (previous.items ?? []).filter((item) => item.name !== '本期无新增正式推荐');
+  const dayMs = 24 * 60 * 60 * 1000;
+  const gap = Math.round((Date.parse(`${date}T00:00:00Z`) - Date.parse(`${previous.date}T00:00:00Z`)) / dayMs);
+
+  return {
+    prevDate: previous.date,
+    prevGapDays: gap,
+    itemCount: realItems.length,
+    prevItemCount: prevItems.length,
+    newCount: realItems.length,
+    newNames: realItems.map((item) => item.name),
+    cumulativeRecommended: stats.totalRecommended ?? (tracker.works ?? []).length,
+    observationPool: stats.observationPool ?? 0,
+    nextId: `F${String(maxId + 1).padStart(3, '0')}`,
+  };
 }
 
 function buildItemDescription(ratings, fields) {
@@ -509,7 +604,37 @@ const BRIEFING_SECTION_ORDER = [
 
 function renderBody(markdown, isBriefing, roles) {
   const body = stripLeadingHeading(markdown);
-  return isBriefing ? reorderBriefingSections(body, roles) : body;
+  return isBriefing ? reorderBriefingSections(body, roles) : normalizeWorkFieldTables(body);
+}
+
+/**
+ * 报告里的作品字段是多行「字段：值」，Goldmark 会把它们渲染成一整段连续文字，
+ * 长页面上很难扫读。这里转成两列 Markdown 表格（unsafe=false，不塞 HTML），
+ * 只影响新生成的 bundle 正文，历史 index.md 保持原样。
+ */
+function normalizeWorkFieldTables(body) {
+  const lines = body.split(/\r?\n/);
+  const output = [];
+  let pending = [];
+  const flush = () => {
+    if (pending.length === 0) return;
+    output.push('| 字段 | 值 |', '|------|----|');
+    for (const [key, value] of pending) output.push(`| ${key} | ${value.replace(/\|/g, '\\|')} |`);
+    output.push('');
+    pending = [];
+  };
+
+  for (const line of lines) {
+    const match = WORK_FIELD_LINE.exec(line.trim());
+    if (match) {
+      pending.push([match[1], match[2].replace(/\*\*/g, '').trim()]);
+      continue;
+    }
+    flush();
+    output.push(line);
+  }
+  flush();
+  return output.join('\n');
 }
 
 function reorderBriefingSections(body, roles) {

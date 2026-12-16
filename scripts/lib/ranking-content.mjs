@@ -1,7 +1,15 @@
+import { readFileSync } from 'node:fs';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 import matter from 'gray-matter';
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+// 影视字段契约由 importer、结构校验、内容质量校验三处共享。
+const FILM_CONTRACT = JSON.parse(
+  readFileSync(path.join(projectRoot, 'skills', 'film-radar', 'fields.json'), 'utf8'),
+);
 
 const allowedCategories = new Set(['github', 'movie', 'tv', 'ai', 'film-radar', 'other']);
 const allowedPeriods = new Set(['daily', 'weekly', 'monthly']);
@@ -190,9 +198,69 @@ function validateRanking(ranking, frontMatter, errors) {
     }
   });
 
+  // 影视雷达的增强字段只在新 bundle 上按契约校验；历史 bundle 没有这些字段，照常通过。
+  if (ranking.category === 'film-radar') {
+    validateFilmItems(ranking, errors);
+  }
+
   // 只有带 summary 的新 bundle 才需要跨期字段；历史 bundle 没有该对象，照常通过。
   if (ranking.summary !== undefined) {
-    validateSummary(ranking.summary, errors);
+    if (ranking.category === 'film-radar') validateFilmSummary(ranking.summary, errors);
+    else validateSummary(ranking.summary, errors);
+  }
+}
+
+function validateFilmItems(ranking, errors) {
+  const { score } = FILM_CONTRACT;
+  ranking.items.forEach((item, index) => {
+    const itemPath = `ranking.json items[${index}]`;
+    if (item?.id !== undefined && !/^F\d{2,4}$/.test(String(item.id))) {
+      errors.push(`${itemPath}.id must match F001 style`);
+    }
+    if (item?.scoreValue !== undefined) {
+      const value = item.scoreValue;
+      if (typeof value !== 'number' || !Number.isFinite(value) ||
+          value < score.min || value > score.max) {
+        errors.push(`${itemPath}.scoreValue must be a number between ${score.min} and ${score.max}`);
+      }
+    }
+    if (item?.scoreTier !== undefined && !score.tiers.includes(item.scoreTier)) {
+      errors.push(`${itemPath}.scoreTier must be one of ${score.tiers.join('/')}`);
+    }
+  });
+}
+
+function validateFilmSummary(summary, errors) {
+  const contract = FILM_CONTRACT.summary;
+  const prefix = 'ranking.json summary';
+  if (!summary || typeof summary !== 'object' || Array.isArray(summary)) {
+    errors.push(`${prefix} must be an object`);
+    return;
+  }
+  for (const field of contract.required) {
+    if (summary[field] === undefined || summary[field] === null) {
+      errors.push(`${prefix}.${field} is required`);
+    }
+  }
+  for (const field of contract.numberFields) {
+    if (typeof summary[field] !== 'number' || !Number.isFinite(summary[field])) {
+      errors.push(`${prefix}.${field} must be a number`);
+    }
+  }
+  for (const field of contract.stringFields) {
+    if (!isNonEmptyString(summary[field])) {
+      errors.push(`${prefix}.${field} must be a non-empty string`);
+    }
+  }
+  for (const [names, count] of contract.listFields) {
+    if (!Array.isArray(summary[names])) {
+      errors.push(`${prefix}.${names} must be an array`);
+    } else if (typeof summary[count] === 'number' && summary[names].length !== summary[count]) {
+      errors.push(`${prefix}.${names} length must match ${count}`);
+    }
+  }
+  if (summary.nextId != null && !/^F\d{2,4}$/.test(String(summary.nextId))) {
+    errors.push(`${prefix}.nextId must match F001 style`);
   }
 }
 
