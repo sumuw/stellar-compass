@@ -189,6 +189,7 @@ async function gateUnitTests() {
     'tests/film-tracker-sync.test.mjs',
     'tests/cross-period.test.mjs',
     'tests/optimization-fixes.test.mjs',
+    'tests/film-radar-optimization.test.mjs',
   ]);
   const pass = (stdout.match(/# pass:\s*(\d+)/) || [])[1];
   const fail = (stdout.match(/# fail:\s*(\d+)/) || [])[1];
