@@ -73,6 +73,10 @@ draft: false
 
 新生成的 GitHub 日榜 bundle 还带顶层 `summary` 对象：`prevDate`、`prevGapDays`、`itemCount`、`prevItemCount`、`deltaTotal`、`prevDeltaTotal`、`deltaChangePct`、`retained`、`newCount`、`returning`、`dropped`、`churnRate`，以及 `retainedNames`、`newNames`、`returningNames`、`droppedNames` 四组名单。它由 `scripts/import-github-trending.mjs` 只读同分类已落地的历史 bundle 反推，用于页面的跨期变化模块；`summary` 存在时 `validate:content` 会校验数值字段与名单长度一致性。历史 bundle 不带 `summary` 属合法状态，对应模块在页面上留空，无需回填历史 JSON。
 
+影视雷达的字段契约集中在 `skills/film-radar/fields.json`，由导入脚本、结构校验与内容质量校验三处共享。新生成的影视 bundle 额外带 `sources`（真实数据来源列表）、item 级 `id`、`scoreValue`（0–100 数值）、`scoreTier`（🏆/🔥/⭐/🧪）、`country`、`year`、`currentStatus`、`releaseDate`、`regionLimit`，以及顶层影视版 `summary`（`prevDate`、`prevGapDays`、`itemCount`、`prevItemCount`、`newCount`、`newNames`、`cumulativeRecommended`、`observationPool`、`nextId`）。历史 bundle 不带这些字段属合法状态：统计层、影视累计层与评分条留空，不回填历史 JSON。零新增日的占位条目带 `briefing` 标记，明细表按空状态展示。
+
+`/films/` 是影视库档案页，数据由 `scripts/sync-film-tracker.mjs` 从 `skills/film-radar/status-tracker.json` 派生到 `data/film_library.json`，提供按片名、类型、等级、年份筛选的 96 部作品档案，与日报的「当天视角」互补。该数据文件随每日发布一并提交。
+
 新增或修改 bundle 后运行：
 
 ```powershell
@@ -110,7 +114,7 @@ node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推�
 
 两个榜单互不影响：单个失败不会中断另一个；某榜当日没有产出（例如影视雷达零新增，导入脚本会跳过生成 bundle）时跳过发布，不算失败。
 
-定时任务只需产出两份原始报告到 `raw/` 下，再执行上面的命令即可；新 bundle 的跨期指标、跨期正文章节与 NEW/↑↓ 徽标数据由导入脚本自动计算，不需要额外产出，也不需要回填历史 JSON。
+定时任务只需产出两份原始报告到 `raw/` 下，再执行上面的命令即可；新 bundle 的跨期指标、跨期正文章节与 NEW/↑↓ 徽标数据由导入脚本自动计算，影视新 bundle 的数值评分、结构化字段、影视累计层与档案数据同样由脚本派生，不需要额外产出，也不需要回填历史 JSON。
 
 ## GitHub Pages
 
