@@ -1,0 +1,37 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-16",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "sources": [
+    "https://movie.douban.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.metacritic.com/"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "briefing": true,
+      "name": "本期无新增正式推荐",
+      "url": "https://www.workbuddy.cn",
+      "description": "2026-12-16 无新增正式推荐。",
+      "type": "简报",
+      "platform": "—",
+      "score": "—",
+      "tags": [],
+      "comment": ""
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-15",
+    "prevGapDays": 1,
+    "itemCount": 0,
+    "prevItemCount": 1,
+    "newCount": 0,
+    "newNames": [],
+    "cumulativeRecommended": 96,
+    "observationPool": 63,
+    "nextId": "F100"
+  }
+}
