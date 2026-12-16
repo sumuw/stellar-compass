@@ -1,0 +1,288 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-16",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9962,
+      "delta": "621 stars today",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "插件",
+        "JavaScript",
+        "官方"
+      ],
+      "comment": "OpenAI 官方插件仓库。今日 +621 连续第二日在榜（上期 +232，近 3 倍放量）并升至榜首，插件生态规范关注度回升。",
+      "deltaStars": 621,
+      "status": "stay",
+      "prevRank": 11,
+      "rankChange": 10
+    },
+    {
+      "rank": 2,
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2515,
+      "delta": "830 stars today",
+      "tags": [
+        "Rust",
+        "桌面客户端",
+        "Teams",
+        "即时通讯",
+        "开源"
+      ],
+      "comment": "原生微软 Teams 聊天客户端，主打快速轻量。今日 +830 较上期 +616 放量约 35%，连续第二日在榜并升至第 2，Rust 桌面客户端赛道持续升温。",
+      "deltaStars": 830,
+      "status": "stay",
+      "prevRank": 10,
+      "rankChange": 8
+    },
+    {
+      "rank": 3,
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 108392,
+      "delta": "2,126 stars today",
+      "tags": [
+        "AI",
+        "视频编辑",
+        "TypeScript",
+        "开发工具",
+        "开源"
+      ],
+      "comment": "HeyGen 开源的代码驱动 AI 视频编辑器，写 HTML 即可渲染 MP4。今日 +2,126 蝉联全榜第二增量，但较上期 +3,188 回落约 33%，仍是编程式剪辑的热门项目。",
+      "deltaStars": 2126,
+      "status": "stay",
+      "prevRank": 2,
+      "rankChange": -1
+    },
+    {
+      "rank": 4,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 71146,
+      "delta": "899 stars today",
+      "tags": [
+        "Claude Code",
+        "开发方法论",
+        "Agent",
+        "最佳实践",
+        "HTML"
+      ],
+      "comment": "从「vibe coding」走向「agentic engineering」的 Claude Code 实践笔记，7.1 万星首次进榜即 +899。头部体量的新面孔，反映 Agent 工程方法论的持续需求。",
+      "deltaStars": 899,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 349477,
+      "delta": "1,313 stars today",
+      "tags": [
+        "技能包",
+        "Agent",
+        "Shell",
+        "开发方法论",
+        "开源"
+      ],
+      "comment": "Matt Pocock 从个人 .agents 目录整理的「给真正工程师的技能包」。今日 +1,313 较上期 +904 放量约 45%，35 万星体量仍保持高增量，个人开发者经验沉淀持续受追捧。",
+      "deltaStars": 1313,
+      "status": "stay",
+      "prevRank": 9,
+      "rankChange": 4
+    },
+    {
+      "rank": 6,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 17717,
+      "delta": "2,615 stars today",
+      "tags": [
+        "安全",
+        "AI",
+        "Agent",
+        "渗透测试",
+        "Python"
+      ],
+      "comment": "面向红队的自主黑客 Agent，可自动化串联攻击链验证防御。今日 +2,615 较上期 +1,689 放量约 55%，蝉联全榜增量王，但仅列第 6，安全 Agent 热度与排名脱钩。",
+      "deltaStars": 2615,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": -5
+    },
+    {
+      "rank": 7,
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1836,
+      "delta": "521 stars today",
+      "tags": [
+        "C#",
+        "桌面客户端",
+        "Teams",
+        "Avalonia",
+        "开源"
+      ],
+      "comment": "基于 Avalonia 的开源 C#/.NET IDE，自带 Roslyn 编辑器、调试器、性能分析器与 MCP 服务。今日 +521 首次上榜，C# 罕见进入本榜，跨平台开发工具再添新丁。",
+      "deltaStars": 521,
+      "status": "new"
+    },
+    {
+      "rank": 8,
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14747,
+      "delta": "1,040 stars today",
+      "tags": [
+        "Rust",
+        "游戏",
+        "Minecraft",
+        "重写",
+        "开源"
+      ],
+      "comment": "社区用 Rust 重写的 Minecraft 26.3。今日 +1,040 连续第二日在榜（上期 +1,215 微降约 14%），Rust 游戏重写赛道热度企稳。",
+      "deltaStars": 1040,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": -4
+    },
+    {
+      "rank": 9,
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "Unknown",
+      "language": "Python",
+      "stars": 10846,
+      "delta": "170 stars today",
+      "tags": [
+        "RAG",
+        "Agent",
+        "教程",
+        "Python",
+        "LLM"
+      ],
+      "comment": "名称指向「生产级 Agentic RAG 实战课程」，简介缺失（简介来自推测）。今日 +170 回归榜单，上次上榜为 10-03，低增量属话题性常青教育项目。",
+      "deltaStars": 170,
+      "status": "return"
+    },
+    {
+      "rank": 10,
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3338,
+      "delta": "6 stars today",
+      "tags": [
+        "LLM",
+        "推理",
+        "vLLM",
+        "华为昇腾",
+        "Python"
+      ],
+      "comment": "社区维护的 vLLM 华为昇腾硬件插件。今日仅 +6 星却排到第 10，是排序权重与单日增量极端脱钩的一例，国产 AI 硬件生态进入视野。",
+      "deltaStars": 6,
+      "status": "new"
+    },
+    {
+      "rank": 11,
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40431,
+      "delta": "77 stars today",
+      "tags": [
+        "安全",
+        "漏洞扫描",
+        "Kubernetes",
+        "Go",
+        "DevSecOps"
+      ],
+      "comment": "覆盖容器、Kubernetes、代码仓库与云的漏洞/配置/密钥/SBOM 扫描工具。今日 +77 首次进榜，老牌安全基建回归视野。",
+      "deltaStars": 77,
+      "status": "new"
+    },
+    {
+      "rank": 12,
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40631,
+      "delta": "124 stars today",
+      "tags": [
+        "Go",
+        "Web 框架",
+        "后端",
+        "Express",
+        "开源"
+      ],
+      "comment": "受 Express 启发的 Go Web 框架。今日 +124 首次进入本榜，与 trivy 同为低增量老牌 Go 基建，反映榜单长尾向成熟项目回摆。",
+      "deltaStars": 124,
+      "status": "new"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-15",
+    "prevGapDays": 1,
+    "itemCount": 12,
+    "prevItemCount": 11,
+    "deltaTotal": 10342,
+    "prevDeltaTotal": 12838,
+    "deltaChangePct": -19,
+    "retained": 6,
+    "retainedNames": [
+      "openai/plugins",
+      "danieldaeschle/rusty-teams",
+      "heygen-com/hyperframes",
+      "mattpocock/skills",
+      "BitterSecurity/Decepticon",
+      "horizon-rust/horizon"
+    ],
+    "newCount": 5,
+    "newNames": [
+      "shanraisshan/claude-code-best-practice",
+      "Zaneris/passenger",
+      "vllm-project/vllm-ascend",
+      "aquasecurity/trivy",
+      "gofiber/fiber"
+    ],
+    "returning": 1,
+    "returningNames": [
+      "jamwithai/production-agentic-rag-course"
+    ],
+    "dropped": 5,
+    "droppedNames": [
+      "NousResearch/hermes-agent",
+      "twobirdsfly/Hentai-Park",
+      "obra/superpowers",
+      "mksglu/context-mode",
+      "shiyu-coder/Kronos"
+    ],
+    "churnRate": 50
+  }
+}
