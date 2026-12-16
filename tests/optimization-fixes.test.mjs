@@ -42,26 +42,53 @@ spec.loader.exec_module(m)
 `;
 }
 
-test('资料库技能目录可自动探测，也可用 --skill-dir 覆盖', async (t) => {
+/**
+ * CI（ubuntu runner）上没有本机 WorkBuddy 技能包，测试不能依赖宿主安装。
+ * 自建一份最小技能目录并用 WORKBUDDY_LIBRARY_SKILL_DIR 注入，
+ * 这样自动探测、显式覆盖、去重失败等断言在 Windows 与 Linux 上等价。
+ */
+async function fakeSkillDir() {
+  const dir = await mkdtemp(path.join(tmpdir(), 'library-skill-'));
+  await mkdir(path.join(dir, 'doc'), { recursive: true });
+  await writeFile(path.join(dir, 'space_api.py'),
+    'import sys\nprint("no token", file=sys.stderr)\nsys.exit(1)\n', 'utf8');
+  await writeFile(path.join(dir, 'api-manifest.json'), '{"apis": []}\n', 'utf8');
+  await writeFile(path.join(dir, 'doc', 'create_doc.py'), '# stub\n', 'utf8');
+  return dir;
+}
+
+function runPythonWithSkillDir(code, skillDir, args = []) {
+  return spawnSync(pythonCommand(), ['-c', code, ...args], {
+    cwd: projectRoot,
+    encoding: 'utf8',
+    env: { ...process.env, PYTHONIOENCODING: 'utf-8', WORKBUDDY_LIBRARY_SKILL_DIR: skillDir },
+  });
+}
+
+test('资料库技能目录可自动探测（含无宿主技能包的 CI），也可用 --skill-dir 覆盖', async (t) => {
   const python = pythonCommand();
   if (!python) return t.skip('python 不可用');
+  const skillDir = await fakeSkillDir();
+  t.after(() => rm(skillDir, { recursive: true, force: true }));
 
-  const probe = runPython(loadLibraryModule() + `
+  const probe = runPythonWithSkillDir(loadLibraryModule() + `
 from pathlib import Path
 d = m.resolve_skill_dir()
 print(json.dumps({'found': d is not None,
+                  'matches': str(d) == str(Path(r'${skillDir.replace(/\\/g, '/')}')),
                   'has_api': bool(d and (d / 'space_api.py').is_file()),
                   'has_manifest': bool(d and (d / 'api-manifest.json').is_file()),
                   'has_create': bool(d and (d / 'doc' / 'create_doc.py').is_file())}, ensure_ascii=False))
-`);
+`, skillDir);
   assert.equal(probe.status, 0, probe.stderr);
   const result = JSON.parse(probe.stdout.trim().split('\n').pop());
   assert.equal(result.found, true, '应自动探测到资料库技能目录');
+  assert.equal(result.matches, true, '应优先采用 WORKBUDDY_LIBRARY_SKILL_DIR 注入的目录');
   assert.equal(result.has_api, true);
   assert.equal(result.has_manifest, true);
   assert.equal(result.has_create, true);
 
-  const explicit = runPython(loadLibraryModule() + `
+  const explicit = runPythonWithSkillDir(loadLibraryModule() + `
 from pathlib import Path
 d = m.resolve_skill_dir()
 assert m.resolve_skill_dir(d) == d
@@ -69,7 +96,7 @@ try:
     m.resolve_skill_dir(Path(r'${projectRoot.replace(/\\/g, '/')}'))
 except m.SkillDirError:
     print('EXPLICIT_OK')
-`);
+`, skillDir);
   assert.equal(explicit.status, 0, explicit.stderr);
   assert.match(explicit.stdout, /EXPLICIT_OK/, '显式 --skill-dir 优先且无效时报错');
 });
@@ -91,8 +118,10 @@ test('资料库脚本提供 --skill-dir / --list-existing，且不再传 --limit
 test('existing_titles 失败时明确报错，不再静默返回空集合', async (t) => {
   const python = pythonCommand();
   if (!python) return t.skip('python 不可用');
+  const skillDir = await fakeSkillDir();
+  t.after(() => rm(skillDir, { recursive: true, force: true }));
 
-  const bad = runPython(loadLibraryModule() + `
+  const bad = runPythonWithSkillDir(loadLibraryModule() + `
 import subprocess, sys
 m.subprocess.run = lambda *a, **k: subprocess.CompletedProcess(a[0], 1, '', 'boom')
 try:
@@ -101,7 +130,7 @@ except m.TitleLookupError as e:
     print('RAISED:', str(e)[:40])
 else:
     print('SILENT')
-`);
+`, skillDir);
   assert.equal(bad.status, 0, bad.stderr);
   assert.match(bad.stdout, /RAISED:/, '去重查询失败必须显式失败，避免重复导入');
   assert.doesNotMatch(bad.stdout, /SILENT/);
@@ -110,6 +139,8 @@ else:
 test('--list-existing 只读核对，不写远端、不改历史', async (t) => {
   const python = pythonCommand();
   if (!python) return t.skip('python 不可用');
+  const skillDir = await fakeSkillDir();
+  t.after(() => rm(skillDir, { recursive: true, force: true }));
 
   const root = await mkdtemp(path.join(tmpdir(), 'library-existing-'));
   t.after(() => rm(root, { recursive: true, force: true }));
@@ -121,7 +152,8 @@ test('--list-existing 只读核对，不写远端、不改历史', async (t) => 
   }), 'utf8');
 
   const run = spawnSync(python, [libraryScript, '--list-existing', '--root', root], {
-    cwd: projectRoot, encoding: 'utf8', env: { ...process.env, PYTHONIOENCODING: 'utf-8' },
+    cwd: projectRoot, encoding: 'utf8',
+    env: { ...process.env, PYTHONIOENCODING: 'utf-8', WORKBUDDY_LIBRARY_SKILL_DIR: skillDir },
   });
   assert.equal(run.status, 0, run.stderr);
   assert.match(run.stdout, /待导入/);

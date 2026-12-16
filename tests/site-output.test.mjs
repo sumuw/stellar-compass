@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import { access, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -175,8 +176,9 @@ test('film-radar 详情页统计层留空，表格保持原结构', async () => 
 });
 
 test('带 summary 的新 bundle 按最新优化渲染（隔离构建）', async (t) => {
-  const hugo = join(projectRoot, '.tools', 'hugo', 'hugo.exe');
-  await access(hugo);
+  // CI 的 ubuntu runner 没有 .tools（被 gitignore），但 workflow 已把 hugo 装进 PATH。
+  const localHugo = join(projectRoot, '.tools', 'hugo', 'hugo.exe');
+  const hugo = existsSync(localHugo) ? localHugo : 'hugo';
 
   const root = await mkdtemp(join(tmpdir(), 'site-new-bundle-'));
   t.after(() => rm(root, { recursive: true, force: true }));
