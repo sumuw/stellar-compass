@@ -1,0 +1,111 @@
+{{ define "main" }}
+  {{- $works := site.Data.film_library.works -}}
+  {{- $s := newScratch -}}
+  {{- range $works -}}
+    {{- $t := index (split (.type | default "未标注") "/") 0 | strings.TrimSpace -}}
+    {{- $s.SetInMap "types" $t true -}}
+    {{- if .year }}{{ $s.SetInMap "years" (printf "%v" .year) true }}{{ end -}}
+    {{- if .tier }}{{ $s.SetInMap "tiers" .tier true }}{{ end -}}
+  {{- end -}}
+  <article class="film-archive">
+    <header class="ranking-detail-header">
+      <p class="eyebrow">作品视角</p>
+      <h1>{{ .Title }}</h1>
+      <p class="lede">{{ .Description }}</p>
+      <div class="meta-row">
+        <span class="ranking-key">累计 {{ len $works }} 部</span>
+        <span class="period-label">F001 起连续编号</span>
+        <a class="category-link" href="{{ "rankings/" | relURL }}">返回榜单</a>
+      </div>
+    </header>
+
+    <section class="film-archive-controls" aria-label="档案筛选">
+      <label>片名 <input id="film-q" type="search" placeholder="输入片名关键词" autocomplete="off"></label>
+      <label>类型
+        <select id="film-type"><option value="">全部类型</option>
+          {{- range $k, $_ := $s.Get "types" }}<option value="{{ $k }}">{{ $k }}</option>{{ end -}}
+        </select>
+      </label>
+      <label>等级
+        <select id="film-tier"><option value="">全部等级</option>
+          {{- range $k, $_ := $s.Get "tiers" }}<option value="{{ $k }}">{{ $k }}</option>{{ end -}}
+        </select>
+      </label>
+      <label>年份
+        <select id="film-year"><option value="">全部年份</option>
+          {{- range $k, $_ := $s.Get "years" }}<option value="{{ $k }}">{{ $k }}</option>{{ end -}}
+        </select>
+      </label>
+      <span class="film-archive-count">显示 <strong id="film-archive-count">{{ len $works }}</strong> 部</span>
+    </section>
+
+    <div class="table-scroll">
+      <table class="ranking-table film-archive-table">
+        <caption>影视库正式推荐作品档案</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="nowrap">编号</th>
+            <th scope="col">作品</th>
+            <th scope="col">类型</th>
+            <th scope="col">国家/地区</th>
+            <th scope="col" class="nowrap">年份</th>
+            <th scope="col" class="nowrap">推荐指数</th>
+            <th scope="col" class="nowrap">等级</th>
+            <th scope="col" class="nowrap">状态</th>
+            <th scope="col" class="nowrap">首次推荐</th>
+            <th scope="col">可观看平台</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range $works }}
+            {{- $mainType := index (split (.type | default "未标注") "/") 0 | strings.TrimSpace -}}
+            <tr data-search="{{ printf "%s %s %s" (.title | default "") (.id | default "") (.type | default "") | lower }}"
+                data-type="{{ $mainType }}" data-tier="{{ .tier | default "" }}" data-year="{{ if .year }}{{ .year }}{{ end }}">
+              <td class="nowrap"><span class="film-badge">{{ .id }}</span></td>
+              <td>
+                <strong>{{ .title }}</strong>
+                {{- with .currentStatus }}<p>{{ . }}</p>{{ end }}
+              </td>
+              <td>{{ .type | default "—" }}</td>
+              <td>{{ .country | default "—" }}</td>
+              <td class="nowrap">{{ with .year }}{{ . }}{{ else }}—{{ end }}</td>
+              <td class="nowrap">{{ with .score }}{{ . }}/100{{ else }}—{{ end }}</td>
+              <td class="nowrap">{{ .tier | default "—" }}</td>
+              <td class="nowrap">{{ .status | default "—" }}</td>
+              <td class="nowrap">{{ .firstRecommended | default "—" }}</td>
+              <td>{{ .platform | default "—" }}</td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    </div>
+    <p id="film-archive-empty" class="empty-state" role="status" hidden>没有符合筛选条件的作品。</p>
+    <p class="film-archive-note">档案数据由 <code>scripts/sync-film-tracker.mjs</code> 从状态库自动派生，不手工维护。</p>
+  </article>
+  <script>
+    (function () {
+      var rows = Array.prototype.slice.call(document.querySelectorAll('.film-archive-table tbody tr'));
+      var q = document.getElementById('film-q');
+      var selects = ['film-type', 'film-tier', 'film-year'].map(function (id) { return document.getElementById(id); });
+      var empty = document.getElementById('film-archive-empty');
+      var count = document.getElementById('film-archive-count');
+      function apply() {
+        var text = ((q && q.value) || '').trim().toLowerCase();
+        var vals = selects.map(function (s) { return s ? s.value : ''; });
+        var shown = 0;
+        rows.forEach(function (row) {
+          var ok = (!text || row.dataset.search.indexOf(text) !== -1) &&
+            (!vals[0] || row.dataset.type === vals[0]) &&
+            (!vals[1] || row.dataset.tier === vals[1]) &&
+            (!vals[2] || row.dataset.year === vals[2]);
+          row.hidden = !ok;
+          if (ok) shown += 1;
+        });
+        if (count) count.textContent = shown;
+        if (empty) empty.hidden = shown !== 0;
+      }
+      if (q) q.addEventListener('input', apply);
+      selects.forEach(function (s) { if (s) s.addEventListener('change', apply); });
+    })();
+  </script>
+{{ end }}

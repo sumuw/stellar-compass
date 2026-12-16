@@ -10,6 +10,11 @@
       <table class="ranking-table">
         <caption>{{ .Title }}榜单明细</caption>
         {{- if eq $category "film-radar" }}
+        {{- /* 影视增强只在新 bundle（带 scoreValue）生效，历史页保持原 7 列 */ -}}
+        {{- $enhanced := false -}}
+        {{- range $ranking.items -}}
+          {{- with index . "scoreValue" }}{{ $enhanced = true }}{{ end -}}
+        {{- end -}}
         <thead>
           <tr>
             <th scope="col">排名</th>
@@ -23,26 +28,46 @@
         </thead>
         <tbody>
           {{- range $ranking.items }}
-            <tr>
-              <th scope="row">#{{ .rank }}</th>
-              <td>
-                <a href="{{ .url }}" target="_blank" rel="noreferrer">{{ .name }}</a>
-                {{- with .description }}<p>{{ . }}</p>{{ end }}
-              </td>
-              <td>{{ .type | default "—" }}</td>
-              <td>{{ .platform | default "—" }}</td>
-              <td>{{ .score | default "—" }}</td>
-              <td>
-                {{- with .tags }}
-                  <ul class="tag-list">
-                    {{- range . }}<li>{{ . }}</li>{{ end }}
-                  </ul>
-                {{- else }}
-                  <span>—</span>
-                {{- end }}
-              </td>
-              <td>{{ .comment | default "暂无简评" }}</td>
-            </tr>
+            {{- $item := . -}}
+            {{- if .briefing }}
+              <tr class="briefing-row">
+                <td colspan="7">
+                  <div class="briefing-note">
+                    <strong>本期无新增正式推荐</strong>
+                    {{- with .description }}<p>{{ . }}</p>{{ end }}
+                  </div>
+                </td>
+              </tr>
+            {{- else }}
+              <tr>
+                <th scope="row">#{{ .rank }}</th>
+                <td>
+                  {{- if $enhanced }}{{- with .id }}<span class="film-badge">{{ . }}</span>{{ end }}{{- end }}
+                  <a href="{{ .url }}" target="_blank" rel="noreferrer">{{ .name }}</a>
+                  {{- with .description }}<p>{{ . }}</p>{{ end }}
+                </td>
+                <td>{{ .type | default "—" }}</td>
+                <td>{{ .platform | default "—" }}</td>
+                <td>
+                  {{- with index $item "scoreValue" }}
+                    <span class="score-value">{{ index $item "score" }}</span>
+                    <span class="score-bar"><span class="score-fill" style="width: {{ . }}%"></span></span>
+                  {{- else }}
+                    {{ index $item "score" | default "—" }}
+                  {{- end }}
+                </td>
+                <td>
+                  {{- with .tags }}
+                    <ul class="tag-list">
+                      {{- range . }}<li>{{ . }}</li>{{ end }}
+                    </ul>
+                  {{- else }}
+                    <span>—</span>
+                  {{- end }}
+                </td>
+                <td>{{ .comment | default "暂无简评" }}</td>
+              </tr>
+            {{- end }}
           {{- end }}
         </tbody>
         {{- else }}

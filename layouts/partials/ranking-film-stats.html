@@ -1,0 +1,86 @@
+{{- /*
+  影视统计层：只从当期 ranking.json 反推，仅在新 bundle 带数值评分时渲染。
+  历史影视页没有 scoreValue，整块留空（不输出占位符、不显示破折号）。
+*/ -}}
+{{- $rankingResource := .Resources.Get "ranking.json" -}}
+{{- if $rankingResource -}}
+  {{- $ranking := $rankingResource.Content | transform.Unmarshal -}}
+  {{- $category := index .Params.categories 0 -}}
+  {{- $real := slice -}}
+  {{- range $ranking.items -}}
+    {{- $item := . -}}
+    {{- with index $item "scoreValue" }}{{ $real = $real | append $item }}{{ end -}}
+  {{- end -}}
+  {{- if and (eq $category "film-radar") (gt (len $real) 0) -}}
+    {{- $s := newScratch -}}
+    {{- $maxValue := 0 -}}
+    {{- $maxName := "" -}}
+    {{- range $real -}}
+      {{- $s.Add "total" .scoreValue -}}
+      {{- if gt .scoreValue $maxValue }}{{ $maxValue = .scoreValue }}{{ $maxName = .name }}{{ end -}}
+      {{- $tier := index . "scoreTier" | default "未标注" -}}
+      {{- $s.Add (printf "tier-%s" $tier) 1 -}}
+      {{- $country := index . "country" | default "未标注" -}}
+      {{- $countries := $s.Get "countries" | default (dict) -}}
+      {{- $s.SetInMap "countries" $country (add (index $countries $country | default 0) 1) -}}
+      {{- $platform := index . "platform" | default "未标注" -}}
+      {{- $s.SetInMap "platforms" $platform true -}}
+    {{- end -}}
+    {{- $tiers := slice "🏆" "🔥" "⭐" "🧪" -}}
+    {{- $total := $s.Get "total" | default 0 -}}
+    <section class="ranking-film-stats" aria-labelledby="ranking-film-stats-title">
+      <h2 id="ranking-film-stats-title" class="sr-only">本期影视数据</h2>
+      <div class="stat-grid">
+        <div class="stat-card">
+          <span class="stat-label">本期正式推荐</span>
+          <span class="stat-value">{{ len $real }}</span>
+          <span class="stat-note">部作品</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">平均推荐指数</span>
+          <span class="stat-value">{{ lang.FormatNumber 1 (div (float $total) (float (len $real))) }}</span>
+          <span class="stat-note">/ 100</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">最高推荐指数</span>
+          <span class="stat-value stat-value-sm" title="{{ $maxName }}">{{ $maxName }}</span>
+          <span class="stat-note">{{ $maxValue }}/100</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">国家/地区</span>
+          <span class="stat-value">{{ len ($s.Get "countries") }}</span>
+          <span class="stat-note">{{ len ($s.Get "platforms") }} 个平台</span>
+        </div>
+      </div>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>推荐等级分布</h3>
+          <ul class="bar-list">
+            {{- range $tiers -}}
+              {{- $n := $s.Get (printf "tier-%s" .) | default 0 -}}
+              {{- if gt $n 0 -}}
+                <li class="bar-row">
+                  <span class="bar-label">{{ . }}</span>
+                  <span class="bar-track"><span class="bar-fill bar-fill-lang" style="width: {{ div (mul $n 100) (len $real) }}%"></span></span>
+                  <span class="bar-value">{{ $n }}</span>
+                </li>
+              {{- end -}}
+            {{- end -}}
+          </ul>
+        </div>
+        <div class="chart-card">
+          <h3>国家/地区分布</h3>
+          <ul class="bar-list">
+            {{- range $country, $n := $s.Get "countries" -}}
+              <li class="bar-row">
+                <span class="bar-label bar-label-wide" title="{{ $country }}">{{ $country }}</span>
+                <span class="bar-track"><span class="bar-fill bar-fill-lang" style="width: {{ div (mul $n 100) (len $real) }}%"></span></span>
+                <span class="bar-value">{{ $n }}</span>
+              </li>
+            {{- end -}}
+          </ul>
+        </div>
+      </div>
+    </section>
+  {{- end -}}
+{{- end -}}

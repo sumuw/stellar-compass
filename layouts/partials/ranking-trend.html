@@ -5,6 +5,8 @@
 {{- $rankingResource := .Resources.Get "ranking.json" -}}
 {{- if $rankingResource -}}
   {{- $ranking := $rankingResource.Content | transform.Unmarshal -}}
+  {{- /* 影视版跨期走 ranking-film-summary.html，避免用 GitHub 字段渲染错数据 */ -}}
+  {{- if eq (index .Params.categories 0) "github" -}}
   {{- with index $ranking "summary" -}}
     {{- if .prevDate -}}
       {{- $pct := index . "deltaChangePct" -}}
@@ -75,5 +77,6 @@
         </div>
       </section>
     {{- end -}}
+  {{- end -}}
   {{- end -}}
 {{- end -}}

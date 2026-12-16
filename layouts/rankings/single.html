@@ -2,6 +2,7 @@
   {{- $rankingResource := .Resources.Get "ranking.json" -}}
   {{- $ranking := dict -}}
   {{- with $rankingResource }}{{ $ranking = .Content | transform.Unmarshal }}{{ end -}}
+  {{- $category := index .Params.categories 0 -}}
   <article class="ranking-detail">
     <header class="ranking-detail-header">
       <p class="eyebrow">排行榜详情</p>
@@ -32,11 +33,17 @@
     </header>
 
     {{ partial "ranking-stats.html" . }}
+    {{ partial "ranking-film-stats.html" . }}
     {{ partial "ranking-trend.html" . }}
+    {{ partial "ranking-film-summary.html" . }}
 
     {{- with .TableOfContents }}
       <nav class="section-toc" aria-label="本页目录">
         {{ . | replaceRE "</?nav[^>]*>" "" | safeHTML }}
+        {{- if and (eq $category "film-radar") (index $ranking "sources") }}
+          <a href="#去重与编号核对">去重与编号核对</a>
+          <a href="#下期窗口">下期窗口</a>
+        {{- end }}
         <a href="#ranking-table-title">榜单明细</a>
       </nav>
     {{- end }}
@@ -49,8 +56,15 @@
 
     <footer class="ranking-detail-footer">
       <div class="ranking-source">
-        {{- with index $ranking "sourceUrl" }}
-          <a href="{{ . }}" target="_blank" rel="noreferrer">数据来源</a>
+        {{- with index $ranking "sources" }}
+          <span>数据来源：</span>
+          {{- range . }}
+            <a href="{{ . }}" target="_blank" rel="noreferrer">{{ . | replaceRE "^https?://(www\\.)?" "" | replaceRE "/$" "" }}</a>
+          {{- end }}
+        {{- else }}
+          {{- with index $ranking "sourceUrl" }}
+            <a href="{{ . }}" target="_blank" rel="noreferrer">数据来源</a>
+          {{- end }}
         {{- end }}
         {{- with index $ranking "date" }}
           <span>榜单归属日 {{ . }}</span>
@@ -59,7 +73,6 @@
           <a href="{{ .RelPermalink }}">下载 ranking.json</a>
         {{- end }}
       </div>
-      {{- $category := index .Params.categories 0 -}}
       {{- $siblings := where (where site.RegularPages "Type" "rankings") "Params.categories" "intersect" (slice $category) -}}
       {{- $sorted := $siblings.ByDate -}}
       {{- $prev := false -}}

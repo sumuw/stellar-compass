@@ -1,0 +1,49 @@
+{{- /*
+  影视库累计层：只在带影视版 summary 的新 bundle 上渲染。
+  历史影视页没有 summary，整块留空；缺期时用 prevGapDays 标注「间隔 N 天」。
+*/ -}}
+{{- $rankingResource := .Resources.Get "ranking.json" -}}
+{{- if $rankingResource -}}
+  {{- $ranking := $rankingResource.Content | transform.Unmarshal -}}
+  {{- $category := index .Params.categories 0 -}}
+  {{- with index $ranking "summary" -}}
+    {{- if and (eq $category "film-radar") .cumulativeRecommended -}}
+      <section class="ranking-film-summary" aria-labelledby="ranking-film-summary-title">
+        <h2 id="ranking-film-summary-title">影视库累计</h2>
+        <p class="trend-caption">对比最近一期 {{ .prevDate }}{{ if gt (.prevGapDays | default 1) 1 }}（间隔 {{ .prevGapDays }} 天）{{ end }}</p>
+        <div class="trend-grid">
+          <div class="trend-card">
+            <span class="trend-label">累计正式推荐</span>
+            <span class="trend-value">{{ .cumulativeRecommended }}</span>
+            <span class="trend-note">部作品（F001 起）</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">观察池</span>
+            <span class="trend-value">{{ .observationPool }}</span>
+            <span class="trend-note">项候选</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">下一可用编号</span>
+            <span class="trend-value">{{ .nextId }}</span>
+            <span class="trend-note">编号水位</span>
+          </div>
+          <div class="trend-card">
+            <span class="trend-label">今日新增</span>
+            <span class="trend-value">{{ .newCount }}</span>
+            <span class="trend-note">上期 {{ .prevItemCount }} 部</span>
+          </div>
+        </div>
+        {{- with .newNames }}
+          <div class="trend-names">
+            <div class="trend-name-group">
+              <h3>今日新上榜</h3>
+              <ul class="trend-name-list">
+                {{- range . }}<li>{{ . }}</li>{{ end -}}
+              </ul>
+            </div>
+          </div>
+        {{- end }}
+      </section>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
