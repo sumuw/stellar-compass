@@ -36,6 +36,7 @@
     {{ partial "ranking-film-stats.html" . }}
     {{ partial "ranking-trend.html" . }}
     {{ partial "ranking-film-summary.html" . }}
+    {{ partial "ranking-box-office.html" . }}
 
     {{- with .TableOfContents }}
       <nav class="section-toc" aria-label="本页目录">
@@ -43,6 +44,10 @@
         {{- if and (eq $category "film-radar") (index $ranking "sources") }}
           <a href="#去重与编号核对">去重与编号核对</a>
           <a href="#下期窗口">下期窗口</a>
+        {{- end }}
+        {{- $box := site.Data.box_office -}}
+        {{- if and $box (eq $category "film-radar") (eq ($.Param "rankingKey") $box.rankingDate) }}
+          <a href="#box-office-top15">院线票房 Top15</a>
         {{- end }}
         <a href="#ranking-table-title">榜单明细</a>
       </nav>

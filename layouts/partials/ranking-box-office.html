@@ -1,0 +1,118 @@
+{{- /*
+  当日院线票房 Top15 综合榜（票房 × 评分）。
+  数据来自 data/box_office.json，由 scripts/fetch-box-office.mjs 每日刷新。
+
+  只在 rankingDate 对应的最新一期影视榜单页渲染：历史 bundle 不带票房数据、
+  也不回写历史 JSON，页面整块留空，与既有「历史不变」规范一致。
+*/ -}}
+{{- $box := site.Data.box_office -}}
+{{- $category := index .Params.categories 0 -}}
+{{- if and $box (eq $category "film-radar") (eq (.Param "rankingKey") $box.rankingDate) -}}
+  {{- $top := index $box.items 0 -}}
+  <section class="box-office" id="box-office-top15" aria-labelledby="box-office-title">
+    <header class="box-office-header">
+      <h2 id="box-office-title">今日院线票房 Top{{ len $box.items }} · 票房 × 评分综合榜</h2>
+      <p class="bo-caption">
+        票房归属日 {{ $box.date }}（{{ $box.updatedAtLabel }} 更新，北京时间），
+        挂载于 {{ $box.rankingDate }} 影视雷达。按当日实时票房与豆瓣评分加权排序，
+        非累计票房榜。
+      </p>
+    </header>
+
+    <div class="stat-grid bo-stats">
+      <div class="stat-card">
+        <span class="stat-label">当日大盘</span>
+        <span class="stat-value">{{ lang.FormatNumber 0 $box.market.dailyTotalWan }}</span>
+        <span class="stat-note">万元（含服务费）</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">在映影片</span>
+        <span class="stat-value">{{ $box.market.trackedCount }}</span>
+        <span class="stat-note">取前 {{ $box.market.topCount }} 名</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">已匹配评分</span>
+        <span class="stat-value">{{ $box.market.ratedCount }}</span>
+        <span class="stat-note">{{ $box.market.ratingMissingCount }} 部暂无评分</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">综合榜榜首</span>
+        <span class="stat-value stat-value-sm" title="{{ $top.name }}">{{ $top.name }}</span>
+        <span class="stat-note">{{ $top.score }} 分</span>
+      </div>
+    </div>
+
+    <div class="table-scroll bo-scroll">
+      <table class="ranking-table bo-table">
+        <caption class="sr-only">{{ $box.date }} 院线电影票房与评分综合排序前 {{ len $box.items }} 名</caption>
+        <thead>
+          <tr>
+            <th scope="col">综合</th>
+            <th scope="col">影片</th>
+            <th scope="col">综合分</th>
+            <th scope="col">当日票房</th>
+            <th scope="col">累计票房</th>
+            <th scope="col">豆瓣评分</th>
+            <th scope="col">票房占比</th>
+            <th scope="col">上映</th>
+            <th scope="col">较票房榜</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range $item := $box.items -}}
+            <tr>
+              <td class="bo-rank">{{ $item.rank }}</td>
+              <td class="bo-name">
+                {{- if $item.ratingUrl -}}
+                  <a href="{{ $item.ratingUrl }}" target="_blank" rel="noreferrer" title="豆瓣电影条目">{{ $item.name }}</a>
+                {{- else -}}
+                  {{ $item.name }}
+                {{- end -}}
+                {{- if $item.ratingMissing }}<span class="bo-missing" aria-label="暂无豆瓣评分">暂无评分</span>{{ end -}}
+              </td>
+              <td class="bo-score-cell">
+                <span class="bo-score-value">{{ lang.FormatNumber 1 $item.score }}</span>
+                <span class="bo-score-bar" aria-hidden="true"><span style="width: {{ $item.score }}%"></span></span>
+              </td>
+              <td class="bo-numeric">{{ $item.dailyBoxOffice }} 万</td>
+              <td class="bo-numeric">{{ $item.totalBoxOffice }}</td>
+              <td class="bo-numeric">
+                {{- with $item.rating }}<strong>{{ lang.FormatNumber 1 . }}</strong>{{ else }}<span class="bo-dash">—</span>{{ end -}}
+              </td>
+              <td class="bo-numeric">{{ $item.boxOfficeShare }}</td>
+              <td class="bo-numeric">
+                {{- if ge ($item.releaseDays | default -1) 0 }}{{ $item.releaseDays }} 天{{ else }}<span class="bo-dash">—</span>{{ end -}}
+              </td>
+              <td class="bo-numeric">
+                {{- if gt $item.rankChange 0 -}}
+                  <span class="bo-up" aria-label="综合榜较纯票房榜上升 {{ $item.rankChange }} 位">↑{{ $item.rankChange }}</span>
+                {{- else if lt $item.rankChange 0 -}}
+                  <span class="bo-down" aria-label="综合榜较纯票房榜下降 {{ math.Abs $item.rankChange }} 位">↓{{ math.Abs $item.rankChange }}</span>
+                {{- else -}}
+                  <span class="bo-dash" aria-label="与纯票房榜名次持平">—</span>
+                {{- end -}}
+              </td>
+            </tr>
+          {{- end -}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bo-method">
+      <h3>排序口径</h3>
+      <p>
+        票房分 = {{ $box.method.boxOffice }}；评分分 = 豆瓣评分 × 10。
+        综合分按票房 {{ mul 100 $box.method.weights.boxOffice }}% / 评分 {{ mul 100 $box.method.weights.rating }}% 加权
+        （{{ $box.method.rating }}）。「较票房榜」为综合名次相对纯票房名次的位移，
+        ↑ 表示口碑把影片推高了，↓ 表示高票房但评分拖累或暂无评分。
+      </p>
+      <p class="bo-sources">
+        数据来源：
+        <a href="{{ $box.sourceUrl }}" target="_blank" rel="noreferrer">{{ $box.source }}</a>
+        ·
+        <a href="{{ $box.ratingSourceUrl }}" target="_blank" rel="noreferrer">{{ $box.ratingSource }}</a>
+        <span>票房为当日实时值，随抓取时点变化；评分缺失一律留空，不做估算。</span>
+      </p>
+    </div>
+  </section>
+{{- end -}}
