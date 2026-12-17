@@ -23,7 +23,7 @@
  */
 
 import { execFile } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
@@ -44,7 +44,6 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.join(__dirname, '..');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const CONTRACT = loadBoxOfficeContract();
-const RATING_CACHE_PATH = path.join(projectRoot, 'data', 'box_office_ratings.json');
 const DATA_PATH = path.join(projectRoot, 'data', 'box_office.json');
 const DAILY_ROOT = path.join(projectRoot, 'content', 'rankings', 'film-radar', 'daily');
 
@@ -117,20 +116,21 @@ async function main() {
     ratings = state.ratings;
     console.log('  （离线模式复用快照评分）');
   } else {
-    const cache = loadRatingCache(RATING_CACHE_PATH);
+    const cachePath = path.join(args.targetRoot, 'data', 'box_office_ratings.json');
+    const cache = loadRatingCache(cachePath);
     await refreshTagPool(cache, { log: (line) => console.log(line) });
     ratings = await enrichRatings(names, cache, {
       log: (line) => console.log(line),
       retryMissing: args.refreshRatings,
     });
-    if (!args.dryRun) saveRatingCache(RATING_CACHE_PATH, cache);
+    if (!args.dryRun) saveRatingCache(cachePath, cache);
   }
 
   const rankingDate = resolveRankingDate(DAILY_ROOT, state.date);
   if (!rankingDate) throw new Error('未找到可用的 film-radar 日榜 bundle，无法确定 rankingDate');
 
   const data = buildBoxOfficeData({
-    state: { ...state, list: state.list },
+    state,
     ratings,
     rankingDate,
     contract: CONTRACT,
@@ -176,11 +176,6 @@ async function main() {
     JSON.stringify(data, null, 2) + '\n',
     'utf8',
   );
-  // 评分缓存按 targetRoot 落盘，保持 --target 场景自洽。
-  const cachePath = path.join(dataDir, 'box_office_ratings.json');
-  if (!args.noRatings && existsSync(RATING_CACHE_PATH) && path.resolve(cachePath) !== path.resolve(RATING_CACHE_PATH)) {
-    writeFileSync(cachePath, readFileSync(RATING_CACHE_PATH), 'utf8');
-  }
   console.log(`  ✓ 已写出 raw/box-office/box-office-${state.date}.json 与 data/box_office.json`);
 }
 
