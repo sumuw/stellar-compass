@@ -77,6 +77,25 @@ draft: false
 
 `/films/` 是影视库档案页，数据由 `scripts/sync-film-tracker.mjs` 从 `skills/film-radar/status-tracker.json` 派生到 `data/film_library.json`，提供按片名、类型、等级、年份筛选的 96 部作品档案，与日报的「当天视角」互补。该数据文件随每日发布一并提交。
 
+### 院线票房综合榜
+
+`scripts/fetch-box-office.mjs` 抓取 **运行当天** 的中国电影票房实时数据（`https://zgdypf.zgdypw.cn/` 的 SSR 内嵌状态），取当日票房前 15，再从豆瓣电影补全评分，按「票房 × 评分」加权得到综合排序。它产出三份文件：
+
+- `raw/box-office/box-office-<date>.json`：原始票房与评分快照，供审计和离线重算
+- `data/box_office.json`：Hugo 直接消费的综合榜，含 `items`（综合分、票房分、评分分、票房榜名次、名次位移）与 `market`、`method`
+- `data/box_office_ratings.json`：豆瓣评分缓存，含标签池与 null 结果的 TTL，避免每天重复打接口
+
+口径写在 `skills/film-radar/fields.json` 的 `boxOffice` 段：票房分 = `log10(1 + 当日票房万元) / log10(1 + 当期最大值) × 100`（压缩数量级），评分分 = 豆瓣评分 × 10，按票房 60% / 评分 40% 加权；**无评分时评分项缺席、只按票房权重折算并标记 `ratingMissing`，绝不臆造评分**。`data/box_office.json` 里的 `rankingDate` 指向 <= 票房日的最新一期影视榜单，页面据此只在那一期渲染模块，历史 bundle 完全不改动、对应页面整块留空。
+
+```powershell
+node scripts/fetch-box-office.mjs                                  # 抓当天实时数据
+node scripts/fetch-box-office.mjs --offline raw/box-office/box-office-2026-12-17.json  # 离线重算
+node scripts/fetch-box-office.mjs --refresh-ratings               # 重试未匹配到评分的影片
+node scripts/fetch-box-office.mjs --dry-run                       # 只打印不落盘
+```
+
+`validate:content` 会按契约校验该数据文件（名次连续、片名唯一、评分 0–10、综合分降序、日期不倒挂），`tests/box-office.test.mjs` 覆盖解析、对数归一、综合排序、无评分降级与可复现性；站点测试断言模块只出现在最新一期影视榜单页。
+
 新增或修改 bundle 后运行：
 
 ```powershell
@@ -99,7 +118,7 @@ npm run validate:content
 统一入口 `scripts/run-daily.mjs` 把「原始报告 → leaf bundle → 质量门禁 → Git 提交」串成一条命令：
 
 ```powershell
-node scripts/run-daily.mjs                    # 处理今天（Asia/Shanghai）
+node scripts/run-daily.mjs                    # 处理昨天（Asia/Shanghai）
 node scripts/run-daily.mjs --date 2026-10-08   # 处理指定日期
 node scripts/run-daily.mjs --only github       # 只跑 GitHub 榜
 node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推送
@@ -107,10 +126,12 @@ node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推�
 
 它按顺序做四件事：
 
-1. `scripts/import-github-trending.mjs` 解析 `raw/github/github-daily-trending-<date>.md`
-2. `scripts/import-film-radar.mjs` 解析 `raw/film-radar/daily-film-radar-<date>.md`
-3. 两个榜单各自跑 `scripts/publish-daily.mjs`（内容校验 → 单元测试 → Hugo 构建 → 站点测试）
-4. 按榜单分别提交，`--add-path` 限定提交范围，不会卷入工作区里无关的改动
+1. `scripts/fetch-box-office.mjs` 抓取运行当天的院线票房 Top15（票房口径与日报的「昨天」不同；失败只告警，不阻断双榜）
+2. `scripts/import-github-trending.mjs` 解析 `raw/github/github-daily-trending-<date>.md`
+3. `scripts/import-film-radar.mjs` 解析 `raw/film-radar/daily-film-radar-<date>.md`
+4. 两个榜单各自跑 `scripts/publish-daily.mjs`（内容校验 → 单元测试 → Hugo 构建 → 站点测试），按榜单分别提交，`--add-path` 限定提交范围，不会卷入工作区里无关的改动
+
+票房快照、`data/box_office.json` 与评分缓存都列入影视雷达的提交路径。
 
 两个榜单互不影响：单个失败不会中断另一个；某榜当日没有产出（例如影视雷达零新增，导入脚本会跳过生成 bundle）时跳过发布，不算失败。
 

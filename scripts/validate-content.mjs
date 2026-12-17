@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
+import { loadBoxOfficeContract, validateBoxOfficeData } from './lib/box-office.mjs';
 import {
   discoverBundles,
   readBundle,
@@ -36,6 +38,20 @@ try {
           seenFilmIds.set(id, relativePath);
         }
       }
+    }
+  }
+
+  // 院线票房综合榜是页面新模块的数据源，必须与 bundle 一起过结构门禁：
+  // 名次断层、重复片名、评分越界或日期倒挂都会让页面显示错误的「综合排序」。
+  // 文件缺席时跳过：隔离构建/单元测试会在临时目录跑 validate-content，
+  // 那里本来就没有票房数据；正式仓库的缺席由站点测试读取 data 时兜底。
+  const boxPath = path.join(projectRoot, 'data', 'box_office.json');
+  if (existsSync(boxPath)) {
+    try {
+      const box = JSON.parse(readFileSync(boxPath, 'utf8'));
+      validateBoxOfficeData(box, loadBoxOfficeContract()).forEach((error) => errors.push(error));
+    } catch (error) {
+      errors.push(`data/box_office.json: 解析失败 ${error.message}`);
     }
   }
 

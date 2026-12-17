@@ -175,6 +175,36 @@ test('film-radar 详情页统计层留空，表格保持原结构', async () => 
   assert.match(detail, /榜单明细/);
 });
 
+test('院线票房综合榜只挂载在最新一期影视榜单页，历史页留空', async () => {
+  const box = JSON.parse(await readFile(join(projectRoot, 'data', 'box_office.json'), 'utf8'));
+  const latest = await readFile(
+    publicPath('rankings', `film-radar-daily-${box.rankingDate}`, 'index.html'),
+    'utf8',
+  );
+
+  for (const token of [
+    'class=box-office', 'id=box-office-top15', '今日院线票房', 'bo-table',
+    'bo-score-bar', '排序口径', '院线票房 Top15',
+  ]) {
+    assert.ok(latest.includes(token), `expected ${token} on ${box.rankingDate} film page`);
+  }
+  assert.ok(latest.includes(box.items[0].name), 'expected 综合榜榜首');
+  assert.ok(latest.includes(box.date), 'expected 票房归属日');
+
+  const historical = await readFile(
+    publicPath('rankings', 'film-radar-daily-2026-12-13', 'index.html'),
+    'utf8',
+  );
+  const github = await readFile(
+    publicPath('rankings', 'github-daily-2026-12-13', 'index.html'),
+    'utf8',
+  );
+  for (const html of [historical, github]) {
+    assert.ok(!html.includes('class=box-office'), 'historical/other pages must leave the module empty');
+    assert.ok(!html.includes('box-office-top15'));
+  }
+});
+
 test('带 summary 的新 bundle 按最新优化渲染（隔离构建）', async (t) => {
   // CI 的 ubuntu runner 没有 .tools（被 gitignore），但 workflow 已把 hugo 装进 PATH。
   const localHugo = join(projectRoot, '.tools', 'hugo', 'hugo.exe');

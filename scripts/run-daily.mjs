@@ -55,7 +55,8 @@ const CATEGORIES = [
     rawFile: (date) => `daily-film-radar-${date}.md`,
     importer: 'scripts/import-film-radar.mjs',
     slug: (date) => `film-radar-daily-${date}`,
-    // 跨日状态：F 编号、观察池、去重的唯一事实源，必须跟着每天的记录入库
+    // 跨日 / 当日派生数据：F 编号、观察池、去重的唯一事实源，
+    // 以及院线票房综合榜（票房归属日＝运行当天，和日报的「昨天」口径不同）
     statePaths: ['skills/film-radar/status-tracker.json', 'data/film_library.json'],
     // 状态库曾依赖 Agent 手工维护，2026-10-12 起中断 16 天（滞后→弃用→更滞后的
     // 死循环）。改为每天由脚本从归档报告派生，Agent 不再需要手写 JSON。
@@ -161,6 +162,27 @@ async function main() {
   if (alert) console.log(alert);
 
   console.log(`📦 Stellar Compass 每日双榜发布 — ${args.date}${args.dryRun ? '（dry-run）' : ''}`);
+
+  // 院线票房用「运行当天」的实时数据，与日报「昨天」的数据归属日不同，
+  // 因此单独取一次日期，产出文件名也按票房日命名。
+  const boxDate = shanghaiDate(0);
+  const filmTarget = CATEGORIES.find((entry) => entry.key === 'film-radar');
+  filmTarget.statePaths.push(
+    'data/box_office.json',
+    'data/box_office_ratings.json',
+    `raw/box-office/box-office-${boxDate}.json`,
+  );
+
+  if (!args.dryRun) {
+    console.log(`\n${'─'.repeat(60)}\n▶ 当日院线票房 Top15（${boxDate}）`);
+    try {
+      const { stdout } = await run(NODE, ['scripts/fetch-box-office.mjs']);
+      console.log(stdout.trim());
+    } catch (error) {
+      // 票房是影视榜单页的附加模块，抓取失败不应阻断双榜发布。
+      console.error(`  ⚠ 院线票房抓取失败（不阻断发布）: ${String(error?.message ?? error).split('\n')[0]}`);
+    }
+  }
 
   const results = [];
 
