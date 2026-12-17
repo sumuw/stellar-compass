@@ -1,0 +1,4216 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17T02:25:26.149Z",
+  "tagPoolAt": "2026-12-17T02:23:36.943Z",
+  "tagPool": {
+    "1917": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/30252495/"
+    },
+    "复仇者联盟5": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36011202/"
+    },
+    "以他人之名": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/37854570/"
+    },
+    "地理补习课": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37246500/"
+    },
+    "卡西莫多：巴黎灵魂": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37386598/"
+    },
+    "泥面人": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37154591/"
+    },
+    "疯了！我女友是女性主义者": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/37824195/"
+    },
+    "峡湾": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/37168181/"
+    },
+    "可能的爱": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/36847425/"
+    },
+    "编个丈夫": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36618556/"
+    },
+    "故土": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37487816/"
+    },
+    "戴高乐之战：淬炼时代": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/35524329/"
+    },
+    "黑球": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/37215318/"
+    },
+    "蚊子杯：最后一役": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37305697/"
+    },
+    "去你的岛": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/35275131/"
+    },
+    "干一票大的": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37322519/"
+    },
+    "童话继姐妹": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/37383586/"
+    },
+    "突如其来": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/37342630/"
+    },
+    "挖掘者": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36783248/"
+    },
+    "想你了": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/37021936/"
+    },
+    "社交清算": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36871702/"
+    },
+    "欢迎来龙餐馆": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/35811064/"
+    },
+    "克拉拉与太阳": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36392039/"
+    },
+    "懦夫": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37148241/"
+    },
+    "纸老虎": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/37100986/"
+    },
+    "罗斯": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/35322132/"
+    },
+    "误杀瞒天记3": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36415264/"
+    },
+    "鲸口脱险": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36806762/"
+    },
+    "金哲": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/39031675/"
+    },
+    "画廊主": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37097143/"
+    },
+    "超级倒霉日": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37437634/"
+    },
+    "逃出布迪秀": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37446297/"
+    },
+    "古宅老友记：巴顿庄园鬼上身": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/37199698/"
+    },
+    "八仙！": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/36882191/"
+    },
+    "激情邀约": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/35801126/"
+    },
+    "每时每刻": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36159749/"
+    },
+    "另一个妈妈": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37317907/"
+    },
+    "名侦探柯南：高速公路的堕天使": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/37332150/"
+    },
+    "空枪": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37508847/"
+    },
+    "多萝西": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/38586131/"
+    },
+    "杯雪·一战成名": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/37516455/"
+    },
+    "蜘蛛侠：崭新之日": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/36246195/"
+    },
+    "野兽之心": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36828393/"
+    },
+    "黄金时段": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37087760/"
+    },
+    "瘴气营地的青春性事与死亡": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36801617/"
+    },
+    "生化危机：爆发夜": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37068446/"
+    },
+    "挽救计划": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/35010610/"
+    },
+    "末世行者": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37107254/"
+    },
+    "奥德赛": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/36808876/"
+    },
+    "希望": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/36179101/"
+    },
+    "我演洛奇": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/36885904/"
+    },
+    "泡泡糖女孩": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/37030720/"
+    },
+    "爱情假说": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37365064/"
+    },
+    "不存在的罪人": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37124892/"
+    },
+    "穿普拉达的女王2": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36956594/"
+    },
+    "茫然女王": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/35765242/"
+    },
+    "逃出绝命街": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/36318703/"
+    },
+    "海豹小子": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36877090/"
+    },
+    "丢失的圣诞礼物": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36439494/"
+    },
+    "玩具总动员5": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/36238849/"
+    },
+    "育种师": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/34994782/"
+    },
+    "一个部门的诞生": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36937765/"
+    },
+    "敦煌英雄": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/35244246/"
+    },
+    "后室": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36235977/"
+    },
+    "老千4：别西卜之歌": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37134880/"
+    },
+    "狗狗的完美圣诞节": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37811556/"
+    },
+    "寻找艾米丽": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36912404/"
+    },
+    "诺曼底72小时": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/36916000/"
+    },
+    "燃烧吧！爸爸": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36903929/"
+    },
+    "维多利亚时代的精神病人": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37097039/"
+    },
+    "我们不是什么": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37421915/"
+    },
+    "爱情抓马": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36995126/"
+    },
+    "求救信号": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36439868/"
+    },
+    "入夜不再": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37363852/"
+    },
+    "给阿嬷的情书": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/37116446/"
+    },
+    "家弑服务": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36367195/"
+    },
+    "鬼影战士": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37424603/"
+    },
+    "风雪同舟": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/38192613/"
+    },
+    "忘却之岛": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/37317906/"
+    },
+    "错觉而已": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/37296217/"
+    },
+    "幸运有八只触手": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/37005312/"
+    },
+    "废用身": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/38067530/"
+    },
+    "理智与情感": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37247236/"
+    },
+    "利未记": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37559942/"
+    },
+    "登峰传奇：丹增诺盖": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/36887293/"
+    },
+    "夜王": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37375594/"
+    },
+    "向往的冒险": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/35954702/"
+    },
+    "群体": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/37096700/"
+    },
+    "天才谋杀法": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36236921/"
+    },
+    "我们的救赎": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36660162/"
+    },
+    "夏日红炎": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/36778280/"
+    },
+    "抓特务": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36812879/"
+    },
+    "与王生活的男人": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36978169/"
+    },
+    "揭秘日": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36860212/"
+    },
+    "温柔的怪物": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37269580/"
+    },
+    "我的妻子哭了": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36950814/"
+    },
+    "潜伏6": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37525017/"
+    },
+    "黑牢城": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/38112572/"
+    },
+    "特立独行": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36953973/"
+    },
+    "守护星": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37862971/"
+    },
+    "功夫女足": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36452545/"
+    },
+    "绵羊侦探团": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36918069/"
+    },
+    "埃尔西诺": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/37806660/"
+    },
+    "寒夜怪谈": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37806058/"
+    },
+    "米诺陶": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37291549/"
+    },
+    "呼啸山庄": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36963690/"
+    },
+    "复活男": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/35863074/"
+    },
+    "禁忌问卷": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37871209/"
+    },
+    "DB": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/37018308/"
+    },
+    "怒之杀": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36889088/"
+    },
+    "坠落2：死点": {
+      "rating": 5.1,
+      "ratingUrl": "https://movie.douban.com/subject/36318704/"
+    },
+    "她回来的那天": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/37346409/"
+    },
+    "吉姆皇后": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36151274/"
+    },
+    "公民义警": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37192135/"
+    },
+    "海洋奇缘：启航": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36343469/"
+    },
+    "实习生": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36944373/"
+    },
+    "迈克尔·杰克逊：巨星之路": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/35948919/"
+    },
+    "请求救援": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/34864022/"
+    },
+    "电动维纳斯": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37193887/"
+    },
+    "年会不能停！2": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36850814/"
+    },
+    "杀的就是你": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36926954/"
+    },
+    "一夜限定": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37233476/"
+    },
+    "牢笼鬼魂": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36146114/"
+    },
+    "魔方小姐": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36808520/"
+    },
+    "奈义日记": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36506919/"
+    },
+    "小黄人与大怪兽": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36962219/"
+    },
+    "歪心狼对阵ACME": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/27190137/"
+    },
+    "盒子里的羊": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37227467/"
+    },
+    "电影 假面骑士Zeztz 告别的任务": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/38405371/"
+    },
+    "我们不是陌生人": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/35328629/"
+    },
+    "寒战1994": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36857924/"
+    },
+    "鬼玩人6：炼狱": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36767846/"
+    },
+    "托尼": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37002986/"
+    },
+    "超时空辉夜姬！": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/37825206/"
+    },
+    "苦涩的圣诞节": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36690639/"
+    },
+    "我，许可": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/37332784/"
+    },
+    "500英里": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/36772727/"
+    },
+    "超级少女": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/36225840/"
+    },
+    "余命一年买男人": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37657706/"
+    },
+    "消失的人": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36965301/"
+    },
+    "女仆日记": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37331353/"
+    },
+    "为了你的母亲": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/37242626/"
+    },
+    "洛杉矶劫案": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36901008/"
+    },
+    "幽旅巫咒": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37226826/"
+    },
+    "火拼": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36208896/"
+    },
+    "卖冰淇淋的人": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37346752/"
+    },
+    "后来的我们": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/35930441/"
+    },
+    "我看见两朵一样的云": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/35211447/"
+    },
+    "镖人：风起大漠": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36474027/"
+    },
+    "真爱留声": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/33455977/"
+    },
+    "森中有林": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36372941/"
+    },
+    "阿凡达：火与烬": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/5348089/"
+    },
+    "星球大战：曼达洛人与古古": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36723035/"
+    },
+    "杀木池": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/37233517/"
+    },
+    "非传统浪漫关系": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/37296908/"
+    },
+    "金谍行动": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36396335/"
+    },
+    "人性本兽": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/36749187/"
+    },
+    "起义": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37425363/"
+    },
+    "蜂蜜的针": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/26022233/"
+    },
+    "天启Z：新世界": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/37443035/"
+    },
+    "飞驰人生3": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37311135/"
+    },
+    "河狸变身计划": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36999793/"
+    },
+    "平行故事": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37296242/"
+    },
+    "惊蛰无声": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37242440/"
+    },
+    "马登": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36423237/"
+    },
+    "不择手段": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37104948/"
+    },
+    "用武之地": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/35461578/"
+    },
+    "准备好了没2：我来了": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36832900/"
+    },
+    "人人都爱比尔·埃文斯": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37105480/"
+    },
+    "今晚正好": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/37317133/"
+    },
+    "疯癫老人日记": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/37233337/"
+    },
+    "极限审判": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36749573/"
+    },
+    "木乃伊": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36929221/"
+    },
+    "一生所爱": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37246674/"
+    },
+    "惊变28年2：白骨圣殿": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36850893/"
+    },
+    "巴黎绽放的星辰": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/37473691/"
+    },
+    "10间敢死队": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37379599/"
+    },
+    "小气鬼": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37457160/"
+    },
+    "浴血黑帮：不朽传奇": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/30382501/"
+    },
+    "魔法少女小圆：沃普尔吉斯的回天": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/35316478/"
+    },
+    "万物生灵：2025圣诞特别集": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/36787731/"
+    },
+    "巅峰猎杀": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36779303/"
+    },
+    "颂乐人偶 剧场版": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/38197627/"
+    },
+    "异种妊娠": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37923682/"
+    },
+    "蔷薇修剪术": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/36419426/"
+    },
+    "暗黑新娘！": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36503073/"
+    },
+    "吉伊卡哇：人鱼之岛的秘密": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/37868459/"
+    },
+    "永远心跳漏一拍": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/37326018/"
+    },
+    "神之乐团": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36790546/"
+    },
+    "火柴盒大电影": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36885557/"
+    },
+    "群星闪耀时": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/35875462/"
+    },
+    "鬼上车": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/37068432/"
+    },
+    "萨娜": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36338749/"
+    },
+    "惩罚者：最后一击": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37259325/"
+    },
+    "奇幻秘密之旅": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/38227269/"
+    },
+    "如何大赚一笔": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/26900149/"
+    },
+    "真人快打2": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/35754057/"
+    },
+    "索命舞娘": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36238726/"
+    },
+    "闯入泽田美由纪的蛤蟆乐园": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/38356743/"
+    },
+    "好兆头：最终季": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36402972/"
+    },
+    "我的妈耶": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36217763/"
+    },
+    "哆啦A梦：新·大雄的海底鬼岩城": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37269947/"
+    },
+    "你是电影": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37937477/"
+    },
+    "失控撞劫": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37812480/"
+    },
+    "绿液惊魂": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/34968393/"
+    },
+    "福尔摩斯小姐3": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36636590/"
+    },
+    "长尾豹历险记": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37165384/"
+    },
+    "花绿青绽放之日": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36872791/"
+    },
+    "致命录像带：混音带": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/38584401/"
+    },
+    "惊声尖笑6": {
+      "rating": 4.9,
+      "ratingUrl": "https://movie.douban.com/subject/36850766/"
+    },
+    "超级马力欧银河大电影": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36806351/"
+    },
+    "单程夜航": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/38407729/"
+    },
+    "小春，屁股摇起来！": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37226713/"
+    },
+    "九庙上天堂": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/34954059/"
+    },
+    "菲律宾女孩": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/35745636/"
+    },
+    "最后孤屋": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/36877284/"
+    },
+    "眩晕": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/38424785/"
+    },
+    "怪化猫：蛇神": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37170498/"
+    },
+    "大学炸弹客": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/38184963/"
+    },
+    "荣光与暗影": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36960592/"
+    },
+    "咖啡桌": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37168171/"
+    },
+    "铁肺": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36371992/"
+    },
+    "天才游戏": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/35159709/"
+    },
+    "蝙蝠侠：骑士陨落 第一部：骑士陨落": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37657215/"
+    },
+    "抖擞": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36433332/"
+    },
+    "告知信": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/35740374/"
+    },
+    "夜巡毒枭": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/38220877/"
+    },
+    "人为何要写情书": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37170532/"
+    },
+    "盛夏假期遇见爱": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36340236/"
+    },
+    "大唐妖探": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/35464353/"
+    },
+    "全信没收": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36932394/"
+    },
+    "护肝人": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/37218260/"
+    },
+    "侵略机器": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/35900174/"
+    },
+    "宇宙巨人：希曼崛起": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/1951286/"
+    },
+    "拼桌": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36539452/"
+    },
+    "灵魂伴侣": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36935883/"
+    },
+    "机动战士高达 闪光的哈萨维 喀耳刻的魔女": {
+      "rating": 7.9,
+      "ratingUrl": "https://movie.douban.com/subject/36117593/"
+    },
+    "不久，就要永别了": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37315580/"
+    },
+    "袒露": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37560459/"
+    },
+    "糖精": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/37162852/"
+    },
+    "匹诺曹：弦断": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/36737034/"
+    },
+    "安昂传奇：最后的气宗": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/35930978/"
+    },
+    "东北警察故事3": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36977669/"
+    },
+    "心乡迷踪": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37515883/"
+    },
+    "人工情报": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36838688/"
+    },
+    "数到三": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36931140/"
+    },
+    "银魂剧场版 -吉原炎上篇-": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37482099/"
+    },
+    "坂本日常 真人版": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37233625/"
+    },
+    "门牙": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37534660/"
+    },
+    "死神 千年血战篇 -祸进谭-": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/38532820/"
+    },
+    "孤军突围": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37396434/"
+    },
+    "战时离婚指南": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36513585/"
+    },
+    "所爱之人": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37055925/"
+    },
+    "密档": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/35209727/"
+    },
+    "从邦子开始的故事": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/38376440/"
+    },
+    "庇护之地": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36892468/"
+    },
+    "女士优先": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37067461/"
+    },
+    "最后的曙光": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/37364618/"
+    },
+    "耳语者": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/37228429/"
+    },
+    "致命之旅": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37123675/"
+    },
+    "心犬相随": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37354866/"
+    },
+    "奇幻变身大冒险": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36631864/"
+    },
+    "小丑回魂：德里故事": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/39016966/"
+    },
+    "熊出没·年年有熊": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37427493/"
+    },
+    "较量3": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36204926/"
+    },
+    "监狱雄心": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36779032/"
+    },
+    "奇迹梦之队": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36910970/"
+    },
+    "寻秦记": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/26389539/"
+    },
+    "忘年之约": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/38520799/"
+    },
+    "我心里危险的东西 剧场版": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/37069709/"
+    },
+    "新狂蟒之灾": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/37014022/"
+    },
+    "我要你的性": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/36888541/"
+    },
+    "怪屋": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37427091/"
+    },
+    "贼爱时尚": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36724698/"
+    },
+    "不过是上班": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37193378/"
+    },
+    "拨乱行动": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/36723797/"
+    },
+    "祈念守护人": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37315516/"
+    },
+    "岛外来客": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37269689/"
+    },
+    "灵魂摆渡·公主梦": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/38535156/"
+    },
+    "疯狂舞蹈办公室": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36943431/"
+    },
+    "手遮天": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37480812/"
+    },
+    "眼眸": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36978135/"
+    },
+    "星河入梦": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36883105/"
+    },
+    "孔雀舞曲": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/26335563/"
+    },
+    "罗宾汉之死": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/36877558/"
+    },
+    "迷失的露西": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/36801349/"
+    },
+    "远方的魔法树": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/27204009/"
+    },
+    "绚烂一刻": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37207219/"
+    },
+    "追恶": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37335090/"
+    },
+    "一击3": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37646059/"
+    },
+    "百分之十(电影版)": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36988706/"
+    },
+    "韩国安格克尔病房": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/38234296/"
+    },
+    "金多宝": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37843719/"
+    },
+    "阿尔法：初次猎杀": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37067800/"
+    },
+    "黑煞女2": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37457953/"
+    },
+    "海绵宝宝：深海大冒险": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36389635/"
+    },
+    "夺命航班": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36885610/"
+    },
+    "爆水管": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37134618/"
+    },
+    "扣篮梦工厂": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37321060/"
+    },
+    "剧场版 暗杀教室 大家的时间": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37937442/"
+    },
+    "小家伙": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/38413999/"
+    },
+    "八旬老妪剿匪记": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36572115/"
+    },
+    "金童": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36523156/"
+    },
+    "非常治疗师": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37436785/"
+    },
+    "偷天父子兵": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37660136/"
+    },
+    "最佳舞伴": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36565928/"
+    },
+    "最后之吻": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36977235/"
+    },
+    "M.I.S.S.I.O.N. 歌剧般的潜入搜查官": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/38460894/"
+    },
+    "逃亡者": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/37200003/"
+    },
+    "雨光": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/34982207/"
+    },
+    "灵魂摆渡·天女之梦": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/38535157/"
+    },
+    "灵魂摆渡·蝴蝶梦": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/38509943/"
+    },
+    "核战边缘": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36996121/"
+    },
+    "汪汪队立大功大电影3：勇闯恐龙岛": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36791178/"
+    },
+    "空闲的日子": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36514251/"
+    },
+    "低弧慢球": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37054667/"
+    },
+    "末路讨债人": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/38352042/"
+    },
+    "营救夜莺": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37455274/"
+    },
+    "万米危机": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/37037769/"
+    },
+    "23000条生命": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37077539/"
+    },
+    "人生大弟震": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/37437456/"
+    },
+    "四十次约会": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36999215/"
+    },
+    "人夫总动员": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37249352/"
+    },
+    "互爱女孩": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36889288/"
+    },
+    "一直在这里": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/38481360/"
+    },
+    "你的错误：伦敦版": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37346574/"
+    },
+    "她们的狂想曲": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37045627/"
+    },
+    "微光女孩": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/35880812/"
+    },
+    "青年华盛顿": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37467525/"
+    },
+    "极恶原色：暗黑谜镇": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37659139/"
+    },
+    "同事以上，恋人未满": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37052858/"
+    },
+    "神奇数字马戏团：谢幕演出": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/38422704/"
+    },
+    "狂唱下半场": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37151885/"
+    },
+    "停下那辆火车！": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37511778/"
+    },
+    "追踪者游戏W 水鱼交融": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/38186304/"
+    },
+    "上帝是吗？": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37305698/"
+    },
+    "巴兰：少年寻踪": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/38581098/"
+    },
+    "未来": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37841115/"
+    },
+    "女子当参政": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/38468286/"
+    },
+    "血爱杀手": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/38242772/"
+    },
+    "加里市": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/38449270/"
+    },
+    "麦卡托·骑士": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/38396481/"
+    },
+    "富士子": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37269792/"
+    },
+    "杀戮屋": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/37837577/"
+    },
+    "我的麻烦室友": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37427884/"
+    },
+    "弗拉维亚": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/35974602/"
+    },
+    "终极调查": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/30433698/"
+    },
+    "帖木儿": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36566988/"
+    },
+    "赤红生死线": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/38242775/"
+    },
+    "谍杀风暴": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37061195/"
+    },
+    "征服者2": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/38190906/"
+    },
+    "恶灵摄像机": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/38376026/"
+    },
+    "我当你兄弟": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36368568/"
+    },
+    "放送禁止 我的三位妻子": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37939313/"
+    },
+    "你留下的痕迹": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37062611/"
+    },
+    "披萨电影": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/37387189/"
+    },
+    "邻里谜案": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37820823/"
+    },
+    "舞林杀手": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/37046521/"
+    },
+    "你的心会破碎": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/37938325/"
+    },
+    "情歌恋习曲": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36877173/"
+    },
+    "惊声尖叫7": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/36314193/"
+    },
+    "木挽町复仇记": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/37516907/"
+    },
+    "人生暂停键": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37869561/"
+    },
+    "悬崖绝壁": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/35373284/"
+    },
+    "浴火之森": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37049749/"
+    },
+    "冬歇": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36916004/"
+    },
+    "苍蝇": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/37242752/"
+    },
+    "天使陷落": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/26900949/"
+    },
+    "特警队": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/30317706/"
+    },
+    "利刃出鞘": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/30318116/"
+    },
+    "X战警：黑凤凰": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/26667010/"
+    },
+    "误杀": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/30176393/"
+    },
+    "冰雪奇缘2": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/25887288/"
+    },
+    "南方车站的聚会": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/27668250/"
+    },
+    "半个喜剧": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/30269016/"
+    },
+    "理查德·朱维尔的哀歌": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/25842038/"
+    },
+    "叶问4：完结篇": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/26885074/"
+    },
+    "星际探索": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/24716039/"
+    },
+    "平原上的夏洛克": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/33400376/"
+    },
+    "美丽人生": {
+      "rating": 9.5,
+      "ratingUrl": "https://movie.douban.com/subject/1292063/"
+    },
+    "星球大战9：天行者崛起": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/22265687/"
+    },
+    "勇敢者游戏2：再战巅峰": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/30128985/"
+    },
+    "只有芸知道": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/33436135/"
+    },
+    "海上钢琴师": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1292001/"
+    },
+    "龙虾刑警": {
+      "rating": 4.8,
+      "ratingUrl": "https://movie.douban.com/subject/26992383/"
+    },
+    "被光抓走的人": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/30394535/"
+    },
+    "绝地战警：疾速追击": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/4014397/"
+    },
+    "廉政风云": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/27114416/"
+    },
+    "一吻定情": {
+      "rating": 4.4,
+      "ratingUrl": "https://movie.douban.com/subject/30263995/"
+    },
+    "决战中途岛": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/26786669/"
+    },
+    "雪怪大冒险": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/26944582/"
+    },
+    "若能与你共乘海浪之上": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/30345226/"
+    },
+    "变身特工": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/27000084/"
+    },
+    "少年的你": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/30166972/"
+    },
+    "他们已不再变老": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/30242710/"
+    },
+    "反贪风暴3": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/26996640/"
+    },
+    "霹雳娇娃": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/26612258/"
+    },
+    "唐顿庄园": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/27002635/"
+    },
+    "紫罗兰永恒花园外传：永远与自动手记人偶": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/33424345/"
+    },
+    "坂本龙一：终曲": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/26984189/"
+    },
+    "宠爱": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/33417046/"
+    },
+    "长安道": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/25747204/"
+    },
+    "别告诉她": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/30390144/"
+    },
+    "吹哨人": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/30198715/"
+    },
+    "两只老虎": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/30196805/"
+    },
+    "受益人": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/30299311/"
+    },
+    "终结者：黑暗命运": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/27109633/"
+    },
+    "小妇人": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/26348103/"
+    },
+    "中国机长": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/30295905/"
+    },
+    "冥王星时刻": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/26887153/"
+    },
+    "亲爱的新年好": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/34460763/"
+    },
+    "家和万事惊": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/27604296/"
+    },
+    "哪吒之魔童降世": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/26794435/"
+    },
+    "天气之子": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/30402296/"
+    },
+    "大约在冬季": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/30362186/"
+    },
+    "皇家酒店谋杀案": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/26992553/"
+    },
+    "星球大战前传1：幽灵的威胁": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1294362/"
+    },
+    "红海行动": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/26861685/"
+    },
+    "狮子王": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1301753/"
+    },
+    "爱宠大机密": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/21817627/"
+    },
+    "小羊肖恩2：末日农场": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/26628382/"
+    },
+    "扫毒2：天地对决": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/30171425/"
+    },
+    "被涂污的鸟": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/5327156/"
+    },
+    "蚁人2：黄蜂女现身": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/26636712/"
+    },
+    "我和我的祖国": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/32659890/"
+    },
+    "尺八·一声一世": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/27185648/"
+    },
+    "沉睡魔咒": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/4301224/"
+    },
+    "飞驰人生": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/30163509/"
+    },
+    "速度与激情：特别行动": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/27163278/"
+    },
+    "哈利·波特与死亡圣器(下)": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/3011235/"
+    },
+    "姐姐": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/34919100/"
+    },
+    "妙先生": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/34888476/"
+    },
+    "小小的愿望": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/30235440/"
+    },
+    "邻居的窗": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/34777993/"
+    },
+    "双子杀手": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/3097572/"
+    },
+    "航海王：狂热行动": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/30329892/"
+    },
+    "黑水": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/30331959/"
+    },
+    "调音师": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/30334073/"
+    },
+    "老师·好": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/27663742/"
+    },
+    "功夫联盟": {
+      "rating": 3.3,
+      "ratingUrl": "https://movie.douban.com/subject/27008394/"
+    },
+    "乔乔的异想世界": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/30170546/"
+    },
+    "你是凶手": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/26762744/"
+    },
+    "黑衣人：全球追缉": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/19971676/"
+    },
+    "丑娃娃": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/23774847/"
+    },
+    "末日崩塌": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/25786077/"
+    },
+    "来电狂响": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/30377703/"
+    },
+    "衣柜里的冒险王": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/26715965/"
+    },
+    "毒液：致命守护者": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/3168101/"
+    },
+    "阿凡达": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1652587/"
+    },
+    "阿丽塔：战斗天使": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/1652592/"
+    },
+    "新龙门客栈": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1292287/"
+    },
+    "冰封：重生之门": {
+      "rating": 4.1,
+      "ratingUrl": "https://movie.douban.com/subject/6973460/"
+    },
+    "逆时营救": {
+      "rating": 4.7,
+      "ratingUrl": "https://movie.douban.com/subject/26667056/"
+    },
+    "小小鸟与鲸": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/34854978/"
+    },
+    "侏罗纪公园3": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/1304643/"
+    },
+    "雪地救援": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/30394439/"
+    },
+    "妹妹": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/30394444/"
+    },
+    "碟中谍2": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/1298525/"
+    },
+    "谍影重重2": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1308767/"
+    },
+    "小Q": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/30376977/"
+    },
+    "英伦对决": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/25723583/"
+    },
+    "追凶十九年": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/26974334/"
+    },
+    "记忆大师": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/25884801/"
+    },
+    "灭绝": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/26871938/"
+    },
+    "过春天": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/27191431/"
+    },
+    "妈妈咪鸭": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/26603666/"
+    },
+    "小门神": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/25845910/"
+    },
+    "212号房间": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/30458008/"
+    },
+    "使徒行者2：谍影行动": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/30423193/"
+    },
+    "内夫塔足球俱乐部": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/30482799/"
+    },
+    "全球风暴": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/22266012/"
+    },
+    "超体": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/24404677/"
+    },
+    "险恶江湖逍遥剑": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/1786022/"
+    },
+    "敢死队3": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/11610281/"
+    },
+    "国家宝藏": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/1308848/"
+    },
+    "熊出没之雪岭熊风": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/26220731/"
+    },
+    "移动迷宫2": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/25995508/"
+    },
+    "攀登者": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/30413052/"
+    },
+    "动物世界": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/26925317/"
+    },
+    "星球大战7：原力觉醒": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/20326665/"
+    },
+    "囧妈": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/30306570/"
+    },
+    "我的拳王男友": {
+      "rating": 4.6,
+      "ratingUrl": "https://movie.douban.com/subject/27132180/"
+    },
+    "追梦者": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/1292579/"
+    },
+    "京城81号": {
+      "rating": 4.7,
+      "ratingUrl": "https://movie.douban.com/subject/20513061/"
+    },
+    "超能陆战队": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/11026735/"
+    },
+    "越光宝盒": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/3928370/"
+    },
+    "奇门遁甲": {
+      "rating": 4.4,
+      "ratingUrl": "https://movie.douban.com/subject/26661191/"
+    },
+    "赛车总动员": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/1428878/"
+    },
+    "牛仔和外星人": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/2210143/"
+    },
+    "煎饼侠": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/25895276/"
+    },
+    "年轻的阿迈德": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/30209085/"
+    },
+    "金刚": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/1309043/"
+    },
+    "天·火": {
+      "rating": 4.1,
+      "ratingUrl": "https://movie.douban.com/subject/30357885/"
+    },
+    "飓风营救3": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/20277632/"
+    },
+    "星球大战前传3：西斯的反击": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1309078/"
+    },
+    "哆啦A梦：大雄的南极冰冰凉大冒险": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/26839466/"
+    },
+    "深海浩劫": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/22266320/"
+    },
+    "犯罪现场": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/26235346/"
+    },
+    "羞羞的铁拳": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/27038183/"
+    },
+    "忍者神龟：变种时代": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/3217149/"
+    },
+    "大侦探皮卡丘": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/26835471/"
+    },
+    "尼斯大冒险": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/26765844/"
+    },
+    "新大头儿子和小头爸爸2一日成才": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/26839582/"
+    },
+    "鼠胆英雄": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/27073057/"
+    },
+    "大话西游3": {
+      "rating": 4.1,
+      "ratingUrl": "https://movie.douban.com/subject/26284595/"
+    },
+    "蜘蛛侠：英雄远征": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/26931786/"
+    },
+    "夺宝奇兵4": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/1428051/"
+    },
+    "神奇动物：格林德沃之罪": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/26147417/"
+    },
+    "小飞侠：幻梦启航": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/25772639/"
+    },
+    "风声": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/3734112/"
+    },
+    "哈利·波特与密室": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1296996/"
+    },
+    "智取威虎山": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/10807909/"
+    },
+    "悠悠夏日长": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/34431599/"
+    },
+    "玩偶奇兵": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/27026033/"
+    },
+    "西游记之孙悟空三打白骨精": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/25827963/"
+    },
+    "同囚": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/26897027/"
+    },
+    "快把我哥带走": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/30122633/"
+    },
+    "超脑48小时": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/25944714/"
+    },
+    "盗梦特攻队": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/30272143/"
+    },
+    "银河补习班": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/30282387/"
+    },
+    "杀生": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/4176542/"
+    },
+    "环太平洋：雷霆再起": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/20435622/"
+    },
+    "血洗鳄鱼仇": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/1766068/"
+    },
+    "碟中谍3": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/1401533/"
+    },
+    "虎胆龙威4": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/1401535/"
+    },
+    "塞雷娅": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/34919105/"
+    },
+    "西虹市首富": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/27605698/"
+    },
+    "女间谍": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/25752261/"
+    },
+    "侠盗联盟": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/25858758/"
+    },
+    "沉睡魔咒2": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/26426056/"
+    },
+    "澳门风云2": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/25858785/"
+    },
+    "加勒比海盗2：亡灵的宝藏": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1315574/"
+    },
+    "钟馗伏魔：雪妖魔灵": {
+      "rating": 4.4,
+      "ratingUrl": "https://movie.douban.com/subject/25713420/"
+    },
+    "风语者": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/1295120/"
+    },
+    "黑猫警长之翡翠之星": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/21943062/"
+    },
+    "开心魔法": {
+      "rating": 4.6,
+      "ratingUrl": "https://movie.douban.com/subject/6717575/"
+    },
+    "女王召见": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/25717552/"
+    },
+    "博物馆奇妙夜": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/1835843/"
+    },
+    "博物馆奇妙夜2": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/2257732/"
+    },
+    "六欲天": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/30257991/"
+    },
+    "南极大冒险": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1477448/"
+    },
+    "天地大冲撞": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/1293131/"
+    },
+    "素人特工": {
+      "rating": 3.4,
+      "ratingUrl": "https://movie.douban.com/subject/27155276/"
+    },
+    "上海堡垒": {
+      "rating": 2.9,
+      "ratingUrl": "https://movie.douban.com/subject/26581837/"
+    },
+    "全职高手之巅峰荣耀": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/27145041/"
+    },
+    "巨齿鲨": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/26426194/"
+    },
+    "熊出没·奇幻空间": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/26831711/"
+    },
+    "海底总动员2：多莉去哪儿": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/11524967/"
+    },
+    "触不可及(美版)": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/26061679/"
+    },
+    "非凡任务": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/26616690/"
+    },
+    "地心引力": {
+      "rating": 7.9,
+      "ratingUrl": "https://movie.douban.com/subject/3793783/"
+    },
+    "疯狂动物城": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/25662329/"
+    },
+    "金蝉脱壳2：冥府": {
+      "rating": 3.2,
+      "ratingUrl": "https://movie.douban.com/subject/26905469/"
+    },
+    "追捕": {
+      "rating": 4.4,
+      "ratingUrl": "https://movie.douban.com/subject/26348414/"
+    },
+    "惊奇队长": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/26213252/"
+    },
+    "麦克白": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/27186062/"
+    },
+    "长城": {
+      "rating": 4.9,
+      "ratingUrl": "https://movie.douban.com/subject/6982558/"
+    },
+    "疯狂的赛车": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/2124703/"
+    },
+    "为家而战": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/26971054/"
+    },
+    "黑衣人2": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/1295280/"
+    },
+    "喵星人": {
+      "rating": 4.4,
+      "ratingUrl": "https://movie.douban.com/subject/26747836/"
+    },
+    "雷霆沙赞！": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/2244426/"
+    },
+    "侏罗纪世界2": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/26416062/"
+    },
+    "哈利·波特与死亡圣器(上)": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/2051007/"
+    },
+    "新喜剧之王": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/4840388/"
+    },
+    "哪吒之魔童闹海": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/34780991/"
+    },
+    "浪浪山小妖怪": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/36438475/"
+    },
+    "南京照相馆": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/36809864/"
+    },
+    "捕风追影": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/36600459/"
+    },
+    "长安的荔枝": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36185502/"
+    },
+    "唐探1900": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36282639/"
+    },
+    "罗小黑战记2": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/36448279/"
+    },
+    "震耳欲聋": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/37107063/"
+    },
+    "戏台": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/35483395/"
+    },
+    "火遮眼": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36877245/"
+    },
+    "射雕英雄传：侠之大者": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/36289423/"
+    },
+    "误杀3": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/35815771/"
+    },
+    "毕正明的证明": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36402017/"
+    },
+    "你行！你上！": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36767956/"
+    },
+    "“骗骗”喜欢你": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36838707/"
+    },
+    "水饺皇后": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/33414470/"
+    },
+    "封神第二部：战火西岐": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/30181250/"
+    },
+    "向阳·花": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36954004/"
+    },
+    "花漾少女杀人事件": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/35183324/"
+    },
+    "刺杀小说家2": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/35382381/"
+    },
+    "飞行家": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/35700339/"
+    },
+    "奇遇": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36522427/"
+    },
+    "聊斋：兰若寺": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36289419/"
+    },
+    "日掛中天": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/36964147/"
+    },
+    "狂野时代": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/35416174/"
+    },
+    "志愿军：浴血和平": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36296619/"
+    },
+    "阳光女子合唱团": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37193250/"
+    },
+    "蛟龙行动": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/35295960/"
+    },
+    "浪浪人生": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/36207392/"
+    },
+    "匿杀": {
+      "rating": 5.3,
+      "ratingUrl": "https://movie.douban.com/subject/36073533/"
+    },
+    "恶意": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36809947/"
+    },
+    "火锅艺术家": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36620952/"
+    },
+    "大风杀": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36512371/"
+    },
+    "大濛": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/36680492/"
+    },
+    "人生开门红": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36988926/"
+    },
+    "不说话的爱": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/35907663/"
+    },
+    "三国的星空第一部": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36830173/"
+    },
+    "女孩": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36986482/"
+    },
+    "风林火山": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/26351864/"
+    },
+    "猎金·游戏": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/35929258/"
+    },
+    "7天": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36208089/"
+    },
+    "无名之辈：否极泰来": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/37155318/"
+    },
+    "双喜": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36576765/"
+    },
+    "时间之子": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36469477/"
+    },
+    "过家家": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36790513/"
+    },
+    "三滴血": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/30286126/"
+    },
+    "轻于鸿毛": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36782374/"
+    },
+    "翠湖": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/36909312/"
+    },
+    "熊猫计划之部落奇遇记": {
+      "rating": 4.9,
+      "ratingUrl": "https://movie.douban.com/subject/37211128/"
+    },
+    "菜肉馄饨": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/37071133/"
+    },
+    "马腾你别走": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/35358792/"
+    },
+    "独一无二": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36896644/"
+    },
+    "96分钟：列车爆炸案": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/34850525/"
+    },
+    "假爸爸": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/36140062/"
+    },
+    "苍茫的天涯是我的爱": {
+      "rating": 4.8,
+      "ratingUrl": "https://movie.douban.com/subject/36978067/"
+    },
+    "阳光照耀青春里": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/35411283/"
+    },
+    "下一个台风": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36752985/"
+    },
+    "内幕": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/30174089/"
+    },
+    "窗前明月，咣！": {
+      "rating": 4.7,
+      "ratingUrl": "https://movie.douban.com/subject/36822783/"
+    },
+    "脱缰者也": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/36453173/"
+    },
+    "有朵云像你": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36638072/"
+    },
+    "怒水西流": {
+      "rating": 4.9,
+      "ratingUrl": "https://movie.douban.com/subject/30290253/"
+    },
+    "我会好好的": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/36166566/"
+    },
+    "运钞大劫案": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36948643/"
+    },
+    "熊出没·重启未来": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36970301/"
+    },
+    "长夜将尽": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/35590993/"
+    },
+    "不成功穿越指南": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36823889/"
+    },
+    "深度安静": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/35211934/"
+    },
+    "老狗": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/36847625/"
+    },
+    "左撇子女孩": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36107332/"
+    },
+    "他年她日": {
+      "rating": 4.9,
+      "ratingUrl": "https://movie.douban.com/subject/37066724/"
+    },
+    "生息之地": {
+      "rating": 7.9,
+      "ratingUrl": "https://movie.douban.com/subject/34842493/"
+    },
+    "仙逆剧场版 神临之战": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/36999840/"
+    },
+    "像我这样的爱情": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36219411/"
+    },
+    "东北恋哥3：冬天里的一把火": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/37113995/"
+    },
+    "搜查瑠公圳": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/35736046/"
+    },
+    "真爱营业": {
+      "rating": 5,
+      "ratingUrl": "https://movie.douban.com/subject/37096787/"
+    },
+    "器子": {
+      "rating": 5.8,
+      "ratingUrl": "https://movie.douban.com/subject/35882592/"
+    },
+    "植物学家": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36053104/"
+    },
+    "冲·撞": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/35882074/"
+    },
+    "黄沙漫天": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36894397/"
+    },
+    "命悬一枪": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/36923508/"
+    },
+    "女孩不平凡": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36576305/"
+    },
+    "燃比娃": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/35516786/"
+    },
+    "斗罗大陆剧场版 剑道尘心": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/37000932/"
+    },
+    "陈翔六点半之疯狂代号": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36544510/"
+    },
+    "喜羊羊与灰太狼之异国破晓": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37337369/"
+    },
+    "我家的事": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36093535/"
+    },
+    "泥娃娃": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37474018/"
+    },
+    "旁观者": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/35614162/"
+    },
+    "有病才会喜欢你": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36803483/"
+    },
+    "角头：斗阵欸": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37335303/"
+    },
+    "失明": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/35211923/"
+    },
+    "临时决斗": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/37096523/"
+    },
+    "世外": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/34954069/"
+    },
+    "河边有个好地方": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36404113/"
+    },
+    "无名指": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36208097/"
+    },
+    "象山发光事件": {
+      "rating": 5.2,
+      "ratingUrl": "https://movie.douban.com/subject/36617018/"
+    },
+    "我们意外的勇气": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36953756/"
+    },
+    "团圆必胜": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/37096553/"
+    },
+    "比如父子": {
+      "rating": 5.1,
+      "ratingUrl": "https://movie.douban.com/subject/30305568/"
+    },
+    "大蛇5：怪兽都市": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/38222804/"
+    },
+    "南方时光": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/34850565/"
+    },
+    "青铜葵花": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36500314/"
+    },
+    "潮汐低语": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/37447085/"
+    },
+    "神印王座剧场版：伊莱克斯传奇": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36874182/"
+    },
+    "海底小纵队：海啸大危机": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/37298398/"
+    },
+    "触电": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36523101/"
+    },
+    "UFO离奇命案": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/37296930/"
+    },
+    "杀手#4": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/37480003/"
+    },
+    "疯狂动物城2": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/26817136/"
+    },
+    "痴迷": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37450627/"
+    },
+    "F1：狂飙飞车": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/35689244/"
+    },
+    "一战再战": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/36176155/"
+    },
+    "雷霆特攻队*": {
+      "rating": 6.5,
+      "ratingUrl": "https://movie.douban.com/subject/35927475/"
+    },
+    "新·驯龙高手": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/36247731/"
+    },
+    "碟中谍8：最终清算": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/30433456/"
+    },
+    "神奇4侠：初露锋芒": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/34825559/"
+    },
+    "惊天魔盗团3": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/26404869/"
+    },
+    "罪人": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/36742579/"
+    },
+    "关于约会的一切": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/37067150/"
+    },
+    "坏蛋联盟2": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/36829507/"
+    },
+    "利刃出鞘3": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/35419153/"
+    },
+    "死神来了：血脉诅咒": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/30429388/"
+    },
+    "火车梦": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/36778356/"
+    },
+    "侏罗纪世界：重生": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/36743767/"
+    },
+    "非穷尽列举": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/37293378/"
+    },
+    "情感价值": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/36413501/"
+    },
+    "巴黎夏日": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/36742572/"
+    },
+    "寂静的朋友": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/26967871/"
+    },
+    "铁血战士：杀戮之地": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36707378/"
+    },
+    "夜班": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/36752929/"
+    },
+    "星际宝贝史迪奇": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/30345743/"
+    },
+    "编号17": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/34429795/"
+    },
+    "害群之马": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36623663/"
+    },
+    "超人": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36188176/"
+    },
+    "哈姆奈特": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/35618471/"
+    },
+    "峡谷": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/35295339/"
+    },
+    "疾速追杀：芭蕾杀姬": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/34807062/"
+    },
+    "凶器": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36221247/"
+    },
+    "爱上平行时空的你": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/37312482/"
+    },
+    "丑陋的继姐": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36471252/"
+    },
+    "你好，爱美丽": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/36394612/"
+    },
+    "我的世界大电影": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/26149750/"
+    },
+    "接近终点": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/35409362/"
+    },
+    "至尊马蒂": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36691620/"
+    },
+    "永恒站": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36707354/"
+    },
+    "完美伴侣": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36421270/"
+    },
+    "唐顿庄园3：盛世终章": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/35881440/"
+    },
+    "我住在凡尔赛的日子": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/37381022/"
+    },
+    "即兴卧底": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36764327/"
+    },
+    "地球特派员": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36090458/"
+    },
+    "拯救地球": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/35064920/"
+    },
+    "三级警戒": {
+      "rating": 7.9,
+      "ratingUrl": "https://movie.douban.com/subject/36245712/"
+    },
+    "猎杀游戏": {
+      "rating": 5.7,
+      "ratingUrl": "https://movie.douban.com/subject/35443478/"
+    },
+    "创：战神": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/30246476/"
+    },
+    "K-POP：猎魔女团": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/35391124/"
+    },
+    "玫瑰": {
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36833084/"
+    },
+    "制暴：无限杀机": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/33415953/"
+    },
+    "招魂4：终章": {
+      "rating": 6.2,
+      "ratingUrl": "https://movie.douban.com/subject/36131988/"
+    },
+    "魔法坏女巫2": {
+      "rating": 5.5,
+      "ratingUrl": "https://movie.douban.com/subject/36175206/"
+    },
+    "战·争": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36776989/"
+    },
+    "物质主义者": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36453674/"
+    },
+    "功夫梦：融合之道": {
+      "rating": 5.1,
+      "ratingUrl": "https://movie.douban.com/subject/11600089/"
+    },
+    "惊变28年": {
+      "rating": 5.6,
+      "ratingUrl": "https://movie.douban.com/subject/36144741/"
+    },
+    "铁血战士：杀戮之王": {
+      "rating": 7.7,
+      "ratingUrl": "https://movie.douban.com/subject/37309928/"
+    },
+    "时空奇旅": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/35346268/"
+    },
+    "小人物2": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36176467/"
+    },
+    "局外人": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37284351/"
+    },
+    "梅根2.0": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36217796/"
+    },
+    "爱的证明": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/36919136/"
+    },
+    "三声再见": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/37233382/"
+    },
+    "137号案件": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/37144851/"
+    },
+    "腓尼基计划": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36465394/"
+    },
+    "会计刺客2": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/27077476/"
+    },
+    "便衣警察": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/36803039/"
+    },
+    "国家元首": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36170178/"
+    },
+    "妥瑞氏与我": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/36860441/"
+    },
+    "怪猴": {
+      "rating": 5.1,
+      "ratingUrl": "https://movie.douban.com/subject/36402080/"
+    },
+    "如果有腿，我会踢你": {
+      "rating": 7,
+      "ratingUrl": "https://movie.douban.com/subject/36481186/"
+    },
+    "火烧天堂镇": {
+      "rating": 7.2,
+      "ratingUrl": "https://movie.douban.com/subject/36642287/"
+    },
+    "直到黎明": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36737061/"
+    },
+    "镜的第三乐章": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36877209/"
+    },
+    "周四推理俱乐部": {
+      "rating": 6.8,
+      "ratingUrl": "https://movie.douban.com/subject/36767890/"
+    },
+    "趣塔德庄园": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36553324/"
+    },
+    "导火线": {
+      "rating": 7.1,
+      "ratingUrl": "https://movie.douban.com/subject/36769881/"
+    },
+    "谍网追凶": {
+      "rating": 5.9,
+      "ratingUrl": "https://movie.douban.com/subject/36251574/"
+    },
+    "冬日之死": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/35700148/"
+    },
+    "偷天盗日": {
+      "rating": 6,
+      "ratingUrl": "https://movie.douban.com/subject/36779171/"
+    },
+    "对不起，宝贝": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/36809707/"
+    },
+    "电幻国度": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/27606065/"
+    },
+    "纽伦堡": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/36679932/"
+    },
+    "母鸡": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/35182657/"
+    },
+    "扯淡生命史": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/37143090/"
+    },
+    "团战之夜": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36777886/"
+    },
+    "死亡竞走": {
+      "rating": 5.4,
+      "ratingUrl": "https://movie.douban.com/subject/35270404/"
+    },
+    "父母姐弟": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/36635632/"
+    },
+    "炸药屋": {
+      "rating": 6.4,
+      "ratingUrl": "https://movie.douban.com/subject/36889911/"
+    },
+    "后座": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/36885941/"
+    },
+    "旧时光景": {
+      "rating": 7.8,
+      "ratingUrl": "https://movie.douban.com/subject/36799751/"
+    },
+    "微笑的山谷": {
+      "rating": 6.9,
+      "ratingUrl": "https://movie.douban.com/subject/37089559/"
+    },
+    "恩典": {
+      "rating": 7.5,
+      "ratingUrl": "https://movie.douban.com/subject/37143216/"
+    },
+    "肖申克的救赎": {
+      "rating": 9.7,
+      "ratingUrl": "https://movie.douban.com/subject/1292052/"
+    },
+    "寻梦环游记": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/20495023/"
+    },
+    "千与千寻": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1291561/"
+    },
+    "泰坦尼克号": {
+      "rating": 9.5,
+      "ratingUrl": "https://movie.douban.com/subject/1292722/"
+    },
+    "楚门的世界": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1292064/"
+    },
+    "星际穿越": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1889243/"
+    },
+    "我不是药神": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/26752088/"
+    },
+    "阿甘正传": {
+      "rating": 9.5,
+      "ratingUrl": "https://movie.douban.com/subject/1292720/"
+    },
+    "霸王别姬": {
+      "rating": 9.6,
+      "ratingUrl": "https://movie.douban.com/subject/1291546/"
+    },
+    "绿皮书": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/27060077/"
+    },
+    "这个杀手不太冷": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1295644/"
+    },
+    "好东西": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/36154853/"
+    },
+    "盗梦空间": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/3541415/"
+    },
+    "怦然心动": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/3319755/"
+    },
+    "摔跤吧！爸爸": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/26387939/"
+    },
+    "哈利·波特与魔法石": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1295038/"
+    },
+    "三傻大闹宝莱坞": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/3793023/"
+    },
+    "你的名字。": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/26683290/"
+    },
+    "周处除三害": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/36151692/"
+    },
+    "让子弹飞": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/3742360/"
+    },
+    "流浪地球2": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/35267208/"
+    },
+    "飞屋环游记": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/2129039/"
+    },
+    "哈尔的移动城堡": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1308807/"
+    },
+    "当幸福来敲门": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1849031/"
+    },
+    "年会不能停！": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/35725869/"
+    },
+    "沙丘2": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/35575567/"
+    },
+    "功夫": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1291543/"
+    },
+    "釜山行": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/25986180/"
+    },
+    "机器人总动员": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/2131459/"
+    },
+    "龙猫": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291560/"
+    },
+    "大话西游之大圣娶亲": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1292213/"
+    },
+    "无间道": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1307914/"
+    },
+    "触不可及": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/6786002/"
+    },
+    "放牛班的春天": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1291549/"
+    },
+    "猫鼠游戏": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1305487/"
+    },
+    "爱乐之城": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/25934014/"
+    },
+    "情书": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1292220/"
+    },
+    "大话西游之月光宝盒": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1299398/"
+    },
+    "唐伯虎点秋香": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1306249/"
+    },
+    "复仇者联盟4：终局之战": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/26100958/"
+    },
+    "少年派的奇幻漂流": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1929463/"
+    },
+    "头号玩家": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/4920389/"
+    },
+    "寄生虫": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/27010768/"
+    },
+    "神偷奶爸": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/3287562/"
+    },
+    "看不见的客人": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/26580232/"
+    },
+    "海蒂和爷爷": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/25958717/"
+    },
+    "哈利·波特与阿兹卡班的囚徒": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1291544/"
+    },
+    "天空之城": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291583/"
+    },
+    "忠犬八公的故事": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/3011091/"
+    },
+    "辛德勒的名单": {
+      "rating": 9.5,
+      "ratingUrl": "https://movie.douban.com/subject/1295124/"
+    },
+    "教父": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1291841/"
+    },
+    "心灵奇旅": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/24733428/"
+    },
+    "花束般的恋爱": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/34874432/"
+    },
+    "何以为家": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/30170448/"
+    },
+    "哈利·波特与火焰杯": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1309055/"
+    },
+    "末代皇帝": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1293172/"
+    },
+    "冰雪奇缘": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/4202982/"
+    },
+    "蝙蝠侠：黑暗骑士": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1851857/"
+    },
+    "傲慢与偏见": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1418200/"
+    },
+    "死亡诗社": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291548/"
+    },
+    "头脑特工队": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/10533913/"
+    },
+    "喜剧之王": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1302425/"
+    },
+    "机器人之梦": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/35426925/"
+    },
+    "长安三万里": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/36035676/"
+    },
+    "奥本海默": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/35593344/"
+    },
+    "闻香识女人": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1298624/"
+    },
+    "布达佩斯大饭店": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/11525673/"
+    },
+    "哈利·波特与凤凰社": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1457217/"
+    },
+    "加勒比海盗": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1298070/"
+    },
+    "控方证人": {
+      "rating": 9.6,
+      "ratingUrl": "https://movie.douban.com/subject/1296141/"
+    },
+    "白日梦想家": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/2133323/"
+    },
+    "因果报应": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/36934908/"
+    },
+    "复仇者联盟3：无限战争": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/24773958/"
+    },
+    "驯龙高手": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/2353023/"
+    },
+    "指环王1：护戒使者": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1291571/"
+    },
+    "恐怖游轮": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/3011051/"
+    },
+    "疯狂原始人": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1907966/"
+    },
+    "西西里的美丽传说": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1292402/"
+    },
+    "本杰明·巴顿奇事": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1485260/"
+    },
+    "破·地狱": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/36712987/"
+    },
+    "复仇者联盟": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1866479/"
+    },
+    "色，戒": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1828115/"
+    },
+    "活着": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1292365/"
+    },
+    "小丑": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/27119724/"
+    },
+    "禁闭岛": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/2334904/"
+    },
+    "蝴蝶效应": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1292343/"
+    },
+    "熔炉": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/5912992/"
+    },
+    "黑客帝国": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1291843/"
+    },
+    "沉默的羔羊": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1293544/"
+    },
+    "还有明天": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/36445098/"
+    },
+    "时空恋旅人": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/10577869/"
+    },
+    "钢铁侠": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/1432146/"
+    },
+    "剪刀手爱德华": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1292370/"
+    },
+    "哈利·波特与混血王子": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/1433330/"
+    },
+    "搏击俱乐部": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1292000/"
+    },
+    "七宗罪": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1292223/"
+    },
+    "血观音": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/27113517/"
+    },
+    "罗马假日": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1293839/"
+    },
+    "出走的决心": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/36587974/"
+    },
+    "世界的主人": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/37116612/"
+    },
+    "指环王2：双塔奇兵": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291572/"
+    },
+    "银河护卫队3": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/26258779/"
+    },
+    "低俗小说": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1291832/"
+    },
+    "指环王3：王者无敌": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1291552/"
+    },
+    "素媛": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/21937452/"
+    },
+    "疯狂的石头": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1862151/"
+    },
+    "心灵捕手": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1292656/"
+    },
+    "致命ID": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1297192/"
+    },
+    "罗小黑战记": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/26709258/"
+    },
+    "驴得水": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/25921812/"
+    },
+    "爱在黎明破晓前": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1296339/"
+    },
+    "超脱": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/5322596/"
+    },
+    "海边的曼彻斯特": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/25980443/"
+    },
+    "乱世佳人": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1300267/"
+    },
+    "钢琴家": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1296736/"
+    },
+    "怪兽电力公司": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1291579/"
+    },
+    "花样年华": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1291557/"
+    },
+    "火星救援": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/25864085/"
+    },
+    "消失的爱人": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/21318488/"
+    },
+    "一一": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1292434/"
+    },
+    "记忆碎片": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1304447/"
+    },
+    "饮食男女": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291818/"
+    },
+    "一个叫欧维的男人决定去死": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/26628357/"
+    },
+    "幽灵公主": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1297359/"
+    },
+    "初恋这件小事": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/4739952/"
+    },
+    "请以你的名字呼唤我": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/26799731/"
+    },
+    "致命魔术": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1780330/"
+    },
+    "九品芝麻官": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1297518/"
+    },
+    "穿普拉达的女王": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/1482072/"
+    },
+    "美丽心灵": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1306029/"
+    },
+    "倩女幽魂": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1297447/"
+    },
+    "教父2": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1299131/"
+    },
+    "杀人回忆": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1300299/"
+    },
+    "头脑特工队2": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/36090457/"
+    },
+    "爱情神话": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/35376457/"
+    },
+    "蜘蛛侠：纵横宇宙": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/30391186/"
+    },
+    "血战钢锯岭": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/26325320/"
+    },
+    "冰川时代": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1291578/"
+    },
+    "无名之辈": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/27110296/"
+    },
+    "彗星来的那一夜": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/25807345/"
+    },
+    "音乐之声": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1294408/"
+    },
+    "小姐": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/25977027/"
+    },
+    "姥姥的外孙": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/36328210/"
+    },
+    "重庆森林": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1291999/"
+    },
+    "十二怒汉": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1293182/"
+    },
+    "天使爱美丽": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1292215/"
+    },
+    "银河护卫队": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/7065154/"
+    },
+    "爱在日落黄昏时": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1291990/"
+    },
+    "遗愿清单": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1867345/"
+    },
+    "崖上的波妞": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1959877/"
+    },
+    "穿条纹睡衣的男孩": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/3008247/"
+    },
+    "蝙蝠侠：黑暗骑士崛起": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/3395373/"
+    },
+    "美国队长2": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/6390823/"
+    },
+    "鬼子来了": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1291858/"
+    },
+    "玩具总动员3": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1858711/"
+    },
+    "蜘蛛侠：平行宇宙": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/26374197/"
+    },
+    "甜蜜蜜": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1305164/"
+    },
+    "萤火之森": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/5989818/"
+    },
+    "小偷家族": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/27622447/"
+    },
+    "爆裂鼓手": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/25773932/"
+    },
+    "拯救大兵瑞恩": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1292849/"
+    },
+    "杀死比尔": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/1291580/"
+    },
+    "三块广告牌": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/26611804/"
+    },
+    "菊次郎的夏天": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1293359/"
+    },
+    "源代码": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/3075287/"
+    },
+    "坠落的审判": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/35633650/"
+    },
+    "魔女宅急便": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1307811/"
+    },
+    "小鬼当家": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1293088/"
+    },
+    "断背山": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1418834/"
+    },
+    "恋恋笔记本": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1309163/"
+    },
+    "两杆大烟枪": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1293350/"
+    },
+    "无敌破坏王": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/6534248/"
+    },
+    "天堂电影院": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1291828/"
+    },
+    "爱在午夜降临前": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/10808442/"
+    },
+    "借东西的小人阿莉埃蒂": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/4202302/"
+    },
+    "闪灵": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1292225/"
+    },
+    "我们一起摇太阳": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/36149032/"
+    },
+    "7号房的礼物": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/10777687/"
+    },
+    "奇迹男孩": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/26787574/"
+    },
+    "被解救的姜戈": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/6307447/"
+    },
+    "银翼杀手2049": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/10512661/"
+    },
+    "大闹天宫": {
+      "rating": 9.4,
+      "ratingUrl": "https://movie.douban.com/subject/1418019/"
+    },
+    "雄狮少年": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/35144311/"
+    },
+    "隐入尘烟": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/35131346/"
+    },
+    "幸福终点站": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1292274/"
+    },
+    "辩护人": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/21937445/"
+    },
+    "真爱至上": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1292401/"
+    },
+    "波西米亚狂想曲": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/5300054/"
+    },
+    "被嫌弃的松子的一生": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1787291/"
+    },
+    "红辣椒": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1865703/"
+    },
+    "第六感": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1297630/"
+    },
+    "功夫熊猫": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1783457/"
+    },
+    "烈日灼心": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/24719063/"
+    },
+    "窃听风暴": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1900841/"
+    },
+    "关于我和鬼变成家人的那件事": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/35698284/"
+    },
+    "狩猎": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/6985810/"
+    },
+    "垫底辣妹": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/26259677/"
+    },
+    "模仿游戏": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/10463953/"
+    },
+    "黑天鹅": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1978709/"
+    },
+    "大红灯笼高高挂": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1293323/"
+    },
+    "无双": {
+      "rating": 8,
+      "ratingUrl": "https://movie.douban.com/subject/26425063/"
+    },
+    "查理和巧克力工厂": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1309101/"
+    },
+    "阳光灿烂的日子": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1291875/"
+    },
+    "大鱼": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1291545/"
+    },
+    "英雄本色": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1297574/"
+    },
+    "玩具总动员": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1291575/"
+    },
+    "敦刻尔克": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/26607693/"
+    },
+    "新世界": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/10437779/"
+    },
+    "鬼灭之刃：无限城篇 第一章 猗窝座再袭": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/36524559/"
+    },
+    "燃烧": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/26842702/"
+    },
+    "金陵十三钗": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/3649049/"
+    },
+    "无间道2": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1307106/"
+    },
+    "教父3": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1294240/"
+    },
+    "雄狮少年2": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/35883131/"
+    },
+    "飞越疯人院": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1292224/"
+    },
+    "心迷宫": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/25917973/"
+    },
+    "贫民窟的百万富翁": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/2209573/"
+    },
+    "首尔之春": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/35712804/"
+    },
+    "大佛普拉斯": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/27059130/"
+    },
+    "蜘蛛侠": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/1306612/"
+    },
+    "西游记之大圣归来": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/26277313/"
+    },
+    "美食总动员": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1793491/"
+    },
+    "小萝莉的猴神大叔": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/26393561/"
+    },
+    "完美的日子": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/35902857/"
+    },
+    "小鞋子": {
+      "rating": 9.2,
+      "ratingUrl": "https://movie.douban.com/subject/1303021/"
+    },
+    "美国往事": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1292262/"
+    },
+    "赎罪": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1950148/"
+    },
+    "泳者之心": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/26656728/"
+    },
+    "入殓师": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/2149806/"
+    },
+    "人工智能": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1302827/"
+    },
+    "未麻的部屋": {
+      "rating": 9.1,
+      "ratingUrl": "https://movie.douban.com/subject/1395091/"
+    },
+    "电锯惊魂": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1417598/"
+    },
+    "谍影重重": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1304102/"
+    },
+    "无耻混蛋": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1438652/"
+    },
+    "恐怖直播": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/21360417/"
+    },
+    "后天": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1308779/"
+    },
+    "卧虎藏龙": {
+      "rating": 8.4,
+      "ratingUrl": "https://movie.douban.com/subject/1301168/"
+    },
+    "小森林 夏秋篇": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/25814705/"
+    },
+    "东邪西毒": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1292328/"
+    },
+    "春光乍泄": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1292679/"
+    },
+    "末路狂花": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1291992/"
+    },
+    "那些年，我们一起追的女孩": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/4920528/"
+    },
+    "一代宗师": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/3821067/"
+    },
+    "蝙蝠侠：侠影之谜": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1309069/"
+    },
+    "达拉斯买家俱乐部": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/1793929/"
+    },
+    "射雕英雄传之东成西就": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1316510/"
+    },
+    "华尔街之狼": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/2997076/"
+    },
+    "神偷奶爸2": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/4915857/"
+    },
+    "天才枪手": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/27024903/"
+    },
+    "侧耳倾听": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1297052/"
+    },
+    "告白": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/4268598/"
+    },
+    "青蛇": {
+      "rating": 8.6,
+      "ratingUrl": "https://movie.douban.com/subject/1303394/"
+    },
+    "荒蛮故事": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/24750126/"
+    },
+    "阳光姐妹淘": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/4917726/"
+    },
+    "海街日记": {
+      "rating": 8.8,
+      "ratingUrl": "https://movie.douban.com/subject/25895901/"
+    },
+    "小森林 冬春篇": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/25814707/"
+    },
+    "生化危机": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/1306809/"
+    },
+    "疯狂的麦克斯4：狂暴之路": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/3592854/"
+    },
+    "X战警：逆转未来": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/10485647/"
+    },
+    "穆赫兰道": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/1292217/"
+    },
+    "2001太空漫游": {
+      "rating": 8.9,
+      "ratingUrl": "https://movie.douban.com/subject/1292226/"
+    },
+    "喜宴": {
+      "rating": 9,
+      "ratingUrl": "https://movie.douban.com/subject/1303037/"
+    },
+    "至暗时刻": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/26761416/"
+    },
+    "黑客帝国2：重装上阵": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/1304141/"
+    },
+    "国王的演讲": {
+      "rating": 8.5,
+      "ratingUrl": "https://movie.douban.com/subject/4023638/"
+    },
+    "遇见你之前": {
+      "rating": 8.1,
+      "ratingUrl": "https://movie.douban.com/subject/25929151/"
+    }
+  },
+  "entries": {
+    "复仇者联盟5": {
+      "rating": 6.1,
+      "ratingUrl": "https://movie.douban.com/subject/36011202/",
+      "fetchedAt": "2026-12-17T02:25:11.334Z"
+    },
+    "王俊凯“当·潮汐漫溢”演唱会": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/39049133/",
+      "fetchedAt": "2026-12-17T02:25:13.185Z"
+    },
+    "悲惨世界": {
+      "rating": 8.3,
+      "ratingUrl": "https://movie.douban.com/subject/36778103/",
+      "fetchedAt": "2026-12-17T02:25:14.890Z"
+    },
+    "神探之痕迹": {
+      "rating": 6.6,
+      "ratingUrl": "https://movie.douban.com/subject/37247814/",
+      "fetchedAt": "2026-12-17T02:25:16.635Z"
+    },
+    "泥面人": {
+      "rating": 7.6,
+      "ratingUrl": "https://movie.douban.com/subject/37154591/",
+      "fetchedAt": "2026-12-17T02:25:17.137Z"
+    },
+    "饥饿游戏：收获日出": {
+      "rating": 6.3,
+      "ratingUrl": "https://movie.douban.com/subject/36915988/",
+      "fetchedAt": "2026-12-17T02:25:18.952Z"
+    },
+    "偷偷藏不住": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/37452950/",
+      "fetchedAt": "2026-12-17T02:25:20.645Z"
+    },
+    "雨季诗章": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:21.286Z"
+    },
+    "勇敢女孩合唱团": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:21.924Z"
+    },
+    "珠穆朗玛：云中彼岸": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:22.554Z"
+    },
+    "什么意思夫妇": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:23.196Z"
+    },
+    "生化危机：爆发夜": {
+      "rating": 7.3,
+      "ratingUrl": "https://movie.douban.com/subject/37068446/",
+      "fetchedAt": "2026-12-17T02:25:23.711Z"
+    },
+    "魔法秘境": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:24.343Z"
+    },
+    "我的身后是祖国": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:25.010Z"
+    },
+    "师生": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-17T02:25:25.649Z"
+    }
+  }
+}

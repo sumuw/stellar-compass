@@ -19,6 +19,17 @@
     "stringFields": ["prevDate", "nextId"],
     "listFields": [["newNames", "newCount"]]
   },
+  "boxOffice": {
+    "version": 1,
+    "note": "院线票房 Top15 综合榜契约：scripts/fetch-box-office.mjs 产出 data/box_office.json 与 raw/box-office/box-office-<date>.json，scripts/lib/box-office.mjs 负责解析、综合排序与校验。票房来自中国电影票房当日实时数据，评分来自豆瓣电影；无评分保留 null，绝不臆造。模块只在 rankingDate 对应的最新一期影视榜单页渲染，历史页留空。",
+    "topN": 15,
+    "weights": { "boxOffice": 0.6, "rating": 0.4 },
+    "item": {
+      "required": ["rank", "boxOfficeRank", "rankChange", "name", "dailyBoxOffice", "totalBoxOffice", "boxOfficeShare", "boxOfficeScore", "score"],
+      "numberFields": ["rank", "boxOfficeRank", "rankChange", "dailyBoxOfficeWan", "boxOfficeScore", "score"],
+      "nullable": ["rating", "ratingScore", "releaseDays"]
+    }
+  },
   "sources": [
     "https://movie.douban.com/",
     "https://www.rottentomatoes.com/",
