@@ -55,5 +55,5 @@ test('全站 front matter date 均为纯日历日期', async () => {
   await walk(path.join(root, 'content'));
   assert.deepEqual(offenders, [],
     'date 含时间分量会被 Hugo 按 timeZone 解析为具体时刻，语义退回"发布时间"；\n'
-    + '纯日期 = 榜单归属日，恒早于凌晨构建时刻，不会被 buildFuture 拦截逻辑误伤');
+    + '纯日期 = 榜单归属日，恒早于 23:00 构建时刻，不会被 buildFuture 拦截逻辑误伤');
 });

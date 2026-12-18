@@ -175,21 +175,23 @@ test('film-radar 详情页统计层留空，表格保持原结构', async () => 
   assert.match(detail, /榜单明细/);
 });
 
-test('院线票房综合榜只挂载在最新一期影视榜单页，历史页留空', async () => {
+test('院线票房综合榜只挂载在 rankingDate 指定的影视榜单页，历史页留空', async () => {
   const box = JSON.parse(await readFile(join(projectRoot, 'data', 'box_office.json'), 'utf8'));
-  const latest = await readFile(
-    publicPath('rankings', `film-radar-daily-${box.rankingDate}`, 'index.html'),
-    'utf8',
-  );
+  const mountPath = publicPath('rankings', `film-radar-daily-${box.rankingDate}`, 'index.html');
 
-  for (const token of [
-    'class=box-office', 'id=box-office-top15', '今日院线票房', 'bo-table',
-    'bo-score-bar', '排序口径', '院线票房 Top15',
-  ]) {
-    assert.ok(latest.includes(token), `expected ${token} on ${box.rankingDate} film page`);
+  // 零新增日可能不生成当天 bundle：此时模块应整块留空，不能挂到上一期页面上。
+  // 有页面时才做正向断言；无页面时由下面的历史页断言兜住「不得泄漏」。
+  if (existsSync(mountPath)) {
+    const latest = await readFile(mountPath, 'utf8');
+    for (const token of [
+      'class=box-office', 'id=box-office-top15', '今日院线票房', 'bo-table',
+      'bo-score-bar', '排序口径', '院线票房 Top15',
+    ]) {
+      assert.ok(latest.includes(token), `expected ${token} on ${box.rankingDate} film page`);
+    }
+    assert.ok(latest.includes(box.items[0].name), 'expected 综合榜榜首');
+    assert.ok(latest.includes(box.date), 'expected 票房归属日');
   }
-  assert.ok(latest.includes(box.items[0].name), 'expected 综合榜榜首');
-  assert.ok(latest.includes(box.date), 'expected 票房归属日');
 
   const historical = await readFile(
     publicPath('rankings', 'film-radar-daily-2026-12-13', 'index.html'),

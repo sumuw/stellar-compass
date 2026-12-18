@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
@@ -162,9 +163,14 @@ test('线上 data/box_office.json 与离线快照可复算且自洽', () => {
   assert.deepEqual(rebuilt.items.map((i) => [i.name, i.score]), data.items.map((i) => [i.name, i.score]));
 });
 
-test('resolveRankingDate 只取不晚于票房日的最新一期影视 bundle', () => {
-  const root = join(projectRoot, 'content', 'rankings', 'film-radar', 'daily');
+test('resolveRankingDate 只取不晚于票房日的最新一期影视 bundle', (t) => {
+  // 自建目录，不依赖仓库里每天增长的 bundle，避免自动化产出后断言漂移。
+  const root = mkdtempSync(join(tmpdir(), 'box-mount-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  for (const date of ['2026-12-13', '2026-12-14', '2026-12-16']) {
+    mkdirSync(join(root, `film-radar-daily-${date}`), { recursive: true });
+  }
   assert.equal(resolveRankingDate(root, '2026-12-17'), '2026-12-16');
   assert.equal(resolveRankingDate(root, '2026-12-14'), '2026-12-14');
-  assert.equal(resolveRankingDate(join(projectRoot, 'does-not-exist'), '2026-12-17'), null);
+  assert.equal(resolveRankingDate(join(root, 'does-not-exist'), '2026-12-17'), null);
 });

@@ -16,7 +16,8 @@
  *   [3] 内容质量校验    node scripts/validate-item-quality.mjs       （标签/简评，仅当日 bundle）
  *   [4] 单元测试        node --test tests/content-validation.test.mjs tests/import-reference-rankings.test.mjs
  *                       tests/import-github-trending.test.mjs tests/import-film-radar.test.mjs
- *                       tests/box-office.test.mjs
+ *                       tests/box-office.test.mjs tests/daily-date.test.mjs
+ *                       tests/schedule-contract.test.mjs
  *   [5] Hugo 构建       hugo --gc --minify
  *   [6] 站点测试        node --test tests/site-output.test.mjs
  *   [7] 提交与推送      git add/commit → 修复 PortableGit ref bug → git push origin main
@@ -192,6 +193,8 @@ async function gateUnitTests() {
     'tests/optimization-fixes.test.mjs',
     'tests/film-radar-optimization.test.mjs',
     'tests/box-office.test.mjs',
+    'tests/daily-date.test.mjs',
+    'tests/schedule-contract.test.mjs',
   ]);
   const pass = (stdout.match(/# pass:\s*(\d+)/) || [])[1];
   const fail = (stdout.match(/# fail:\s*(\d+)/) || [])[1];
