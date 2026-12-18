@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-17",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 11,
+  "items": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11282,
+      "delta": "1,248 stars today",
+      "rank": 1,
+      "tags": [
+        "OpenAI",
+        "插件生态",
+        "JavaScript",
+        "官方仓库",
+        "AI 平台"
+      ],
+      "comment": "OpenAI 官方插件仓库重回趋势榜并登顶，反映插件与 Agent 扩展生态热度回升。作为官方条目，其动向常被视作平台侧能力开放的风向标。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350884,
+      "delta": "1,347 stars today",
+      "rank": 2,
+      "tags": [
+        "Agent Skills",
+        "Shell",
+        "开发工具",
+        "方法论",
+        "工程师实践"
+      ],
+      "comment": "TypeScript 布道者 Matt Pocock 公开自己的 .agents 技能目录，主打「给真正工程师用的 Skills」。连续在技术圈发酵，是个人头部作者把 Agent 技能工程化落地的代表。"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72547,
+      "delta": "1,265 stars today",
+      "rank": 3,
+      "tags": [
+        "Claude Code",
+        "Agent 工程",
+        "HTML",
+        "最佳实践",
+        "教程"
+      ],
+      "comment": "从 vibe coding 走向 agentic engineering 的 Claude Code 实战手册，强调 practice makes claude perfect。以 HTML 呈现的文档型项目高居第 3，说明社区对可落地 Agent 工程方法的需求旺盛。"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5983,
+      "delta": "265 stars today",
+      "rank": 4,
+      "tags": [
+        "Google Gemini",
+        "Agent Skills",
+        "Python",
+        "SDK",
+        "官方仓库"
+      ],
+      "comment": "Google 官方针对 Gemini API、SDK 与模型及 Agent 交互推出的 Skills 集合。大厂把自家模型能力封装成可复用技能包，与 OpenAI 及个人开发者的技能生态形成三方呼应。"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3073,
+      "delta": "670 stars today",
+      "rank": 5,
+      "tags": [
+        "Rust",
+        "桌面客户端",
+        "Teams",
+        "IM",
+        "原生应用"
+      ],
+      "comment": "用 Rust 编写的原生 Microsoft Teams 客户端，主打快与轻量。属于「老牌办公软件用现代系统语言重写」的客户端赛道，近期放量明显。"
+    },
+    {
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40982,
+      "delta": "385 stars today",
+      "rank": 6,
+      "tags": [
+        "Go",
+        "Web 框架",
+        "后端",
+        "Express 风格",
+        "基础设施"
+      ],
+      "comment": "受 Express 启发的 Go 语言 Web 框架，是 Go 生态老牌基建。此番回到趋势榜，属于成熟开源项目在 Agent 与服务端话题带动下的周期性回流。"
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65353,
+      "delta": "218 stars today",
+      "rank": 7,
+      "tags": [
+        "Python",
+        "机器人",
+        "自动驾驶",
+        "辅助驾驶",
+        "开源 OS"
+      ],
+      "comment": "comma.ai 的机器人操作系统，目前为 300 多款车型提供辅助驾驶升级。作为明星开源自动驾驶项目稳居榜内，反映机器人与具身智能话题的持续关注。"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40817,
+      "delta": "369 stars today",
+      "rank": 8,
+      "tags": [
+        "Go",
+        "安全",
+        "漏洞扫描",
+        "K8s",
+        "DevSecOps"
+      ],
+      "comment": "Aqua Security 开源的统一漏洞、配置、密钥与 SBOM 扫描器，覆盖容器、Kubernetes、代码仓库与云。安全审计工具本期与红队 Agent 同榜，安全议题集中度较高。"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2158,
+      "delta": "386 stars today",
+      "rank": 9,
+      "tags": [
+        "C#",
+        ".NET",
+        "IDE",
+        "开发工具",
+        "调试器"
+      ],
+      "comment": "跨平台免费的 C#/.NET IDE，集成回退调试、热重载、CPU 与内存剖析、XAML 预览及 AI 编码代理工具。C# 语言罕见上榜，是本期语言分布的一个亮点。"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19208,
+      "delta": "1,419 stars today",
+      "rank": 10,
+      "tags": [
+        "Python",
+        "安全",
+        "红队",
+        "Agent",
+        "自动化渗透"
+      ],
+      "comment": "面向红队的自主黑客 Agent，主打自动化渗透测试。以 1,419 日增成为本期增量王，安全 Agent 赛道热度延续。"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339805,
+      "delta": "571 stars today",
+      "rank": 11,
+      "tags": [
+        "Agent Skills",
+        "Shell",
+        "开发方法论",
+        "框架",
+        "工程纪律"
+      ],
+      "comment": "Jesse Vincent 的 Agent 技能框架与软件开发方法论，强调可落地的工程纪律。作为大体量个人头部项目持续在榜，是技能包与方法论赛道的代表之一。"
+    }
+  ]
+}
