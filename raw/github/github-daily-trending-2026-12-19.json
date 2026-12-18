@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-19",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 13,
+  "items": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 351941,
+      "delta": "1,242 stars today",
+      "rank": 1,
+      "tags": ["Agent Skills", "Shell", "工程师实践", "方法论", "个人头部"],
+      "comment": "TypeScript 布道者 Matt Pocock 公开自己的 .agents 技能目录，主打「给真正工程师用的 Skills」。本期以 +1,242 登顶并同时成为增量王，个人头部作者的经验沉淀持续发酵。"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 3865,
+      "delta": "768 stars today",
+      "rank": 2,
+      "tags": ["TypeScript", "AI 视频", "动效设计", "创意工具", "Agent"],
+      "comment": "用代码生成电影感发布短片与动态设计，由编码 Agent 担任「导演」。新面孔即冲到第 2，反映 Agent 从写代码向创意制作外溢。"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11947,
+      "delta": "1,117 stars today",
+      "rank": 3,
+      "tags": ["OpenAI", "插件生态", "JavaScript", "官方仓库", "AI 平台"],
+      "comment": "OpenAI 官方插件仓库继续留在榜内第 3，日增 +1,117 稳居前三。作为平台侧扩展能力的风向标，插件与 Agent 生态热度未退。"
+    },
+    {
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars": 41971,
+      "delta": "41 stars today",
+      "rank": 4,
+      "tags": ["PHP", "C", "解释器", "编程语言", "基础设施"],
+      "comment": "PHP 语言官方解释器源码库，本期以老牌基建身份重新上榜。日增仅 +41 却排第 4，名次与增量明显脱钩，属周期性回流。"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6528,
+      "delta": "711 stars today",
+      "rank": 5,
+      "tags": ["Google Gemini", "Agent Skills", "Python", "SDK", "官方仓库"],
+      "comment": "Google 官方为 Gemini API、SDK 与模型/Agent 交互推出的 Skills 集合。日增 +711 回升，与 OpenAI 插件、个人技能包形成三方呼应。"
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65789,
+      "delta": "715 stars today",
+      "rank": 6,
+      "tags": ["Python", "机器人", "自动驾驶", "辅助驾驶", "开源 OS"],
+      "comment": "comma.ai 的机器人操作系统，已为 300 多款车型提供辅助驾驶升级。本期 +715 较上期 +218 明显放量，具身智能话题持续加持。"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 73416,
+      "delta": "1,179 stars today",
+      "rank": 7,
+      "tags": ["Claude Code", "Agent 工程", "HTML", "最佳实践", "教程"],
+      "comment": "从 vibe coding 走向 agentic engineering 的 Claude Code 实战手册，强调「practice makes claude perfect」。+1,179 位列增量第二，文档型项目需求旺盛。"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 340383,
+      "delta": "715 stars today",
+      "rank": 8,
+      "tags": ["Agent Skills", "Shell", "开发方法论", "框架", "工程纪律"],
+      "comment": "Jesse Vincent 的 Agent 技能框架与软件开发方法论，强调可落地的工程纪律。大体量项目 +715 持续在榜，是技能包赛道的代表之一。"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars": 3936,
+      "delta": "112 stars today",
+      "rank": 9,
+      "tags": ["Java", "数据目录", "AI 治理", "多模态", "开源"],
+      "comment": "面向数据与 AI 的开放多模态目录，主打统一元数据与治理。新面孔上榜，反映数据治理层正成为 AI 基建的重要一环。"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 10490,
+      "delta": "16 stars today",
+      "rank": 10,
+      "tags": ["Rust", "本地优先", "AI 笔记", "隐私", "GPUI"],
+      "comment": "开源、本地优先的 AI 会议笔记，无机器人、本地 SQLite、自带密钥，是 Granola 的 Rust/GPUI 替代。日增 +16 垫底区间，属早期关注型项目。"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 41065,
+      "delta": "320 stars today",
+      "rank": 11,
+      "tags": ["Go", "安全", "漏洞扫描", "K8s", "DevSecOps"],
+      "comment": "Aqua Security 开源的统一漏洞、配置、密钥与 SBOM 扫描器，覆盖容器、K8s 与云。红队 Agent 出榜后仅存的安全席，+320 稳中有升。"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3500,
+      "delta": "30 stars today",
+      "rank": 12,
+      "tags": ["Python", "vLLM", "昇腾", "推理加速", "硬件插件"],
+      "comment": "社区维护的 vLLM 华为昇腾硬件插件，本期回归榜单。+30 增量偏薄，国产算力推理适配仍处于低速积累期。"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 3786,
+      "delta": "37 stars today",
+      "rank": 13,
+      "tags": ["Python", "NVIDIA", "Physics-AI", "框架", "科学计算"],
+      "comment": "NVIDIA 开源的物理 AI 模型研究、训练与部署框架。新面孔 +37 上榜，物理仿真与 AI 结合的科研基建开始进入趋势榜。"
+    }
+  ]
+}
