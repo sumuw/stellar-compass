@@ -5,16 +5,16 @@
  * 一次调用完成：原始报告 → leaf bundle → 质量门禁 → git 提交（按榜单分别提交）。
  *
  * 用法:
- *   node scripts/run-daily.mjs                       # 处理昨天（Asia/Shanghai）
+ *   node scripts/run-daily.mjs                       # 处理当天（Asia/Shanghai）
  *   node scripts/run-daily.mjs --date 2026-10-08     # 处理指定日期
- *   node scripts/run-daily.mjs --date today          # 处理今天
+ *   node scripts/run-daily.mjs --date yesterday      # 处理昨天
  *   node scripts/run-daily.mjs --only github         # 只跑 GitHub 榜
  *   node scripts/run-daily.mjs --dry-run             # 只导入+门禁，不提交不推送
  *   node scripts/run-daily.mjs --skip-push           # 提交但不推送
  *
- * 日期口径：无参默认取「昨天（Asia/Shanghai）」—— 定时任务凌晨跑，抓取到的正是昨日榜单。
- * 以前默认「今天」，与定时任务语义相反：无参手动跑一次就指向当日尚不存在的原始报告，
- * 输出误导性的「跳过（无原始报告）」。需要当天数据时显式传 --date today。
+ * 日期口径：无参默认取「当天（Asia/Shanghai）」—— 定时任务 23:00 跑，此时 daily
+ * 滑动窗口的 star 增量与可检索到的欧美内容都已覆盖当天，标注当天才是正确归属。
+ * 口径由 scripts/lib/daily-date.mjs 单点定义，与 fetch-trending.mjs 共用。
  *
  * 输入目录:
  *   raw/github/github-daily-trending-<date>.md
@@ -32,6 +32,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 
+import { resolveDailyDate } from './lib/daily-date.mjs';
 import { listPending, renderPendingAlert } from './lib/pending-publish.mjs';
 
 const exec = promisify(execFile);
@@ -56,7 +57,7 @@ const CATEGORIES = [
     importer: 'scripts/import-film-radar.mjs',
     slug: (date) => `film-radar-daily-${date}`,
     // 跨日 / 当日派生数据：F 编号、观察池、去重的唯一事实源，
-    // 以及院线票房综合榜（票房归属日＝运行当天，和日报的「昨天」口径不同）
+    // 以及院线票房综合榜（票房归属日＝日报数据归属日，均为 <date>）
     statePaths: ['skills/film-radar/status-tracker.json', 'data/film_library.json'],
     // 状态库曾依赖 Agent 手工维护，2026-10-12 起中断 16 天（滞后→弃用→更滞后的
     // 死循环）。改为每天由脚本从归档报告派生，Agent 不再需要手写 JSON。
@@ -81,28 +82,15 @@ function parseArgs(argv) {
     }
   }
   if (!args.date) {
-    args.date = shanghaiDate(-1);
-    console.log(`（未传 --date，按「数据归属日 = 昨天」取 ${args.date}）`);
-  } else if (args.date === 'today') {
-    args.date = shanghaiDate(0);
-  } else if (args.date === 'yesterday') {
-    args.date = shanghaiDate(-1);
-  } else if (!/^\d{4}-\d{2}-\d{2}$/.test(args.date)) {
-    console.error(`--date 需要形如 YYYY-MM-DD（或 today/yesterday），收到：${args.date}`);
+    console.log('（未传 --date，按「数据归属日 = 当天」取值）');
+  }
+  try {
+    args.date = resolveDailyDate(args.date);
+  } catch (error) {
+    console.error(error.message);
     process.exit(1);
   }
   return args;
-}
-
-/** Asia/Shanghai 日期；shiftDays = -1 取昨天。 */
-function shanghaiDate(shiftDays) {
-  const shifted = new Date(Date.now() + shiftDays * 86_400_000);
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(shifted);
 }
 
 async function run(cmd, cmdArgs) {
@@ -163,9 +151,10 @@ async function main() {
 
   console.log(`📦 Stellar Compass 每日双榜发布 — ${args.date}${args.dryRun ? '（dry-run）' : ''}`);
 
-  // 院线票房用「运行当天」的实时数据，与日报「昨天」的数据归属日不同，
-  // 因此单独取一次日期，产出文件名也按票房日命名。
-  const boxDate = shanghaiDate(0);
+  // 23:00 口径：票房归属日与日报数据归属日同为 <date>。票房日必须绑定
+  // --date 而不是在脚本启动时另取一次时钟：流水线可能跨过午夜，独立取
+  // 运行时钟会让快照文件名、提交路径与数据源 endDate 一起漂到次日。
+  const boxDate = args.date;
   const filmTarget = CATEGORIES.find((entry) => entry.key === 'film-radar');
   filmTarget.statePaths.push(
     'data/box_office.json',
@@ -176,7 +165,11 @@ async function main() {
   if (!args.dryRun) {
     console.log(`\n${'─'.repeat(60)}\n▶ 当日院线票房 Top15（${boxDate}）`);
     try {
-      const { stdout } = await run(NODE, ['scripts/fetch-box-office.mjs']);
+      const { stdout } = await run(NODE, [
+        'scripts/fetch-box-office.mjs',
+        '--date', boxDate,
+        '--ranking-date', boxDate,
+      ]);
       console.log(stdout.trim());
     } catch (error) {
       // 票房是影视榜单页的附加模块，抓取失败不应阻断双榜发布。

@@ -301,7 +301,8 @@ async function main() {
   // 观察池规模：报告里明确写了口径时才更新，否则保留原值
   const trackerNext = {
     ...tracker,
-    $updatedAt: `${latestReportDate}T05:05:00+08:00`,
+    // 定时任务 23:00 运行，派生索引的时间分量与实际执行时点保持一致。
+    $updatedAt: `${latestReportDate}T23:00:00+08:00`,
     works,
     stats: {
       ...tracker.stats,

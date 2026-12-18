@@ -2,8 +2,9 @@
   当日院线票房 Top15 综合榜（票房 × 评分）。
   数据来自 data/box_office.json，由 scripts/fetch-box-office.mjs 每日刷新。
 
-  只在 rankingDate 对应的最新一期影视榜单页渲染：历史 bundle 不带票房数据、
-  也不回写历史 JSON，页面整块留空，与既有「历史不变」规范一致。
+  只在 rankingDate 对应的当天影视榜单页渲染（23:00 口径下 rankingDate = 票房日）：
+  历史 bundle 不带票房数据、也不回写历史 JSON，页面整块留空，
+  与既有「历史不变」规范一致；当天零新增未生成 bundle 时同样整块留空。
 */ -}}
 {{- $box := site.Data.box_office -}}
 {{- $category := index .Params.categories 0 -}}
@@ -14,7 +15,7 @@
       <h2 id="box-office-title">今日院线票房 Top{{ len $box.items }} · 票房 × 评分综合榜</h2>
       <p class="bo-caption">
         票房归属日 {{ $box.date }}（{{ $box.updatedAtLabel }} 更新，北京时间），
-        挂载于 {{ $box.rankingDate }} 影视雷达。按当日实时票房与豆瓣评分加权排序，
+        与 {{ $box.rankingDate }} 影视雷达同日发布。按当日实时票房与豆瓣评分加权排序，
         非累计票房榜。
       </p>
     </header>

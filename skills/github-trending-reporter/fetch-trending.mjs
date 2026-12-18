@@ -11,9 +11,10 @@
  *   node fetch-trending.mjs --since weekly --language python --limit 10
  *   node fetch-trending.mjs --since daily --date 2026-10-26 --output raw/github/github-daily-trending-2026-10-26
  *
- * 关于 --date：数据归属日必须显式指定，默认取 Asia/Shanghai 的「昨天」
- * （定时任务每天 05:05 跑，此时抓取到的正是昨日榜单）。
- * 绝不能依赖运行时 UTC 日期 —— 那只在凌晨时段恰好等于昨天，下午手动重跑就会错位。
+ * 关于 --date：数据归属日建议显式指定；缺省取 Asia/Shanghai 的「当天」
+ * （定时任务每天 23:00 跑，此时 daily 滑动窗口的增量已覆盖当天）。
+ * 口径由 scripts/lib/daily-date.mjs 单点定义，与 run-daily.mjs 共用。
+ * 绝不能依赖运行时 UTC 日期 —— 那只在特定时段恰好吻合，手动重跑就会错位。
  *
  * Output: JSON file with raw repo data (tags and comments left empty for AI to fill)
  *         plus pageCount/limit 供导入环节做条目完整性校验。
@@ -21,6 +22,8 @@
 
 import { writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+
+import { resolveDailyDate } from '../../scripts/lib/daily-date.mjs';
 
 // ─── CLI args ──────────────────────────────────────────────────────────────
 
@@ -49,31 +52,9 @@ const limit = parseInt(args.limit || '25', 10);
 const outputDir = args.output || './trending-output';
 const retries = parseInt(args.retries || '3', 10);
 
-/** Asia/Shanghai 的日期（YYYY-MM-DD）。shiftDays 支持取昨日。 */
-function shanghaiDate(shiftDays = 0) {
-  const now = new Date();
-  const shifted = new Date(now.getTime() + shiftDays * 86_400_000);
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(shifted);
-}
-
-/**
- * 数据归属日：--date 显式指定优先；否则按抓取周期语义取昨天。
- * `--date today` / `--date yesterday` 也支持，便于手工重跑时少算一次日期。
- */
+/** 数据归属日：--date 显式指定优先；缺省与 run-daily 共用「当天」口径。 */
 function resolveDate() {
-  if (!args.date || args.date === true) return shanghaiDate(since === 'daily' ? -1 : 0);
-  const value = String(args.date).toLowerCase();
-  if (value === 'today') return shanghaiDate(0);
-  if (value === 'yesterday') return shanghaiDate(-1);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(args.date))) {
-    throw new Error(`--date 需要形如 YYYY-MM-DD（或 today/yesterday），收到：${args.date}`);
-  }
-  return String(args.date);
+  return resolveDailyDate(args.date);
 }
 
 // ─── URL builder ───────────────────────────────────────────────────────────

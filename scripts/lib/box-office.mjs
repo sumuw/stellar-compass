@@ -180,8 +180,9 @@ export function scoreAndRank(rawItems, contract, market = {}) {
 }
 
 /**
- * 组装 Hugo data 文件。rankingDate 是模块挂载的影视榜单日期（<= 票房日的最新一期），
- * 页面据此判断只在最新一期显示，历史 bundle 完全不受影响、不需要回写。
+ * 组装 Hugo data 文件。rankingDate 是模块挂载的影视榜单日期；23:00 口径下
+ * 与票房归属日同为 <date>，页面据此只在当天的影视榜单页显示，
+ * 历史 bundle 完全不受影响、不需要回写。
  */
 export function buildBoxOfficeData({ state, ratings, rankingDate, contract }) {
   const top = selectTopByBoxOffice(state.list, contract.topN, ratings);
@@ -278,7 +279,8 @@ export function validateBoxOfficeData(data, contract, errors = []) {
   return errors;
 }
 
-/** 找 <= 票房归属日的最新一期影视 bundle 日期；无 bundle 时返回 null。 */
+/** 手工单独运行时的兜底：找 <= 票房归属日的最新一期影视 bundle 日期；无 bundle 时返回 null。
+ *  自动化链路不用它——挂载日由 --ranking-date 显式绑定当日榜单，抓取时尚未生成 bundle。 */
 export function resolveRankingDate(dailyRoot, date) {
   if (!existsSync(dailyRoot)) return null;
   let latest = null;
