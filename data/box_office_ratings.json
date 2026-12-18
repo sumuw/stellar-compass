@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:25:26.149Z",
+  "updatedAt": "2026-12-18T21:13:26.157Z",
   "tagPoolAt": "2026-12-17T02:23:36.943Z",
   "tagPool": {
     "1917": {
@@ -4211,6 +4211,26 @@
       "rating": null,
       "ratingUrl": "",
       "fetchedAt": "2026-12-17T02:25:25.649Z"
+    },
+    "西游记之真假美猴王": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-18T21:13:23.819Z"
+    },
+    "沙丘3": {
+      "rating": null,
+      "ratingUrl": "",
+      "fetchedAt": "2026-12-18T21:13:24.627Z"
+    },
+    "欢迎来龙餐馆": {
+      "rating": 8.7,
+      "ratingUrl": "https://movie.douban.com/subject/35811064/",
+      "fetchedAt": "2026-12-18T21:13:25.131Z"
+    },
+    "八仙！": {
+      "rating": 8.2,
+      "ratingUrl": "https://movie.douban.com/subject/36882191/",
+      "fetchedAt": "2026-12-18T21:13:25.647Z"
     }
   }
 }
