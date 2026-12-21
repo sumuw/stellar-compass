@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:08:38.443Z",
+  "updatedAt": "2026-12-21T15:05:43.986Z",
   "tagPoolAt": "2026-12-17T02:23:36.943Z",
   "tagPool": {
     "1917": {
@@ -4231,6 +4231,16 @@
       "rating": 8.2,
       "ratingUrl": "https://movie.douban.com/subject/36882191/",
       "fetchedAt": "2026-12-18T21:13:25.647Z"
+    },
+    "海上钢琴师": {
+      "rating": 9.3,
+      "ratingUrl": "https://movie.douban.com/subject/1292001/",
+      "fetchedAt": "2026-12-21T15:05:41.530Z"
+    },
+    "倒“忌”时": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/37930778/",
+      "fetchedAt": "2026-12-21T15:05:43.473Z"
     }
   }
 }
