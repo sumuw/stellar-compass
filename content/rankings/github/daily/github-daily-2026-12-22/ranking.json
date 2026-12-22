@@ -1,0 +1,466 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-22",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 7661,
+      "delta": "2,494 stars today",
+      "tags": [
+        "AI Agent",
+        "Computer Use",
+        "CLI",
+        "Python",
+        "自动化"
+      ],
+      "comment": "英伟达开源的计算机操作 Agent 与 CLI，面向隔离目标机器上的桌面、浏览器与终端工作流。今日 +2,494 空降榜首且为全榜增量王，大厂入局 computer-use 赛道的信号最明确。",
+      "deltaStars": 2494,
+      "status": "new"
+    },
+    {
+      "rank": 2,
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 7861,
+      "delta": "2,300 stars today",
+      "tags": [
+        "参数化人体模型",
+        "3D 视觉",
+        "感知栈",
+        "Python",
+        "开源生态"
+      ],
+      "comment": "Google 开源的参数化人体模型与感知技术生态，首发模块为 GNM Head。与 NOCA 同日放量 +2,300，前两席合计贡献全榜约三成增量。",
+      "deltaStars": 2300,
+      "status": "stay",
+      "prevRank": 3,
+      "rankChange": 1
+    },
+    {
+      "rank": 3,
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 11980,
+      "delta": "568 stars today",
+      "tags": [
+        "分布式文件系统",
+        "AI 基础设施",
+        "高性能计算",
+        "C++",
+        "存储"
+      ],
+      "comment": "面向 AI 训练与推理负载的高性能分布式文件系统，今日 +568 排第 3。老牌 AI 基建在 Agent 热度中保持稳健吸星。",
+      "deltaStars": 568,
+      "status": "stay",
+      "prevRank": 14,
+      "rankChange": 11
+    },
+    {
+      "rank": 4,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 7174,
+      "delta": "457 stars today",
+      "tags": [
+        "API 逆向",
+        "代码生成",
+        "Agent 工具",
+        "Python",
+        "类型化客户端"
+      ],
+      "comment": "把任意网站逆向为带类型的 API 客户端，适配 Claude Code、Codex、Cursor 与 OpenCode。今日 +457 空降第 4，反映「网页转接口」类自动化需求升温。",
+      "deltaStars": 457,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 26575,
+      "delta": "109 stars today",
+      "tags": [
+        "Agent Skills",
+        "Google 生态",
+        "Python",
+        "官方技能库"
+      ],
+      "comment": "Google 产品与技术官方 Agent Skills 集合，今日 +109 排第 5。增量不高但持续在榜，显示官方技能规范正在沉淀。",
+      "deltaStars": 109,
+      "status": "return"
+    },
+    {
+      "rank": 6,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54073,
+      "delta": "826 stars today",
+      "tags": [
+        "Agent Skills",
+        "技能市场",
+        "Claude Code",
+        "MCP",
+        "Python"
+      ],
+      "comment": "收录 3,899+ 可复用 AI Agent 技能，AAS Core 提供本地目录发现、Agent 自主选型与计划预览，支持 CLI、MCP 与插件。昨日榜首今日退至第 6，+826 仍属中高位。",
+      "deltaStars": 826,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": -5
+    },
+    {
+      "rank": 7,
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 42192,
+      "delta": "829 stars today",
+      "tags": [
+        "AI 交易",
+        "Agent",
+        "量化投资",
+        "Python",
+        "金融"
+      ],
+      "comment": "港大数据科学实验室推出的个人交易 Agent 项目，今日 +829 排第 7。个人自动化投资是 Agent 向垂直场景延伸的代表方向。",
+      "deltaStars": 829,
+      "status": "stay",
+      "prevRank": 7,
+      "rankChange": 0
+    },
+    {
+      "rank": 8,
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 12332,
+      "delta": "1,024 stars today",
+      "tags": [
+        "LLM 安全",
+        "漏洞扫描",
+        "AI 安全",
+        "Python"
+      ],
+      "comment": "面向大语言模型的开源漏洞扫描器，今日 +1,024 位列第 8。与 OpenHack、open-code-review 构成今日安全三席。",
+      "deltaStars": 1024,
+      "status": "stay",
+      "prevRank": 8,
+      "rankChange": 0
+    },
+    {
+      "rank": 9,
+      "name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "Unknown",
+      "language": "Python",
+      "stars": 32074,
+      "delta": "516 stars today",
+      "tags": [
+        "Agent Harness",
+        "评测框架",
+        "Python",
+        "Google Research"
+      ],
+      "comment": "GitHub 简介未提供（简介来自推测：Google Research 开源的 Agent 运行与评测框架）。今日 +516 排第 9，与 harness 生态热度同步。",
+      "deltaStars": 516,
+      "status": "return"
+    },
+    {
+      "rank": 10,
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 59862,
+      "delta": "55 stars today",
+      "tags": [
+        "代码评审",
+        "LLM Agent",
+        "静态分析",
+        "Go",
+        "企业实践"
+      ],
+      "comment": "阿里开源的混合架构代码评审工具，确定性流水线叠加 LLM Agent，支持行级评论与多语言内置规则（NPE、线程安全、XSS、SQL 注入）。今日仅 +55 排第 10，是高存量下的低增量典型。",
+      "deltaStars": 55,
+      "status": "return"
+    },
+    {
+      "rank": 11,
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 4683,
+      "delta": "1,088 stars today",
+      "tags": [
+        "渗透测试",
+        "安全 Agent",
+        "Harness",
+        "TypeScript"
+      ],
+      "comment": "自称第一开源渗透测试 harness，今日 +1,088 排第 11，是安全方向增量最高的项目。",
+      "deltaStars": 1088,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": -7
+    },
+    {
+      "rank": 12,
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 12939,
+      "delta": "918 stars today",
+      "tags": [
+        "Agent Skills",
+        "设计",
+        "UI/UX",
+        "HTML",
+        "AI 编程"
+      ],
+      "comment": "DesignCode 作者面向设计师与开发者的 Agent 技能集，适配 Codex、Claude、Cursor 等编程 Agent。今日 +918 排第 12，技能包向设计侧细分。",
+      "deltaStars": 918,
+      "status": "stay",
+      "prevRank": 16,
+      "rankChange": 4
+    },
+    {
+      "rank": 13,
+      "name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23641,
+      "delta": "336 stars today",
+      "tags": [
+        "Coding Agent",
+        "Rust",
+        "多 Agent",
+        "Harness"
+      ],
+      "comment": "用 Rust 编写的高性能编码 Agent harness，面向重型多 Agent 开发流程。今日 +336 排第 13，Rust 实现的性能取向是其差异化点。",
+      "deltaStars": 336,
+      "status": "stay",
+      "prevRank": 11,
+      "rankChange": -2
+    },
+    {
+      "rank": 14,
+      "name": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "language": "JavaScript",
+      "stars": 175276,
+      "delta": "16 stars today",
+      "tags": [
+        "前端框架",
+        "CSS",
+        "响应式",
+        "JavaScript"
+      ],
+      "comment": "经典响应式前端框架，总星 17.5 万，今日仅 +16 排第 14。与 vite 同属老牌前端基建的低增量回榜。",
+      "deltaStars": 16,
+      "status": "new"
+    },
+    {
+      "rank": 15,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 166863,
+      "delta": "415 stars today",
+      "tags": [
+        "Agent Skills",
+        "UI/UX",
+        "设计智能",
+        "Python"
+      ],
+      "comment": "为跨平台专业 UI/UX 构建提供设计智能的 AI 技能，总星 16.7 万，今日 +415 排第 15。技能包头部化效应明显。",
+      "deltaStars": 415,
+      "status": "new"
+    },
+    {
+      "rank": 16,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13004,
+      "delta": "803 stars today",
+      "tags": [
+        "本地优先",
+        "AI 笔记",
+        "隐私",
+        "Rust",
+        "GPUI"
+      ],
+      "comment": "面向私密会议的本地优先 AI 记事本，无机器人入会、本地 SQLite、自带密钥，定位 Granola 的原生 Rust/GPUI 替代。今日 +803 排第 16，本地隐私工具延续在榜。",
+      "deltaStars": 803,
+      "status": "stay",
+      "prevRank": 6,
+      "rankChange": -10
+    },
+    {
+      "rank": 17,
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 128355,
+      "delta": "310 stars today",
+      "tags": [
+        "Agent 工具链",
+        "LLM API",
+        "TUI",
+        "TypeScript",
+        "编码 Agent"
+      ],
+      "comment": "统一 LLM API、Agent 循环、TUI 与编码 Agent CLI 的一体化工具包，总星 12.8 万，今日 +310 排第 17。",
+      "deltaStars": 310,
+      "status": "return"
+    },
+    {
+      "rank": 18,
+      "name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "language": "HTML",
+      "stars": 7283,
+      "delta": "110 stars today",
+      "tags": [
+        "UI 动效",
+        "Agent Skills",
+        "前端",
+        "HTML"
+      ],
+      "comment": "UI 动效 Agent，提供 43+ 精调转场库与可嵌入工作流的技能。今日 +110 排第 18，与 UI/UX 技能形成同主题呼应。",
+      "deltaStars": 110,
+      "status": "new"
+    },
+    {
+      "rank": 19,
+      "name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "language": "TypeScript",
+      "stars": 84685,
+      "delta": "32 stars today",
+      "tags": [
+        "前端构建",
+        "构建工具",
+        "TypeScript"
+      ],
+      "comment": "下一代前端构建工具，总星 8.5 万，今日 +32 排第 19，属稳定长尾基建。",
+      "deltaStars": 32,
+      "status": "new"
+    },
+    {
+      "rank": 20,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 10005,
+      "delta": "1,932 stars today",
+      "tags": [
+        "视频生成",
+        "动效设计",
+        "Agent",
+        "TypeScript",
+        "发布片"
+      ],
+      "comment": "由编码 Agent 驱动、从代码生成电影感发布片与动效设计的工具。今日 +1,932 为全榜增量第二，却仅排第 20，是本期排名与增量脱钩最极端的样本。",
+      "deltaStars": 1932,
+      "status": "stay",
+      "prevRank": 2,
+      "rankChange": -18
+    },
+    {
+      "rank": 21,
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 100429,
+      "delta": "412 stars today",
+      "tags": [
+        "换脸",
+        "深度伪造",
+        "计算机视觉",
+        "Python"
+      ],
+      "comment": "单张图片即可实时换脸与一键视频 deepfake 的开源项目，总星 10 万，今日 +412 排第 21。热度延续但属高风险应用。",
+      "deltaStars": 412,
+      "status": "new"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-21",
+    "prevGapDays": 1,
+    "itemCount": 21,
+    "prevItemCount": 16,
+    "deltaTotal": 15550,
+    "prevDeltaTotal": 11637,
+    "deltaChangePct": 34,
+    "retained": 10,
+    "retainedNames": [
+      "google/GNM",
+      "deepseek-ai/3FS",
+      "sickn33/agentic-awesome-skills",
+      "HKUDS/Vibe-Trading",
+      "NVIDIA/garak",
+      "openhackai/OpenHack",
+      "MengTo/Skills",
+      "1jehuang/jcode",
+      "fastrepl/anarlog",
+      "Leonxlnx/cinetic"
+    ],
+    "newCount": 7,
+    "newNames": [
+      "NVIDIA/NOCA",
+      "kalil0321/reverse-api-engineer",
+      "twbs/bootstrap",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "Jakubantalik/transitions.dev",
+      "vitejs/vite",
+      "hacksider/Deep-Live-Cam"
+    ],
+    "returning": 4,
+    "returningNames": [
+      "google/skills",
+      "google-research/harness2",
+      "alibaba/open-code-review",
+      "earendil-works/pi"
+    ],
+    "dropped": 6,
+    "droppedNames": [
+      "debpalash/VoiceStudio",
+      "scenario-labs/skills",
+      "affaan-m/ECC",
+      "HuskerMinion/techo5",
+      "HiveForensics-AI/knolo-core",
+      "ZhuLinsen/daily_stock_analysis"
+    ],
+    "churnRate": 52
+  }
+}
