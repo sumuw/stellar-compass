@@ -17,6 +17,8 @@ read_when:
 
 核心排序固定：**质量 > 真实口碑 > 跨平台共识 > 样本可信度 > 时效性 > 热度**
 
+> **在每日情报同步定时任务中的角色**：本技能只提供「每日全球高分影视雷达」的**报告生成规范**，被 `skills/github-trending-reporter/SKILL.md` 的「每日情报同步」章节引用。定时任务不单独调用本技能；发布一律走 `scripts/run-daily.mjs --date <date>`，不要按本文件第六步的说明手工创建 leaf bundle、手写 front matter / ranking.json，也不要绕过入口直调 `scripts/publish-daily.mjs`。
+
 ## 核心原则
 
 1. **实时检索**：必须通过 WebSearch/WebFetch 实时检索，不凭模型记忆推荐

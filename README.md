@@ -139,11 +139,12 @@ node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推�
 
 ### 职责边界：定时任务 prompt / skills / 脚本
 
-三者是**单一事实源**上的分工，避免重复维护导致漂移：
+各层是**单一事实源**上的分工，避免重复维护导致漂移。定时任务 prompt 已精简成**一句话指引**，完整编排事实源落在 skills 内：
 
 | 层 | 职责 | 事实源 |
 |----|------|--------|
-| 定时任务 prompt | 编排（日期口径、A/B/C/D 步骤、收尾约束），**引用** skills 而不复制其规则 | WorkBuddy 自动化配置（23:00） |
+| 定时任务 prompt | **一句话**：「按照 `skills/github-trending-reporter/SKILL.md` 的「每日情报同步」章节执行」，不复制任何规则 | WorkBuddy 自动化配置（23:00） |
+| `skills/github-trending-reporter/SKILL.md` 的「每日情报同步（双榜定时任务唯一编排入口）」章节 | **双榜唯一编排入口**：日期口径、A/B/C/D 步骤、门禁说明、约束、收尾，引用两个 skill 的报告生成规范 | 项目内 `SKILL.md` |
 | `skills/*/SKILL.md` | **报告生成规范**：检索范围、标签/简评规则、模板、评分系统、去重流程 | 各 skill 的 `SKILL.md` + `template-report.md` |
 | `skills/*/sections.json`、`skills/film-radar/fields.json` | 章节名 / 字段契约，一处定义三处消费（模板渲染、import 解析、质量门禁） | 契约 JSON |
 | `scripts/lib/daily-date.mjs`、`scripts/run-daily.mjs` 及 `scripts/lib/*` | 日期口径单点、发布唯一入口、解析/派生/门禁/构建/提交 | 脚本 |
@@ -152,7 +153,8 @@ node scripts/run-daily.mjs --dry-run           # 只跑门禁，不提交不推�
 - `SKILL.md` 只管「怎么生成报告」，**不要**在里面手工创建 leaf bundle、手写 front matter 或 `ranking.json`，也不要绕过入口直调 `publish-daily.mjs`；bundle 与结构化字段一律由 `import-*.mjs` 按契约派生。
 - front matter 的 `date` 是纯日历日期（归属日），不带时间分量；日期口径以 `scripts/lib/daily-date.mjs` 为准。
 - 发布唯一入口是 `scripts/run-daily.mjs --date <date>`；定时任务 prompt 里关于门禁/字段/票房的说明只是「不需要手工干预」的约束提示，具体判定以脚本与契约为准。
-- `tests/skill-pipeline-contract.test.mjs` 锁住上述兼容性：SKILL.md 不得回退到手工建 bundle / 直调下游脚本，prompt/skill 引用的路径不得断链。
+- `tests/skill-pipeline-contract.test.mjs` 锁住上述兼容性：SKILL.md 不得回退到手工建 bundle / 直调下游脚本，prompt/skill 引用的路径不得断链；`tests/daily-intel-entry.test.mjs` 锁住编排入口章节必须完整承载日期口径、A/B/C/D、门禁说明、职责边界与全部约束，且引用路径不断链。
+- automation prompt 由 WorkBuddy 托管、不在 git 内，门禁校验的是项目内那一半；改动编排流程时**先改 SKILL.md 章节再跑门禁**，prompt 保持一句话不变。
 
 > 注意：`~/.workbuddy/skills/github-trending-reporter/` 是早期安装的用户级同名副本（含旧版 `fetch-trending.mjs`），与项目内 `skills/` 不同步。定时任务按项目内路径调用，以项目内这份为准。
 
