@@ -222,65 +222,26 @@ HOLD 状态在满足稳定高口碑条件后可**第一次**升级为正式推�
 
 按 `template-report.md` 模板组装最终报告。
 
-### 第六步：发布到 Stellar Compass（完整闭环：生成 → 提交 → 推送 → 上线）
+### 第六步：发布到 Stellar Compass（脚本派生，勿手工创建 bundle）
 
-报告生成后，将其发布到 Stellar Compass 站点并推送上线。
+报告生成后，由脚本完成建 bundle 与发布。**Agent 只需产出原始报告**
+（`raw/film-radar/daily-film-radar-<date>.md`），
+**不要手工创建 leaf bundle、不要手写 front matter 或 ranking.json**：
 
-#### 6.1 生成 Hugo leaf bundle
+`scripts/import-film-radar.mjs` 会解析原始报告并派生
+`content/rankings/film-radar/daily/film-radar-daily-<date>/`（`index.md` + `ranking.json`）：
+- front matter 的 `date` 是**纯日历日期**（榜单归属日，不带时间分量）；
+- 结构化字段（`scoreValue` / `scoreTier` / `country` / `year` / `currentStatus` /
+  `releaseDate` / `regionLimit` / `sources`）、顶层影视版 `summary` 与作品字段表格
+  全部**由脚本按 `skills/film-radar/fields.json` 字段契约派生**，不要手填；
+- 报告章节名以 `skills/film-radar/sections.json` 为准（一处定义，模板渲染 /
+  import 解析 / 质量门禁三处消费）；
+- 历史 bundle 不带这些字段属合法状态，统计层、影视累计层与评分条留空，不回填历史 JSON。
 
-如果当前项目是 Stellar Compass（含 `content/rankings/` 目录），在项目根目录下创建：
+#### 6.1 字段契约（唯一事实源）
 
-```
-content/rankings/film-radar/daily/film-radar-daily-<date>/
-  index.md       # front matter + 报告正文
-  ranking.json   # 结构化数据
-```
-
-`index.md` front matter 格式：
-
-```yaml
----
-title: 今日全球高分影视雷达 <date>
-description: <一句话总结>
-date: '<date>T08:00:00+08:00'
-rankingKey: '<date>'
-slug: film-radar-daily-<date>
-categories:
-  - film-radar
-periods:
-  - daily
-tags:
-  - 影视
-  - 推荐
-  - 评分
-draft: false
----
-```
-
-`ranking.json` 格式：
-
-```json
-{
-  "category": "film-radar",
-  "period": "daily",
-  "date": "<date>",
-  "source": "film-radar",
-  "sourceUrl": "https://www.workbuddy.cn",
-  "items": [
-    {
-      "rank": 1,
-      "name": "中文名（英文名）",
-      "url": "流媒体链接",
-      "description": "评分摘要",
-      "type": "电影/电视剧/动画/纪录片",
-      "platform": "平台名",
-      "score": "92/100 🔥",
-      "tags": ["标签1", "标签2"],
-      "comment": "简评"
-    }
-  ]
-}
-```
+`skills/film-radar/fields.json` 定义 item 级与 `summary` 级字段，由导入脚本、
+结构校验与内容质量校验三处共享。修改字段前先确认历史报告与已落地 bundle 不会失配。
 
 #### 6.2 状态追踪文件（由脚本派生，勿手工编辑）
 
@@ -305,25 +266,27 @@ node scripts/sync-film-tracker.mjs             # 写回
 node scripts/sync-film-tracker.mjs --verbose   # 打印每期提取结果
 ```
 
-#### 6.3 运行发布脚本（自动完成验证 → 构建 → 提交 → 推送）
+#### 6.3 运行统一发布入口（自动完成验证 → 构建 → 提交 → 推送）
 
 ```bash
 cd <Stellar Compass 项目根目录>
-node scripts/publish-daily.mjs --category film-radar
+node scripts/run-daily.mjs --date <date>
 ```
 
-发布脚本自动执行完整管道：
+`run-daily.mjs` 是**唯一发布入口**：先派生当日院线票房 Top15，再用
+`scripts/import-film-radar.mjs` 解析原始报告、用 `scripts/sync-film-tracker.mjs` 同步状态库，
+最后按榜单调用 `scripts/publish-daily.mjs`，自动串起完整管道：
 
 | 步骤 | 内容 | 失败行为 |
 |------|------|----------|
-| 1 | 定位当日 bundle | 缺失则中止，提示先生成 |
+| 1 | 定位当日 bundle | 零新增未生成 bundle 时改提交状态库，不算失败 |
 | 2 | 内容验证（validate-content.mjs） | 中止，不提交 |
 | 3 | 单元测试 | 中止，不提交 |
 | 4 | Hugo 构建（含权限问题自动清理重试） | 中止，不提交 |
 | 5 | 站点输出测试 | 中止，不提交 |
 | 6 | git add/commit + push origin main | push 失败降级（见下） |
 
-常用参数：`--date YYYY-MM-DD`（默认今天）、`--dry-run`（只跑门禁不发布）、`--skip-push`（提交不推送）、`--message "..."`（自定义提交信息）。
+常用参数：`--date YYYY-MM-DD`、`--only github|film-radar`（只跑一榜）、`--dry-run`（只跑门禁不发布）、`--skip-push`（提交不推送）。`publish-daily.mjs` 由 `run-daily.mjs` 内部调用，Agent 不要绕过入口直调它。
 
 脚本已内置处理 **PortableGit loose ref rename bug**（commit 后 `refs/heads/main` 丢失的问题会自动修复，无需人工干预）。
 
@@ -344,7 +307,7 @@ cd <项目根目录> && git push origin main
 
 ### 第七步（备选）：0 部推荐时
 
-当日无达标作品时**仍需运行发布脚本**（提交 status-tracker 更新），但站点不会产生新 bundle。报告正文直接写"今天没有发现达到正式推荐标准的新作品。"
+当日无达标作品时**仍需运行 `run-daily.mjs --date <date>`**（`run-daily` 的零新增分支会改提交 status-tracker 等跨日状态库），但站点不会产生新 bundle。报告正文直接写"今天没有发现达到正式推荐标准的新作品。"
 
 ## 每日目标
 

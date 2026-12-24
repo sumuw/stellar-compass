@@ -26,16 +26,21 @@ read_when:
 | `language` | string | 空（全部） | 编程语言过滤，如 `python`、`typescript` |
 | `limit` | integer | `25` | 抓取项目数量上限 |
 | `output` | string | `./trending-output` | 输出文件路径前缀（生成 `.json` 和 `.md`） |
+| `date` | string | 当天（Asia/Shanghai） | 数据归属日，建议显式传 `--date <date>`；口径由 `scripts/lib/daily-date.mjs` 单点定义 |
+| `retries` | integer | `3` | 抓取失败重试次数 |
 
 ## 执行流程
 
 ### 第一步：抓取原始数据
 
 ```bash
-node <skill_dir>/fetch-trending.mjs --since daily --limit 25 --output ./trending-2026-08-20
+node <skill_dir>/fetch-trending.mjs --since daily --date <date> --limit 25 --output raw/github/github-daily-trending-<date>
 ```
 
-脚本输出 `trending-2026-08-20.json`，结构如下：
+`<date>` 必须显式传入数据归属日（**当天，Asia/Shanghai**）。口径由 `scripts/lib/daily-date.mjs` 单点定义，
+`fetch-trending.mjs` 与 `run-daily.mjs` 共用 `resolveDailyDate`；不要用脚本缺省值，也不要自己另算一套日期。
+
+脚本输出 `github-daily-trending-<date>.json`，结构如下：
 
 ```json
 {
@@ -87,59 +92,28 @@ node <skill_dir>/fetch-trending.mjs --since daily --limit 25 --output ./trending
 2. **重点项目**：每个项目以二级标题呈现，含信息表格 + 标签 + 简评
 3. **观察**：跨项目趋势总结
 
-### 第四步（可选）：Stellar Compass 集成
+### 第四步：发布到 Stellar Compass（脚本派生，勿手工创建 bundle）
 
-如果当前项目是 Stellar Compass（含 `content/rankings/` 目录），额外生成 Hugo leaf bundle：
-
-```
-content/rankings/github/<period>/github-<period>-<date>/
-  index.md       # front matter + 报告正文
-  ranking.json   # 结构化数据
-```
-
-`index.md` front matter 格式：
-
-```yaml
----
-title: GitHub 每日趋势榜 <date>
-description: <一句话总结>
-date: '<date>T08:00:00+08:00'
-rankingKey: '<date>'
-slug: github-<period>-<date>
-categories:
-  - github
-periods:
-  - <period>
-tags:
-  - GitHub
-  - 开源
-  - 趋势
-draft: false
----
-```
-
-`ranking.json` 格式：
-
-```json
-{
-  "category": "github",
-  "period": "<period>",
-  "date": "<date>",
-  "source": "github-trending",
-  "sourceUrl": "https://github.com/trending?since=<period>",
-  "items": [...]
-}
-```
-
-### 第五步：发布（验证 → 构建 → 提交 → 推送）
-
-生成 bundle 后，运行项目发布管道（在 Stellar Compass 项目根目录）：
+在 Stellar Compass 项目（含 `content/rankings/`）里，**Agent 只需产出原始报告**
+（`raw/github/github-daily-trending-<date>.md` 与同名 `.json`），
+其余全部由脚本完成，**不要手工创建 leaf bundle、不要手写 front matter 或 ranking.json**：
 
 ```bash
-node scripts/publish-daily.mjs --category github --period <period>
+node scripts/run-daily.mjs --date <date>
 ```
 
-脚本自动执行：内容验证 → 单元测试 → Hugo 构建 → 站点测试 → git 提交（自动修复 PortableGit ref bug）→ `git push origin main`。push 因无凭据失败时脚本输出手动推送命令。详见 `skills/film-radar/SKILL.md` 第六步（发布流程通用）。
+`scripts/import-github-trending.mjs` 会解析原始报告并派生
+`content/rankings/github/daily/github-daily-<date>/`（`index.md` + `ranking.json`）：
+front matter 的 `date` 是**纯日历日期**（榜单归属日，不带时间分量），
+`summary` 与 item 级 `deltaStars` / `prevRank` / `status` / `rankChange` 由脚本从同分类
+已落地的历史 `ranking.json` 反推，不需要 Agent 计算或回填。
+报告章节名以 `skills/github-trending-reporter/sections.json` 为准（一处定义，模板渲染 /
+import 解析 / 质量门禁三处消费）。
+
+`run-daily.mjs` 是**唯一发布入口**，它按榜单分别调用 `scripts/publish-daily.mjs`，
+自动串起 内容验证 → 单元测试 → Hugo 构建 → 站点测试 → git 提交 → `git push origin main`，
+并用 `--add-path` 精确限定提交范围。push 因无凭据失败时会输出手动推送命令。
+定时任务（北京时间 23:00）执行的正是这条链路，Agent 不要绕过它直调下游脚本。
 
 ## 注意事项
 
