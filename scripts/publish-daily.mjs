@@ -18,6 +18,7 @@
  *                       tests/import-github-trending.test.mjs tests/import-film-radar.test.mjs
  *                       tests/box-office.test.mjs tests/daily-date.test.mjs
  *                       tests/schedule-contract.test.mjs tests/skill-pipeline-contract.test.mjs
+ *                       tests/daily-intel-entry.test.mjs
  *   [5] Hugo 构建       hugo --gc --minify
  *   [6] 站点测试        node --test tests/site-output.test.mjs
  *   [7] 提交与推送      git add/commit → 修复 PortableGit ref bug → git push origin main
@@ -196,6 +197,7 @@ async function gateUnitTests() {
     'tests/daily-date.test.mjs',
     'tests/schedule-contract.test.mjs',
     'tests/skill-pipeline-contract.test.mjs',
+    'tests/daily-intel-entry.test.mjs',
   ]);
   const pass = (stdout.match(/# pass:\s*(\d+)/) || [])[1];
   const fail = (stdout.match(/# fail:\s*(\d+)/) || [])[1];
