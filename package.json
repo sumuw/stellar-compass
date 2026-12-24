@@ -16,7 +16,8 @@
     "test:box-office": "node --test tests/box-office.test.mjs",
     "test:daily-date": "node --test tests/daily-date.test.mjs",
     "test:schedule": "node --test tests/schedule-contract.test.mjs",
-    "test": "npm run test:content && npm run test:import && npm run test:cross-period && npm run test:optimization && npm run test:film-radar && npm run test:box-office && npm run test:daily-date && npm run test:schedule",
+    "test:skill-contract": "node --test tests/skill-pipeline-contract.test.mjs",
+    "test": "npm run test:content && npm run test:import && npm run test:cross-period && npm run test:optimization && npm run test:film-radar && npm run test:box-office && npm run test:daily-date && npm run test:schedule && npm run test:skill-contract",
     "build": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/hugo.ps1 --gc --minify",
     "test:site": "node --test tests/site-output.test.mjs",
     "check": "npm run validate:content && npm test && npm run build && npm run test:site"
