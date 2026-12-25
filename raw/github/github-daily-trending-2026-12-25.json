@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-25",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 14,
+  "items": [
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 76900,
+      "delta": "2,386 stars today",
+      "rank": 1,
+      "tags": ["AI Agent", "移动端控制", "多 Agent 集成", "Dart", "远程遥控"],
+      "comment": "把 DeepSeek Harness、Claude Code、Codex、Antigravity 等编码 Agent 装进手机，支持手机本机运行与远程遥控电脑。今日 +2,386 登顶且为全榜增量王，打破近期「榜首与增量脱钩」定式，总 Star 7.69 万属高位放量。"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9899,
+      "delta": "882 stars today",
+      "rank": 2,
+      "tags": ["Gemini", "Agent Skills", "演示复现", "Prompt", "JavaScript"],
+      "comment": "Google Gemini 团队公开的 Demo 构建技能、提示词与脚本集合，用于复现官方模型演示。今日 +882 较 12-24 的 +550 放量约 60% 并升至第 2，官方演示工程化持续吸星。"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61128,
+      "delta": "455 stars today",
+      "rank": 3,
+      "tags": ["代码评审", "LLM Agent", "静态规则", "Go", "开发工具"],
+      "comment": "阿里开源混合架构代码评审工具，确定性流水线结合 LLM Agent，提供行级评论与多语言缺陷规则。今日 +455 较昨日 +440 基本持平，位次由第 10 升至第 3，属榜单整体缩量下的相对上移。"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30170,
+      "delta": "95 stars today",
+      "rank": 4,
+      "tags": ["MLOps", "LLM 评估", "监控", "Python", "AI 工程平台"],
+      "comment": "面向 Agent、LLM 与机器学习模型的开源 AI 工程平台，覆盖调试、评估、监控与成本治理。今日 +95 回归上榜即排第 4，但增量处于全榜尾部，反映榜单排序更看重近期曲线。"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 171266,
+      "delta": "1,963 stars today",
+      "rank": 5,
+      "tags": ["Agent Skills", "UI/UX", "设计智能", "Python", "AI"],
+      "comment": "面向多平台专业 UI/UX 设计的 AI 技能包，总 Star 17.1 万居全榜第一。今日 +1,963 较 12-24 的 +1,267 放量 55%，为全榜增量第二，却仅排第 5，设计垂类技能热度继续上行。"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10969,
+      "delta": "1,522 stars today",
+      "rank": 6,
+      "tags": ["逆向工程", "API 客户端", "代码生成", "Python", "开发工具"],
+      "comment": "将任意网站逆向生成带类型的 API 客户端，兼容 Claude Code、Codex、Cursor 与 OpenCode。今日 +1,522 较昨日 +851 近乎翻倍，冲至第 6，是工程化垂类技能的代表性爆发。"
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 3573,
+      "delta": "308 stars today",
+      "rank": 7,
+      "tags": ["智能家居", "Home Assistant", "本地语音", "C", "去云端"],
+      "comment": "将旧款 Amazon Echo 改造为本地 Home Assistant 语音卫星，保留麦克风阵列与唤醒词引擎、用轻量 C 守护进程替换 Alexa 云端。今日 +308 上榜，延续本地自托管与硬件再利用风向。"
+    },
+    {
+      "name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "language": "TypeScript",
+      "stars": 9546,
+      "delta": "55 stars today",
+      "rank": 8,
+      "tags": ["TUI", "终端插件", "TypeScript", "Agent 控制面", "开发工具"],
+      "comment": "dsh 官方首推的终端 TUI 插件，主打低占用、像素鲸鱼界面与流畅鼠标交互，npm 一键安装。今日 +55 与榜首 dsh-Go 构成同作者双席，但增量明显偏薄。"
+    },
+    {
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 10079,
+      "delta": "281 stars today",
+      "rank": 9,
+      "tags": ["Python 沙箱", "Rust", "代码安全", "AI 代码执行", "运行时"],
+      "comment": "Pydantic 团队用 Rust 实现的 Python 沙箱，专为执行 AI 生成代码设计。今日 +281 较昨日 +124 放量翻倍，Agent 安全执行仍是稳定议题。"
+    },
+    {
+      "name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "stars": 2247,
+      "delta": "396 stars today",
+      "rank": 10,
+      "tags": ["VPN", "Firefox", "跨平台客户端", "Go", "隐私网络"],
+      "comment": "非官方 Firefox VPN 跨平台客户端，支持 Android、Windows、macOS 与 Linux 并复用 Mozilla 账号。今日 +396 在新面孔中增量靠前，属隐私工具类高关注项目。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 25618,
+      "delta": "301 stars today",
+      "rank": 11,
+      "tags": ["Generative UI", "开放标准", "TypeScript", "前端", "AI 界面"],
+      "comment": "面向生成式 UI 的开放标准项目，试图为 AI 动态生成界面提供统一协议。今日 +301 回归在榜，呼应 generative UI 与 Agent 前端交互层的标准化需求。"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65961,
+      "delta": "267 stars today",
+      "rank": 12,
+      "tags": ["AI Gateway", "LLM API", "成本控制", "负载均衡", "Python"],
+      "comment": "Rust 内核 + Python SDK 的轻量 AI 网关，统一调用 100+ LLM API 并提供成本追踪、护栏与负载均衡。今日 +267 较昨日 +80 明显回升，老牌基建回暖。"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 7252,
+      "delta": "127 stars today",
+      "rank": 13,
+      "tags": ["Agent Skills", "游戏素材生成", "2D 美术", "Python", "创意工具"],
+      "comment": "把自然语言需求转为 2D 游戏素材乃至可玩浏览器小游戏的 Agent 技能包，覆盖角色、动作与地图。今日 +127 上榜，显示技能包继续向创意生产垂类渗透。"
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 111771,
+      "delta": "1,283 stars today",
+      "rank": 14,
+      "tags": ["远程控制", "Coding Agent", "移动端", "TypeScript", "开发工具"],
+      "comment": "从任意电脑或手机操控 Claude Code、Codex 等编码 Agent 的客户端，总 Star 11.2 万。今日 +1,283 为全榜第三大增量却排第 14，跨设备 Agent 遥控赛道与 dsh-Go 形成呼应。"
+    }
+  ]
+}
