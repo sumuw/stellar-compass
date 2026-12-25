@@ -1,6 +1,6 @@
 {
   "generatedFrom": "skills/film-radar/status-tracker.json",
-  "total": 96,
+  "total": 97,
   "works": [
     {
       "id": "F001",
@@ -1537,6 +1537,22 @@
       "currentStatus": "院线已上映 + 全球免费流媒体已上线",
       "releaseDate": "2026-09-10 威尼斯首映；09-30 北美院线；2026-12-07《卫报》官网全球免费上线",
       "source": "raw/film-radar/daily-film-radar-2026-12-15.md"
+    },
+    {
+      "id": "F100",
+      "title": "梦响年代 / Tantara（韩文原名：천천히 강렬하게；MDL 亦列 Show Business）",
+      "type": "电视剧 / 年代剧 / 剧情（音乐与演艺产业题材）",
+      "country": "韩国",
+      "year": 2026,
+      "platform": "Netflix（订阅制，全 22 集）",
+      "score": 88,
+      "tier": "⭐",
+      "status": "NEW",
+      "firstRecommended": "2026-12-25",
+      "lastUpdated": "2026-12-25",
+      "currentStatus": "已完结（全 22 集，12-25 第 3 部 16–22 集上线）",
+      "releaseDate": "2026-12-11（第 1 部 1–8 集）／2026-12-18（第 2 部 9–15 集）／2026-12-25（第 3 部 16–22 集）",
+      "source": "raw/film-radar/daily-film-radar-2026-12-25.md"
     }
   ]
 }

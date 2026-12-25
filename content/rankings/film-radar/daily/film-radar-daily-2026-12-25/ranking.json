@@ -1,0 +1,51 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-25",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "sources": [
+    "https://movie.douban.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.metacritic.com/"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "id": "F100",
+      "name": "梦响年代 / Tantara（韩文原名：천천히 강렬하게；MDL 亦列 Show Business）",
+      "url": "https://www.netflix.com",
+      "description": "豆瓣9.0(11,326（12-25 实时榜直读，较 12-24 的 9.0/10,678 人数 +648、分数持平）) · MyDramaList8.4(893 人评分 / 13,855 watchers（12-25 官方条目与在播榜直读，较 12-24 的 8.3/13,457 微升 0.1）) · IMDb7.9（另有聚合站按季记 8.7，来源分歧按区间 7.9–8.7 记录）(约 577) · TMDb8.1(暂无可靠人数)",
+      "type": "电视剧 / 年代剧 / 剧情（音乐与演艺产业题材）",
+      "platform": "Netflix（订阅制，全 22 集）",
+      "score": "88/100 ⭐",
+      "tags": [
+        "电视剧",
+        "年代剧",
+        "剧情",
+        "韩国"
+      ],
+      "comment": "卢熙京编剧（《我们的蓝调时光》）与李允贞导演联手，宋慧乔、孔刘首度合作，以 1970 年代韩国演艺圈与流行音乐兴起为背景，讲出身平凡的人如何在审查与恐惧中守住舞台。中文端 9.0/11,326 与 MDL 8.4/893 在完结日同时稳住，是本季度少见的「大卡司 + 长篇年代剧 + 全季口碑不掉」组合。短板是国际影评端零篇、IMDb 样本偏小且仅 7.9 上下，跨平台共识尚未达到 🔥 级，因此定为 ⭐ 推荐而非强推。 适合谁：喜欢质感年代剧、群像刻画与韩式音乐/演艺产业叙事，且能接受 22 集篇幅的观众。",
+      "scoreValue": 88,
+      "scoreTier": "⭐",
+      "year": 2026,
+      "country": "韩国",
+      "currentStatus": "已完结（全 22 集，12-25 第 3 部 16–22 集上线）",
+      "releaseDate": "2026-12-11（第 1 部 1–8 集）／2026-12-18（第 2 部 9–15 集）／2026-12-25（第 3 部 16–22 集）",
+      "regionLimit": "全球（Netflix 同步上线，无单独地区锁）"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-24",
+    "prevGapDays": 1,
+    "itemCount": 1,
+    "prevItemCount": 0,
+    "newCount": 1,
+    "newNames": [
+      "梦响年代 / Tantara（韩文原名：천천히 강렬하게；MDL 亦列 Show Business）"
+    ],
+    "cumulativeRecommended": 96,
+    "observationPool": 63,
+    "nextId": "F100"
+  }
+}

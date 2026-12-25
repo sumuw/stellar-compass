@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:04:43.286Z",
+  "updatedAt": "2026-12-25T15:07:01.772Z",
   "tagPoolAt": "2026-12-24T15:04:31.911Z",
   "tagPool": {
     "1917": {
@@ -4428,6 +4428,11 @@
       "rating": null,
       "ratingUrl": "https://movie.douban.com/subject/35556002/",
       "fetchedAt": "2026-12-24T15:04:39.121Z"
+    },
+    "戴高乐之战：我写下你的名字": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/36801835/",
+      "fetchedAt": "2026-12-25T15:07:01.261Z"
     }
   }
 }
