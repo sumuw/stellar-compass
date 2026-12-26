@@ -1,0 +1,30 @@
+<div class="briefing-grid">
+  {{ range $key := slice "ai-tech-daily" "global-event-radar" }}
+    {{ $items := where $.section.RegularPages.ByDate.Reverse "Params.category" $key }}
+    {{ $name := cond (eq $key "ai-tech-daily") "AI 技术晨报" "全球重大事件雷达" }}
+    <section class="briefing-column" id="{{ $key }}">
+      {{ if $.archive }}
+        <h2>{{ $name }}</h2>
+        {{ range $i, $month := $items.GroupByDate "2006年01月" "desc" }}
+          <details {{ if eq $i 0 }}open{{ end }}>
+            <summary>{{ $month.Key }} · {{ len $month.Pages }} 期</summary>
+            {{ range $month.Pages }}
+              <a class="briefing-issue" href="{{ .RelPermalink }}">
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01/02" }}</time>
+                <span>{{ partial "briefing-headline.html" . }}</span>
+              </a>
+            {{ end }}
+          </details>
+        {{ else }}<p>暂无已发布的日报。</p>{{ end }}
+      {{ else }}
+        {{ range first 1 $items }}
+          <a class="briefing-latest" href="{{ .RelPermalink }}">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+            <h3>{{ $name }} ↗</h3>
+            <p>{{ partial "briefing-headline.html" . }}</p>
+          </a>
+        {{ else }}<h3>{{ $name }}</h3><p>暂无已发布的日报。</p>{{ end }}
+      {{ end }}
+    </section>
+  {{ end }}
+</div>

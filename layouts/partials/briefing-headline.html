@@ -1,0 +1,6 @@
+{{- $titles := findRE "(?m)^### [^\\n]+" .RawContent 2 -}}
+{{- if $titles -}}
+  {{- delimit (apply $titles "replaceRE" "^### ([0-9]+[.] )?(P[123]｜)?" "" ".") " · " | plainify | truncate 85 -}}
+{{- else -}}
+  {{- .Title -}}
+{{- end -}}

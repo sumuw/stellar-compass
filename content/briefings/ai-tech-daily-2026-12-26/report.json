@@ -1,0 +1,28 @@
+{
+  "title": "AI技术晨报｜2026-12-26",
+  "date": "2026-12-26",
+  "draft": false,
+  "category": "ai-tech-daily",
+  "chapters": [
+    "一、今日重大动态",
+    "二、模型 / Agent / AI平台动态",
+    "三、AI开发技术更新（Java AI、Python AI）",
+    "四、AI开发工具与效率工具",
+    "五、GitHub / Hacker News / 社区热点",
+    "六、今日值得收藏",
+    "七、今日技术趋势总结"
+  ],
+  "sources": [
+    "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "https://gigazine.net/gsc_news/en/20261225-tencent-hy4-1-flash/",
+    "https://api-docs.deepseek.com/updates/",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "https://github.com/ollama/ollama/releases",
+    "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+    "https://openorigin.link/",
+    "https://openorigin.biz/",
+    "https://linux.do/"
+  ]
+}

@@ -3,6 +3,7 @@
     <a class="site-brand" href="{{ site.Home.RelPermalink }}">Stellar Compass</a>
     <nav class="site-nav" aria-label="主导航">
       <a href="{{ site.Home.RelPermalink }}">首页</a>
+      {{ with site.GetPage "/briefings" }}<a href="{{ .RelPermalink }}">每日情报</a>{{ end }}
       {{- with site.GetPage "/rankings" }}
         <a href="{{ .RelPermalink }}">全部榜单</a>
       {{- else }}

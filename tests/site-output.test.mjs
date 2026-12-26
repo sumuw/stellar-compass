@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { access, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { access, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -51,6 +51,32 @@ function attribute(tag, name) {
 
   return match?.[1] ?? match?.[2] ?? match?.[3];
 }
+
+test('每日情报首页、分栏归档和七章正文均已构建', async () => {
+  const home = await readFile(publicPath('index.html'), 'utf8');
+  const archive = await readFile(publicPath('briefings', 'index.html'), 'utf8');
+  const dir = join(projectRoot, 'content', 'briefings');
+  const files = await readdir(dir);
+  for (const key of ['ai-tech-daily', 'global-event-radar']) {
+    const issues = files.filter(f => f.startsWith(key + '-')).sort().reverse();
+    assert.ok(issues.length, key);
+    assert.ok(home.includes('/briefings/' + issues[0] + '/'));
+    let previous = -1;
+    for (const slug of issues) {
+      const pos = archive.indexOf('/briefings/' + slug + '/');
+      assert.ok(pos > previous, slug + ' 缺失或排序错误');
+      previous = pos;
+      const report = JSON.parse(await readFile(join(dir, slug, 'report.json'), 'utf8'));
+      assert.equal(report.category, key);
+      assert.equal(report.draft, false);
+      assert.equal(slug, key + '-' + report.date);
+      const html = await readFile(publicPath('briefings', slug, 'index.html'), 'utf8');
+      assert.equal(html.match(/<h2[^>]*>[一二三四五六七]、/g)?.length, 7);
+      assert.ok(html.includes('/briefings/#' + key));
+      assert.doesNotMatch(html, /REPORT_(START|END)|agent_instructions|sandbox:|libfile_/);
+    }
+  }
+});
 
 test('homepage renders the category strip before the ranking list', async () => {
   const home = await readFile(publicPath('index.html'), 'utf8');

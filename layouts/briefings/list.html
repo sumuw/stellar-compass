@@ -1,0 +1,8 @@
+{{ define "main" }}
+  <section class="ranking-archive">
+    <header class="section-heading">
+      <div><p class="eyebrow">历史归档</p><h1>{{ .Title }}</h1></div>
+    </header>
+    {{ partial "briefings.html" (dict "section" . "archive" true) }}
+  </section>
+{{ end }}

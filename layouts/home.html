@@ -17,11 +17,21 @@
     {{- end }}
     <div class="hero-content">
       <h1 id="hero-title">Stellar Compass</h1>
-      <p>追踪 GitHub、AI 与数字文化趋势，用持续更新的排行榜发现值得关注的项目与作品。</p>
+      <p>追踪开源项目、AI 技术与全球事件，发现值得关注的影视作品。</p>
     </div>
   </section>
 
   {{ partial "category-strip.html" . }}
+
+  {{ with site.GetPage "/briefings" }}
+    <section class="latest-rankings" aria-labelledby="briefing-title">
+      <div class="section-heading">
+        <h2 id="briefing-title">每日情报</h2>
+        <a class="more-link" href="{{ .RelPermalink }}">历史归档 →</a>
+      </div>
+      {{ partial "briefings.html" (dict "section" . "archive" false) }}
+    </section>
+  {{ end }}
 
   {{- $rankingPages := where site.RegularPages "Section" "rankings" -}}
   {{- with site.GetPage "/rankings" -}}

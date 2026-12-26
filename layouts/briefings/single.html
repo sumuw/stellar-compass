@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <article class="ranking-detail">
+    {{ $key := .Params.category }}
+    {{ $issues := where .CurrentSection.RegularPages.ByDate.Reverse "Params.category" $key }}
+    <a href="{{ .CurrentSection.RelPermalink }}#{{ $key }}">← 返回本栏目归档</a>
+    <header class="ranking-detail-header">
+      <h1>{{ .Title }}</h1>
+      {{ with .Resources.Get "report.json" }}
+        <p class="meta-row">{{ len (.Content | transform.Unmarshal).sources }} 个来源链接 · 北京时间</p>
+      {{ end }}
+    </header>
+    <details class="briefing-toc"><summary>本期目录</summary>{{ .TableOfContents }}</details>
+    <div class="prose">{{ .Content }}</div>
+    <nav class="briefing-pager" aria-label="同栏目日报">
+      {{ with $issues.Prev . }}<a href="{{ .RelPermalink }}">← 上一期 {{ .Date.Format "01/02" }}</a>{{ end }}
+      <a href="{{ .CurrentSection.RelPermalink }}#{{ $key }}">全部期次</a>
+      {{ with $issues.Next . }}<a href="{{ .RelPermalink }}">下一期 {{ .Date.Format "01/02" }} →</a>{{ end }}
+    </nav>
+  </article>
+{{ end }}
