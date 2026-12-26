@@ -1,6 +1,6 @@
 {
   "generatedFrom": "skills/film-radar/status-tracker.json",
-  "total": 97,
+  "total": 98,
   "works": [
     {
       "id": "F001",
@@ -1553,6 +1553,22 @@
       "currentStatus": "已完结（全 22 集，12-25 第 3 部 16–22 集上线）",
       "releaseDate": "2026-12-11（第 1 部 1–8 集）／2026-12-18（第 2 部 9–15 集）／2026-12-25（第 3 部 16–22 集）",
       "source": "raw/film-radar/daily-film-radar-2026-12-25.md"
+    },
+    {
+      "id": "F101",
+      "title": "库比蒂诺 第一季 / Cupertino Season 1（又名：硅谷律师）",
+      "type": "电视剧 / 法律剧情 / 职场讽刺",
+      "country": "美国",
+      "year": 2026,
+      "platform": "Paramount+（含 Apple TV Channel / Amazon Channel）、HBO Max、fuboTV；Amazon Video / Apple TV Store / Fandango at Home 可单季购买；中国香港 Apple TV 可看（译名《古柏天奴》）",
+      "score": 85,
+      "tier": "⭐",
+      "status": "NEW",
+      "firstRecommended": "2026-12-26",
+      "lastUpdated": "2026-12-26",
+      "currentStatus": "播出中（季中收官后待 2027-01-17 复播）",
+      "releaseDate": "2026-10-08（CBS 首播）",
+      "source": "raw/film-radar/daily-film-radar-2026-12-26.md"
     }
   ]
 }

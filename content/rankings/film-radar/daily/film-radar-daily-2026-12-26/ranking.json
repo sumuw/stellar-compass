@@ -1,0 +1,51 @@
+{
+  "category": "film-radar",
+  "period": "daily",
+  "date": "2026-12-26",
+  "source": "automation-film-radar",
+  "sourceUrl": "https://www.workbuddy.cn",
+  "sources": [
+    "https://movie.douban.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.metacritic.com/"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "id": "F101",
+      "name": "库比蒂诺 第一季 / Cupertino Season 1（又名：硅谷律师）",
+      "url": "https://www.paramountplus.com",
+      "description": "豆瓣8.6(2,062（12-26 实时榜直读，较 12-25 的 8.6/1,946 人数 +116、首次破 2,000 线）) · Rotten Tomatoes100% 影评（CF，avg 8.50）/ 79% 观众（avg 4/5）(40 篇影评 / 100+ Ratings（官方 `tv/cupertino/s01` 直读；Verified 0 条）) · Metacritic85（Metascore，Universal Acclaim）/ 用户 6.3(20 篇影评 / 30 用户评分（官方页直读）) · IMDb7.9(约 3,900–4,000（JustWatch 与聚合站区间）)",
+      "type": "电视剧 / 法律剧情 / 职场讽刺",
+      "platform": "Paramount+（含 Apple TV Channel / Amazon Channel）、HBO Max、fuboTV；Amazon Video / Apple TV Store / Fandango at Home 可单季购买；中国香港 Apple TV 可看（译名《古柏天奴》）",
+      "score": "85/100 ⭐",
+      "tags": [
+        "电视剧",
+        "法律剧情",
+        "职场讽刺",
+        "美国"
+      ],
+      "comment": "《傲骨贤妻》《Elsbeth》主创 Robert King 与 Michelle King 打造的 CBS 律政剧，以被前东家侵吞股票期权的律师 Michael（Mike Colter）与同样遭解雇的 Olivia（Rachel Keller）合开律所、专打硅谷科技巨头为线索，把 AI 训练用工、算法分配移植排序、聊天机器人责任等当下议题嵌进单元案件。RT 40 篇全鲜、MC 85「Universal Acclaim」与豆瓣 8.6/2,062 在跨过预设样本线后形成专业与中文端双重共识，是近年少见的「传统网台律政剧 + 科技伦理讽刺」稳定输出。限制也很清楚：观众端（RT 79%、MC 用户 6.3）与专业端存在明显落差，中国大陆无合法渠道，跨平台共识未达 🔥 级，故定 ⭐ 推荐。 适合谁：喜欢《傲骨贤妻》式快节奏群像律政剧、关注硅谷与 AI 伦理议题，且能通过 Paramount+ 或海外 Apple TV 观看的观众。",
+      "scoreValue": 85,
+      "scoreTier": "⭐",
+      "year": 2026,
+      "country": "美国",
+      "currentStatus": "播出中（季中收官后待 2027-01-17 复播）",
+      "releaseDate": "2026-10-08（CBS 首播）",
+      "regionLimit": "仅北美及部分海外地区（Paramount+ 等）；中国大陆无合法观看渠道"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-25",
+    "prevGapDays": 1,
+    "itemCount": 1,
+    "prevItemCount": 1,
+    "newCount": 1,
+    "newNames": [
+      "库比蒂诺 第一季 / Cupertino Season 1（又名：硅谷律师）"
+    ],
+    "cumulativeRecommended": 97,
+    "observationPool": 63,
+    "nextId": "F101"
+  }
+}

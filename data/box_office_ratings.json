@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:07:01.772Z",
+  "updatedAt": "2026-12-26T15:04:14.555Z",
   "tagPoolAt": "2026-12-24T15:04:31.911Z",
   "tagPool": {
     "1917": {
@@ -4386,8 +4386,8 @@
     },
     "西游记之真假美猴王": {
       "rating": null,
-      "ratingUrl": "",
-      "fetchedAt": "2026-12-18T21:13:23.819Z"
+      "ratingUrl": "https://movie.douban.com/subject/35496649/",
+      "fetchedAt": "2026-12-26T15:04:10.698Z"
     },
     "沙丘3": {
       "rating": null,
@@ -4433,6 +4433,21 @@
       "rating": null,
       "ratingUrl": "https://movie.douban.com/subject/36801835/",
       "fetchedAt": "2026-12-25T15:07:01.261Z"
+    },
+    "愤怒的小鸟3": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/35060143/",
+      "fetchedAt": "2026-12-26T15:04:08.924Z"
+    },
+    "活久久": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/38443833/",
+      "fetchedAt": "2026-12-26T15:04:12.360Z"
+    },
+    "林冲：风雪山神庙": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/37215145/",
+      "fetchedAt": "2026-12-26T15:04:14.046Z"
     }
   }
 }
