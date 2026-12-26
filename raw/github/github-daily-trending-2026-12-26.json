@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-26",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 14,
+  "items": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19025,
+      "delta": "1,295 stars today",
+      "rank": 1,
+      "tags": ["AI", "新闻雷达", "每日简报", "中英双语", "Python"],
+      "comment": "用 AI 聚合 personalized 信息源并生成中英双语每日简报，把「情报自动化」做成个人可自部署的新闻雷达。今日 +1,295 登顶，与「AI 日报/情报流」类工具的持续需求相呼应。"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 7796,
+      "delta": "519 stars today",
+      "rank": 2,
+      "tags": ["Agent Skills", "游戏美术", "2D 素材", "程序生成", "Python"],
+      "comment": "将自然语言需求转成角色、动作、地图等 2D 游戏素材，并扩展到可在浏览器直接试玩的小游戏。今日 +519 较 12-25 的 +127 放量约 3 倍、升至第 2，显示 Agent 技能包向创意生产垂类继续下沉。"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 172534,
+      "delta": "1,280 stars today",
+      "rank": 3,
+      "tags": ["Agent Skills", "UI/UX 设计", "跨端设计", "Python"],
+      "comment": "为多平台界面开发提供设计规范与决策知识的 Agent 技能包，总 Star 已达 17.25 万。今日 +1,280 较 12-25 的 +1,963 回落约 35%，仍居增量前三，是近期最持久的设计类技能头部。"
+    },
+    {
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15084,
+      "delta": "127 stars today",
+      "rank": 4,
+      "tags": ["运筹优化", "约束求解", "C++", "线性规划"],
+      "comment": "Google 开源的运筹学工具套件，提供约束规划、线性/整数规划等求解能力。简介在 Trending 页面被截断，今日 +127 位列第 4，属经典基础设施的温和回流。"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 12346,
+      "delta": "1,377 stars today",
+      "rank": 5,
+      "tags": ["Agent Skills", "API 逆向", "类型安全", "代码生成", "Python"],
+      "comment": "把任意网站逆向为带类型的 API 客户端，并适配 Claude Code、Codex、Cursor 与 OpenCode 等主流编码 Agent。今日 +1,377 为全榜增量第二，仅次于第 13 名，脱钩依旧明显。"
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "Unknown",
+      "language": "TypeScript",
+      "stars": 10898,
+      "delta": "251 stars today",
+      "rank": 6,
+      "tags": ["Claude Code", "GitHub Actions", "CI 自动化", "TypeScript"],
+      "comment": "简介来自推测：从仓库名看为 Anthropic 官方提供的 Claude Code GitHub Actions 集成，用于在 CI 流程中调用编码 Agent。今日 +251 平稳上榜，延续官方 Agent 工具链曝光。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26489,
+      "delta": "910 stars today",
+      "rank": 7,
+      "tags": ["生成式 UI", "开放标准", "前端", "TypeScript"],
+      "comment": "面向生成式界面的开放标准，让模型输出可复用的结构化 UI 而非纯文本。今日 +910 较 12-25 的 +301 放量约 2 倍，是「Agent 输出界面化」主线的代表项目。"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61627,
+      "delta": "437 stars today",
+      "rank": 8,
+      "tags": ["代码审查", "LLM Agent", "静态规则", "安全", "Go"],
+      "comment": "阿里开源的混合架构代码审查工具，以确定性流水线叠加 LLM Agent 给出行级评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则。今日 +437 与 12-25 的 +455 基本持平，留存稳定。"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10597,
+      "delta": "736 stars today",
+      "rank": 9,
+      "tags": ["Gemini", "Agent Skills", "演示复现", "Prompt", "JavaScript"],
+      "comment": "Google Gemini 团队公开的 Demo 构建技能、提示词与脚本，便于复现官方模型演示。今日 +736 较 12-25 的 +882 小幅回落 17%，连续两期在榜。"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 6235,
+      "delta": "1,180 stars today",
+      "rank": 10,
+      "tags": ["LLM 评测", "Agent 可观测", "安全护栏", "可自托管", "Python"],
+      "comment": "端到端开源平台，覆盖 LLM/Agent 应用的追踪、评测、仿真、数据集、网关与护栏，支持自托管。今日 +1,180 冲进增量前五，反映 Agent 工程化对评测与可观测基建的需求升温。"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7011,
+      "delta": "33 stars today",
+      "rank": 11,
+      "tags": ["Agent Skills", "内容创作", "自动化", "Python"],
+      "comment": "面向 LinkedIn 的 12 个 Claude Code / Codex 技能，覆盖撰稿、评论、信息流分析与发布节奏管理。今日仅 +33 位列第 11，是典型「高排名低增量」脱钩条目。"
+    },
+    {
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 37687,
+      "delta": "271 stars today",
+      "rank": 12,
+      "tags": ["设计系统", "Agent Ready", "前端", "TypeScript"],
+      "comment": "Meta 开源的可深度定制且面向 Agent 友好的设计系统，与 openui 一起构成今日「生成式/智能体化前端」双席。今日 +271 属温和放量。"
+    },
+    {
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "stars": 6158,
+      "delta": "1,526 stars today",
+      "rank": 13,
+      "tags": ["视频收藏", "中文项目", "JavaScript"],
+      "comment": "以「收录某些奇怪的视频」为简介的中文兴趣向收藏项目，今日 +1,526 反超成为全榜增量王，却仅排第 13，是本期最极端的榜位与增量脱钩信号。"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 85985,
+      "delta": "51 stars today",
+      "rank": 14,
+      "tags": ["文档解析", "PDF 转 Markdown", "Agentic 工作流", "Python"],
+      "comment": "把 PDF、Office 等复杂文档转换为 LLM 可直接消费的 Markdown/JSON，是 Agent 数据预处理常用组件。今日 +51 垫底，总 Star 8.6 万属成熟存量项目。"
+    }
+  ]
+}
