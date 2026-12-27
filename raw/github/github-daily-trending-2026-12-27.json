@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-27",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 12,
+  "items": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 20538,
+      "delta": "1,578 stars today",
+      "rank": 1,
+      "tags": ["AI", "新闻雷达", "每日简报", "中英双语", "Python"],
+      "comment": "用 AI 聚合个性化信息源并生成中英双语每日简报，把「情报自动化」做成可自部署的个人新闻雷达。今日 +1,578 较 12-26 的 +1,295 放量约 22% 并蝉联榜首，但增量仍次于 Agent-Reach，榜首与增量王脱钩延续。"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 8655,
+      "delta": "770 stars today",
+      "rank": 2,
+      "tags": ["Agent Skills", "游戏美术", "2D 素材", "程序生成", "Python"],
+      "comment": "将自然语言需求转成角色、动作、地图等 2D 游戏素材，并进一步生成可在浏览器直接试玩的小游戏。今日 +770 较 12-26 的 +519 再增约 48%，连续两日居前二，显示 Agent 技能包在创意生产垂类持续放量。"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 126070,
+      "delta": "1,925 stars today",
+      "rank": 3,
+      "tags": ["Agent", "社媒检索", "CLI", "零 API 费用", "Python"],
+      "comment": "以单一 CLI 让 Agent 免 API 费用读取与检索 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台内容。总 Star 已达 12.6 万，今日 +1,925 为全榜增量王却仅排第 3，是本期「榜首与增量脱钩」最典型的一席。"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7702,
+      "delta": "679 stars today",
+      "rank": 4,
+      "tags": ["Agent Skills", "内容运营", "LinkedIn", "Claude Code", "Python"],
+      "comment": "提供 12 个面向 LinkedIn 的 Claude Code / Codex 技能，覆盖撰帖、评论、信息流分析与发布节奏管理。今日 +679 较 12-26 的 +33 暴涨约 20 倍并跃升至第 4，是垂类内容技能包的一次显著爆发。"
+    },
+    {
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15759,
+      "delta": "645 stars today",
+      "rank": 5,
+      "tags": ["运筹优化", "约束求解", "C++", "线性规划"],
+      "comment": "Google 开源的运筹学工具套件，提供约束规划、线性/整数规划等求解能力。今日 +645 较 12-26 的 +127 放量约 4 倍并升至第 5，经典基础设施在周末出现明显回流。"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 86860,
+      "delta": "962 stars today",
+      "rank": 6,
+      "tags": ["文档解析", "LLM 数据准备", "Agent 工作流", "Python"],
+      "comment": "把 PDF、Office 等复杂文档转成适配 LLM 的 Markdown/JSON，为 Agentic 工作流提供高质量输入。今日 +962 较 12-26 的 +51 大幅放量，升至第 6 并成为增量第三，文档解析基建热度回升。"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 11101,
+      "delta": "505 stars today",
+      "rank": 7,
+      "tags": ["Gemini", "Agent Skills", "Demo 复现", "Prompt", "JavaScript"],
+      "comment": "汇集构建与复现 Gemini 模型演示所用的技能、提示词和脚本，是官方能力展示的可复用素材库。今日 +505 位列第 7，Google 官方技能/示例生态继续保持稳定曝光。"
+    },
+    {
+      "name": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars": 116012,
+      "delta": "249 stars today",
+      "rank": 8,
+      "tags": ["语音识别", "ASR", "弱监督", "Python"],
+      "comment": "OpenAI 基于大规模弱监督训练的鲁棒语音识别模型，总 Star 已超 11.6 万。今日 +249 重返 Trending 第 8，属老牌语音基建的周期性回流，非新发布驱动。"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 13469,
+      "delta": "1,465 stars today",
+      "rank": 9,
+      "tags": ["开源重建", "操作系统", "软件生态", "JavaScript"],
+      "comment": "以从零重写并开源现有软件为目标的宏大工程，围绕 Puter 生态展开。今日 +1,465 为全榜增量第二却排第 9，名次与增量脱钩幅度仅次于 Agent-Reach。"
+    },
+    {
+      "name": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9461,
+      "delta": "196 stars today",
+      "rank": 10,
+      "tags": ["Coding Agent", "Web UI", "TypeScript", "开发者工具"],
+      "comment": "为 pi 编程 Agent 提供浏览器端交互界面，把命令行智能体接入可视化工作流。今日 +196 位列第 10，体现 Agent 前端控制面这一细分方向仍在扩散。"
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 1413,
+      "delta": "46 stars today",
+      "rank": 11,
+      "tags": ["Mobile Agent", "云设备", "Android/iOS", "TypeScript"],
+      "comment": "面向移动端 Agent，支持在云端规模化部署真实 iPhone 与 Android 设备。总 Star 仅 1,413、今日 +46 垫底，属于「云手机 + Agent 执行环境」的早期探索项目。"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": 7853,
+      "delta": "208 stars today",
+      "rank": 12,
+      "tags": ["GPU 加速", "物理仿真", "机器人", "机器学习", "Python"],
+      "comment": "NVIDIA 推出的 GPU 加速仿真、机器人与机器学习 Python 框架。今日 +208 排第 12，与同榜大厂项目一起构成「大厂基建 + 官方技能」的稳定底盘。"
+    }
+  ]
+}
