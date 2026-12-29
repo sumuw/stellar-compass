@@ -1,0 +1,24 @@
+{
+  "title": "AI技术晨报｜2026-12-29",
+  "date": "2026-12-29",
+  "draft": false,
+  "category": "ai-tech-daily",
+  "chapters": [
+    "一、今日重大动态",
+    "二、模型 / Agent / AI平台动态",
+    "三、AI开发技术更新（Java AI、Python AI）",
+    "四、AI开发工具与效率工具",
+    "五、GitHub / Hacker News / 社区热点",
+    "六、今日值得收藏",
+    "七、今日技术趋势总结"
+  ],
+  "sources": [
+    "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+    "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+    "https://www.orcarouter.ai/blog/duo-1-2-distill-quiet-weights-release",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13744",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13748",
+    "https://github.com/ggml-org/llama.cpp/releases?ref=playfulpython.com"
+  ]
+}
