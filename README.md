@@ -4,6 +4,8 @@ Stellar Compass 是一个由 Hugo 生成的中文静态排行榜博客，用于�
 
 线上地址：<https://sumuw.github.io/stellar-compass/>
 
+日报维护请看 [Skills、定时任务和漏发排查](skills/README.md)。
+
 ## 项目目录
 
 ```text
