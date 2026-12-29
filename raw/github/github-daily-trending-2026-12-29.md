@@ -2,7 +2,7 @@
 
 ## 今日概览
 
-今日共 11 个项目上榜，较 12-28 的 10 席微增 1 席；日增 star 合计 **+14,163**，较 12-28 的 +12,492 放量约 13.4%，增量连续两日上行并创近期新高。语言分布：Python 5 席（45%）、Rust 2 席，TypeScript / Go / Shell / JavaScript 各 1 席；较 12-28 的 Python 7 / Rust 1 / TS 1 / C++ 1 更趋多元，Shell 与 Go 重回榜单，C++ 退出。与 12-28 相比留存 5 席（agent-sprite-forge、Decepticon、Horizon、agent-wechat、Agent-Reach），新进/回归 6 席（新进 raea、ragflow、impeccable；回归 mattpocock/skills、HeyPuter/everything、hermes-agent），出榜 5 席（NVIDIA/warp、lusor-ai/lusor、google/or-tools、MinerU、linkedin-skills），换血率约 54.5%（6/11），较 12-28 的 20% 显著回升；大厂席位由 2 席降至 0 席。
+今日共 11 个项目上榜，较 12-28 的 10 席微增 1 席；日增 star 合计 **+14,163**，较 12-28 的 +12,492 放量约 13.4%，增量连续两日上行并创近期新高。语言分布：Python 5 席（45%）、Rust 2 席，TypeScript / Go / Shell / JavaScript 各 1 席；较 12-28 的 Python 7 / Rust 1 / TS 1 / C++ 1 更趋多元，Shell 与 Go 重回榜单，C++ 退出。与 12-28 相比留存 5 席（agent-sprite-forge、Decepticon、Horizon、agent-wechat、Agent-Reach），新进/回归 6 席（新进 raea；回归 ragflow、impeccable、mattpocock/skills、HeyPuter/everything、hermes-agent），出榜 5 席（NVIDIA/warp、lusor-ai/lusor、google/or-tools、MinerU、linkedin-skills），换血率 55%（留存 5 / 新进 1 / 回归 5），较 12-28 的 20% 显著回升；大厂席位由 2 席降至 0 席。
 
 主题从「Agent 执行面扩张 + 安全回归」转向「红队安全登顶 + 创作/渲染与质量治理下沉」：BitterSecurity/Decepticon +2,514 夺下增量王并升至第 2，连续两日放量；HeyPuter/everything 以「从零开源重造软件」回归即 +2,380；agent-sprite-forge +2,028 蝉联榜首，把 Agent 技能包推进到可试玩浏览器游戏；新进的 raea（自然语言驱动 GPU 渲染视频/3D/游戏）与 impeccable（编码 Agent 的设计审查与反 AI slop 规范）分别指向生成式创作引擎与产出质量治理；ragflow 以「Agent 原生上下文数据库」定位回归，mattpocock/skills 以 36 万总 Star 回归，技能包头部巨型化延续。
 
@@ -125,7 +125,7 @@
 | 今日新增 | 528 stars today |
 | 标签 | Agent Skills, 设计审查, 代码质量, Rust |
 
-为编码 Agent 提供设计词汇与评审审计规范，引导生成更精致的界面并拦截 AI 粗制滥造产物。今日新进第 9、+528，反映 Agent 产出质量治理正在成为独立赛道。
+为编码 Agent 提供设计词汇与评审审计规范，引导生成更精致的界面并拦截 AI 粗制滥造产物。今日回归榜单列第 9、+528，反映 Agent 产出质量治理正在成为独立赛道。
 
 ### 10. HeyPuter/everything
 
@@ -158,4 +158,4 @@ NousResearch 推出的可随使用持续成长的自进化 Agent 框架。今日
 1. **席位微增、增量连涨，头部集中度续升**：上榜数 10→11 席，日增合计 +12,492→+14,163（+13.4%）。增量前四名 Decepticon（+2,514）、HeyPuter/everything（+2,380）、agent-sprite-forge（+2,028）、agent-wechat（+1,875）合计 +8,797，占全榜 62.1%，高于 12-28 的约 57%，增长继续向少数高热项目集中。
 2. **安全 Agent 接棒增量王，创作与质量治理成新边际**：Decepticon 从 +1,547 放量至 +2,514 并夺下增量王，安全赛道连续两日升温；与此同时新进的 raea 将生成式媒体推向本地 GPU 渲染引擎，impeccable 专注编码 Agent 的设计审查与反 AI slop，agent-sprite-forge 把技能包做到可玩浏览器游戏——Agent 的落点从「读信息」「调外部入口」进一步扩展到「产出可交付作品与质量把关」。
 3. **排名与绝对增量脱钩再创极端**：增量第二 HeyPuter/everything +2,380 仅排第 10（落差 8 位），ragflow +273 排第 6 却高于 +1,682 的 Agent-Reach 与 +1,073 的 mattpocock/skills；榜首 agent-sprite-forge 仅为增量第三。榜单排序明显更看重当日增速与讨论热度，不宜按日增星数直接重排。
-4. **换血率回升、大厂退场**：留存 5 / 新进回归 6 / 出榜 5，换血率约 54.5%（12-28 为 20%）；上期两席大厂基建 NVIDIA/warp 与 google/or-tools 同步出榜，本期大厂席位归零，sec 与社区开源项目主导榜单。回归项目多为存量巨型仓库（mattpocock/skills 36 万、hermes-agent 27.7 万、impeccable 13.3 万、Agent-Reach 13 万、ragflow 9.6 万），头部虹吸效应显著。
+4. **换血率回升、大厂退场**：留存 5 / 新进 1 / 回归 5 / 出榜 5，换血率 55%（12-28 为 20%）；上期两席大厂基建 NVIDIA/warp 与 google/or-tools 同步出榜，本期大厂席位归零，sec 与社区开源项目主导榜单。回归项目多为存量巨型仓库（mattpocock/skills 36 万、hermes-agent 27.7 万、impeccable 13.3 万、Agent-Reach 13 万、ragflow 9.6 万），头部虹吸效应显著。
