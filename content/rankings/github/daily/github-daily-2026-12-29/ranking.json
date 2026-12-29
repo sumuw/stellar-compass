@@ -1,0 +1,262 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-29",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 12375,
+      "delta": "2,028 stars today",
+      "tags": [
+        "Agent Skills",
+        "游戏美术",
+        "2D 素材",
+        "程序生成",
+        "Python"
+      ],
+      "comment": "将自然语言需求转成角色、动作、地图等 2D 游戏素材，并进一步生成可在浏览器直接试玩的小游戏。今日 +2,028 较 12-28 的 +1,490 再增约 36%，蝉联榜首且总 Star 增至 1.2 万，创意生产类 Agent 技能包持续放量。",
+      "deltaStars": 2028,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": 0
+    },
+    {
+      "rank": 2,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 29590,
+      "delta": "2,514 stars today",
+      "tags": [
+        "安全",
+        "红队",
+        "自主 Agent",
+        "渗透测试",
+        "Python"
+      ],
+      "comment": "面向红队场景的自主渗透攻击 Agent，将安全测试流程自动化。今日 +2,514 较 12-28 的 +1,547 放量约 63% 并夺下增量王，名次升至第 2，安全 Agent 连续两日走强。",
+      "deltaStars": 2514,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": 2
+    },
+    {
+      "rank": 3,
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 23396,
+      "delta": "1,223 stars today",
+      "tags": [
+        "AI",
+        "新闻雷达",
+        "每日简报",
+        "中英双语",
+        "Python"
+      ],
+      "comment": "用 AI 聚合个性化信息源并生成每日简报，把情报自动化做成可自部署的个人新闻雷达。今日 +1,223 较 12-28 的 +1,851 回落约 34%，名次由第 2 降至第 3，但仍处高位。",
+      "deltaStars": 1223,
+      "status": "stay",
+      "prevRank": 2,
+      "rankChange": -1
+    },
+    {
+      "rank": 4,
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 4915,
+      "delta": "1,875 stars today",
+      "tags": [
+        "开源客户端",
+        "即时通讯",
+        "CLI/API",
+        "AI Agent",
+        "Rust"
+      ],
+      "comment": "以 Rust 实现开源微信客户端替代，面向桌面、CLI、API 与 AI Agent（OpenClaw）提供接入能力。今日 +1,875 较 12-28 的 +1,183 放量约 59% 却微降至第 4，IM 入口向 Agent 开放的需求仍在升温。",
+      "deltaStars": 1875,
+      "status": "stay",
+      "prevRank": 3,
+      "rankChange": -1
+    },
+    {
+      "rank": 5,
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 7251,
+      "delta": "222 stars today",
+      "tags": [
+        "渲染引擎",
+        "生成式媒体",
+        "Rust/Bevy",
+        "TypeScript",
+        "本地 GPU"
+      ],
+      "comment": "基于 Rust + Bevy 的「渲染一切」引擎，用自然语言驱动 AI 生成视频、动态图形、3D 与游戏，并输出 React/TypeScript 代码在本机 GPU 渲染。今日新进第 5 但 +222 属尾部增量，是本轮生成式创作工具的早期信号。",
+      "deltaStars": 222,
+      "status": "new"
+    },
+    {
+      "rank": 6,
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 96469,
+      "delta": "273 stars today",
+      "tags": [
+        "RAG",
+        "上下文基础设施",
+        "Agent 数据库",
+        "检索增强",
+        "Go"
+      ],
+      "comment": "从检索增强生成引擎演进为面向 Agent 的上下文数据库与基础设施，提供文档检索与知识支撑。今日回归榜单列第 6，但 +273 增量偏低，排名与绝对新增明显脱钩。",
+      "deltaStars": 273,
+      "status": "return"
+    },
+    {
+      "rank": 7,
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 129775,
+      "delta": "1,682 stars today",
+      "tags": [
+        "Agent",
+        "社媒检索",
+        "CLI",
+        "零 API 费用",
+        "Python"
+      ],
+      "comment": "以单一 CLI 让 Agent 免 API 费用读取与检索 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台内容。今日 +1,682 较 12-28 的 +2,228 回落约 25%，失去增量王但仍列第 7，长期居增量前列。",
+      "deltaStars": 1682,
+      "status": "stay",
+      "prevRank": 8,
+      "rankChange": 1
+    },
+    {
+      "rank": 8,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 360308,
+      "delta": "1,073 stars today",
+      "tags": [
+        "Agent Skills",
+        "工程实践",
+        "Claude Code",
+        "Shell"
+      ],
+      "comment": "作者直接从个人 .agents 目录整理出的工程向 Agent 技能集合，强调真实开发流程可用性。今日回归榜单即获 +1,073，总 Star 达 36 万，技能包巨型化趋势延续。",
+      "deltaStars": 1073,
+      "status": "return"
+    },
+    {
+      "rank": 9,
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 132631,
+      "delta": "528 stars today",
+      "tags": [
+        "Agent Skills",
+        "设计审查",
+        "代码质量",
+        "Rust"
+      ],
+      "comment": "为编码 Agent 提供设计词汇与评审审计规范，引导生成更精致的界面并拦截 AI 粗制滥造产物。今日新进第 9、+528，反映 Agent 产出质量治理正在成为独立赛道。",
+      "deltaStars": 528,
+      "status": "return"
+    },
+    {
+      "rank": 10,
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 16702,
+      "delta": "2,380 stars today",
+      "tags": [
+        "开源重写",
+        "软件生态",
+        "JavaScript",
+        "社区协作"
+      ],
+      "comment": "以「从零重建并开源全世界软件」为目标的宏大开源协作计划。今日回归即录得 +2,380 位列增量第二，却仅排第 10，与榜首落差 9 位为全榜最极端脱钩。",
+      "deltaStars": 2380,
+      "status": "return"
+    },
+    {
+      "rank": 11,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277235,
+      "delta": "365 stars today",
+      "tags": [
+        "AI Agent",
+        "自进化",
+        "开源框架",
+        "Python"
+      ],
+      "comment": "NousResearch 推出的可随使用持续成长的自进化 Agent 框架。今日回归榜单垫底第 11、+365，总 Star 已达 27.7 万，属存量头部项目的低位回流。",
+      "deltaStars": 365,
+      "status": "return"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-28",
+    "prevGapDays": 1,
+    "itemCount": 11,
+    "prevItemCount": 10,
+    "deltaTotal": 14163,
+    "prevDeltaTotal": 12492,
+    "deltaChangePct": 13,
+    "retained": 5,
+    "retainedNames": [
+      "0x0funky/agent-sprite-forge",
+      "BitterSecurity/Decepticon",
+      "Thysrael/Horizon",
+      "thisnick/agent-wechat",
+      "Panniantong/Agent-Reach"
+    ],
+    "newCount": 1,
+    "newNames": [
+      "shinyobjectz/raea"
+    ],
+    "returning": 5,
+    "returningNames": [
+      "infiniflow/ragflow",
+      "mattpocock/skills",
+      "pbakaus/impeccable",
+      "HeyPuter/everything",
+      "NousResearch/hermes-agent"
+    ],
+    "dropped": 5,
+    "droppedNames": [
+      "NVIDIA/warp",
+      "lusor-ai/lusor",
+      "google/or-tools",
+      "opendatalab/MinerU",
+      "sergebulaev/linkedin-skills"
+    ],
+    "churnRate": 55
+  }
+}
