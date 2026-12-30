@@ -1,0 +1,369 @@
+{
+  "category": "github",
+  "period": "daily",
+  "date": "2026-12-30",
+  "source": "github-trending",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "rank": 1,
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 31939,
+      "delta": "2,631 stars today",
+      "tags": [
+        "Cursor",
+        "插件规范",
+        "Agent 生态",
+        "开发工具",
+        "TypeScript"
+      ],
+      "comment": "Cursor 官方插件规范与官方插件集合，把编辑器能力扩展成可复用的插件接口。今日 +2,631 空降榜首并夺下增量王，为编辑器侧 Agent 生态集中放量的信号。",
+      "deltaStars": 2631,
+      "status": "return"
+    },
+    {
+      "rank": 2,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 14446,
+      "delta": "2,252 stars today",
+      "tags": [
+        "Agent Skills",
+        "游戏美术",
+        "2D 素材",
+        "程序生成",
+        "Python"
+      ],
+      "comment": "将自然语言需求转成角色、动作、地图等 2D 游戏素材，并进一步生成可在浏览器直接试玩的小游戏。今日 +2,252 较 12-29 的 +2,028 继续放量约 11%，名次退居第 2 但增量仍居前列。",
+      "deltaStars": 2252,
+      "status": "stay",
+      "prevRank": 1,
+      "rankChange": -1
+    },
+    {
+      "rank": 3,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 361917,
+      "delta": "1,703 stars today",
+      "tags": [
+        "Agent Skills",
+        "工程方法论",
+        "Shell",
+        "开发工作流",
+        "开源技能包"
+      ],
+      "comment": "作者直接公开自己 .agents 目录中的工程技能集，强调面向真实工程实践。今日 +1,703 较 12-29 的 +1,073 放量约 59%，升至第 3，头部技能包延续高增量。",
+      "deltaStars": 1703,
+      "status": "stay",
+      "prevRank": 8,
+      "rankChange": 5
+    },
+    {
+      "rank": 4,
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "stars": 46438,
+      "delta": "487 stars today",
+      "tags": [
+        "TTS",
+        "语音合成",
+        "多语言",
+        "声音克隆",
+        "Python"
+      ],
+      "comment": "面向多语言语音生成、创意音色设计与高保真声音克隆的无 tokenizer TTS 模型。以 +487 回归第 4，名次高于多个更高增量项目，榜单排序与实际增量再度脱钩。",
+      "deltaStars": 487,
+      "status": "return"
+    },
+    {
+      "rank": 5,
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 133645,
+      "delta": "1,077 stars today",
+      "tags": [
+        "Agent Skills",
+        "设计审查",
+        "代码质量",
+        "Rust",
+        "AI 产出治理"
+      ],
+      "comment": "为编码 Agent 提供设计词汇与审查/审计流程，用于在交付前识别粗制滥造的 AI 产出。今日 +1,077 较 12-29 的 +528 翻倍，升至第 5，产出质量治理需求持续升温。",
+      "deltaStars": 1077,
+      "status": "stay",
+      "prevRank": 9,
+      "rankChange": 4
+    },
+    {
+      "rank": 6,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 31492,
+      "delta": "2,028 stars today",
+      "tags": [
+        "安全",
+        "红队",
+        "自主 Agent",
+        "渗透测试",
+        "Python"
+      ],
+      "comment": "面向红队场景的自主渗透攻击 Agent，将安全测试流程自动化。今日 +2,028 较 12-29 的 +2,514 回落约 19%，为全榜增量第二，但名次由第 2 降至第 6。",
+      "deltaStars": 2028,
+      "status": "stay",
+      "prevRank": 2,
+      "rankChange": -4
+    },
+    {
+      "rank": 7,
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 97054,
+      "delta": "626 stars today",
+      "tags": [
+        "RAG",
+        "Agent 原生数据库",
+        "上下文基础设施",
+        "Go",
+        "检索增强"
+      ],
+      "comment": "由检索增强生成引擎演进为面向 Agent 的上下文基础设施与原生数据库。今日 +626 较 12-29 的 +273 放量约 129%，名次由第 6 微降至第 7。",
+      "deltaStars": 626,
+      "status": "stay",
+      "prevRank": 6,
+      "rankChange": -1
+    },
+    {
+      "rank": 8,
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "stars": 5730,
+      "delta": "978 stars today",
+      "tags": [
+        "微信客户端",
+        "Agent 接入",
+        "HTML",
+        "开源替代",
+        "暂停维护"
+      ],
+      "comment": "开源微信客户端替代项目的仓库，当前简介已明确标注暂停并指向站外更新页。今日仍录得 +978，较 12-29 的 +1,875 回落，名次由第 4 降至第 8。",
+      "deltaStars": 978,
+      "status": "stay",
+      "prevRank": 4,
+      "rankChange": -4
+    },
+    {
+      "rank": 9,
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "stars": 69688,
+      "delta": "375 stars today",
+      "tags": [
+        "Agent Skills",
+        "营销自动化",
+        "SEO",
+        "增长工程",
+        "JavaScript"
+      ],
+      "comment": "面向 Claude Code 与 AI Agent 的营销技能包，覆盖转化率优化、文案、SEO、分析与增长工程。今日 +375 回归榜单，技能包垂类进一步扩展到增长与营销职能。",
+      "deltaStars": 375,
+      "status": "return"
+    },
+    {
+      "rank": 10,
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89403,
+      "delta": "487 stars today",
+      "tags": [
+        "文档解析",
+        "PDF",
+        "Agent 数据预处理",
+        "Python",
+        "LLM 就绪"
+      ],
+      "comment": "把 PDF、Office 等复杂文档转换成可直接喂给 LLM 的 Markdown/JSON，服务 Agent 工作流的数据入口。今日 +487 回归第 10，与 VoxCPM 增量相同但名次相差 6 位。",
+      "deltaStars": 487,
+      "status": "return"
+    },
+    {
+      "rank": 11,
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 225960,
+      "delta": "504 stars today",
+      "tags": [
+        "网页抓取",
+        "Agent 知识基础设施",
+        "TypeScript",
+        "检索",
+        "数据接入"
+      ],
+      "comment": "为 Agent 提供网页抓取与知识库接入的基础设施，把开放网络内容转成可用的上下文。今日 +504 回归第 11，属于经典 Agent 数据入口的回潮。",
+      "deltaStars": 504,
+      "status": "return"
+    },
+    {
+      "rank": 12,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 345905,
+      "delta": "584 stars today",
+      "tags": [
+        "Agent Skills",
+        "开发方法论",
+        "框架",
+        "Shell",
+        "软件工程"
+      ],
+      "comment": "把软件开发方法论封装为可执行的 Agent 技能框架，是技能包头部项目之一。今日 +584 回归第 12，与 mattpocock/skills 同属 34 万总 Star 级别的巨型技能库。",
+      "deltaStars": 584,
+      "status": "return"
+    },
+    {
+      "rank": 13,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 5303,
+      "delta": "1,217 stars today",
+      "tags": [
+        "UEFI",
+        "NVIDIA GPU",
+        "底层固件",
+        "Rust",
+        "硬件解锁"
+      ],
+      "comment": "通过 UEFI 预驱动解锁 NVIDIA GPU 的显存条数与 Resizable BAR 等限制，覆盖多数 RTX 20/30/40 与 GTX 16 系列。今日 +1,217 首次上榜即排在增量第三，名次与增量脱钩显著。",
+      "deltaStars": 1217,
+      "status": "new"
+    },
+    {
+      "rank": 14,
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 2610,
+      "delta": "600 stars today",
+      "tags": [
+        "反检测浏览器",
+        "Chromium",
+        "Agent 运行环境",
+        "MCP",
+        "Python"
+      ],
+      "comment": "基于修改版 Chromium 的开源反检测指纹浏览器，提供隔离配置、代理与面向 Claude/Codex/MCP 的本地运行环境。今日 +600 首次上榜，反映 Agent 浏览器执行与身份隔离需求上升。",
+      "deltaStars": 600,
+      "status": "new"
+    },
+    {
+      "rank": 15,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277960,
+      "delta": "779 stars today",
+      "tags": [
+        "Agent",
+        "自主智能体",
+        "Python",
+        "长期记忆",
+        "开源框架"
+      ],
+      "comment": "主打随使用持续成长的自适应 Agent 框架，总 Star 已接近 28 万。今日 +779 较 12-29 的 +365 翻倍，名次却由第 11 降至第 15。",
+      "deltaStars": 779,
+      "status": "stay",
+      "prevRank": 11,
+      "rankChange": -4
+    },
+    {
+      "rank": 16,
+      "name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": "Unknown",
+      "stars": 32490,
+      "delta": "1,158 stars today",
+      "tags": [
+        "安全研究",
+        "越狱记录",
+        "提示攻防",
+        "未标注语言",
+        "回归项目"
+      ],
+      "comment": "作者汇总的越狱条目清单，仓库未标注主要语言，内容以清单形式维护。今日 +1,158 回归榜单且排在全榜末尾，与第 13 名 +1,217 接近，尾部增量并不薄弱。",
+      "deltaStars": 1158,
+      "status": "return"
+    }
+  ],
+  "summary": {
+    "prevDate": "2026-12-29",
+    "prevGapDays": 1,
+    "itemCount": 16,
+    "prevItemCount": 11,
+    "deltaTotal": 17486,
+    "prevDeltaTotal": 14163,
+    "deltaChangePct": 23,
+    "retained": 7,
+    "retainedNames": [
+      "0x0funky/agent-sprite-forge",
+      "mattpocock/skills",
+      "pbakaus/impeccable",
+      "BitterSecurity/Decepticon",
+      "infiniflow/ragflow",
+      "thisnick/agent-wechat",
+      "NousResearch/hermes-agent"
+    ],
+    "newCount": 2,
+    "newNames": [
+      "physicsdolphin/nv-uefi-unlocker",
+      "yushui2022/Moltskin-Browser"
+    ],
+    "returning": 7,
+    "returningNames": [
+      "cursor/plugins",
+      "OpenBMB/VoxCPM",
+      "coreyhaines31/marketingskills",
+      "opendatalab/MinerU",
+      "firecrawl/firecrawl",
+      "obra/superpowers",
+      "togg53192-cmd/jailbreaks"
+    ],
+    "dropped": 4,
+    "droppedNames": [
+      "Thysrael/Horizon",
+      "shinyobjectz/raea",
+      "Panniantong/Agent-Reach",
+      "HeyPuter/everything"
+    ],
+    "churnRate": 56
+  }
+}
