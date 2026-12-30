@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:04:45.376Z",
+  "updatedAt": "2026-12-30T15:04:37.853Z",
   "tagPoolAt": "2026-12-24T15:04:31.911Z",
   "tagPool": {
     "1917": {
@@ -4453,6 +4453,11 @@
       "rating": null,
       "ratingUrl": "https://movie.douban.com/subject/37659649/",
       "fetchedAt": "2026-12-29T15:04:44.861Z"
+    },
+    "密档": {
+      "rating": 6.7,
+      "ratingUrl": "https://movie.douban.com/subject/35209727/",
+      "fetchedAt": "2026-12-30T15:04:37.347Z"
     }
   }
 }
