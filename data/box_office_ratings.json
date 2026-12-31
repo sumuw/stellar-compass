@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T15:04:37.853Z",
+  "updatedAt": "2026-12-31T15:04:28.485Z",
   "tagPoolAt": "2026-12-24T15:04:31.911Z",
   "tagPool": {
     "1917": {
@@ -4390,9 +4390,9 @@
       "fetchedAt": "2026-12-26T15:04:10.698Z"
     },
     "沙丘3": {
-      "rating": null,
-      "ratingUrl": "",
-      "fetchedAt": "2026-12-18T21:13:24.627Z"
+      "rating": 7.4,
+      "ratingUrl": "https://movie.douban.com/subject/36787273/",
+      "fetchedAt": "2026-12-31T15:04:24.351Z"
     },
     "欢迎来龙餐馆": {
       "rating": 8.7,
@@ -4422,7 +4422,7 @@
     "五月天5525大电影：昨日重现": {
       "rating": null,
       "ratingUrl": "https://movie.douban.com/subject/39065432/",
-      "fetchedAt": "2026-12-23T15:04:06.101Z"
+      "fetchedAt": "2026-12-31T15:04:26.195Z"
     },
     "明天，会更好": {
       "rating": null,
@@ -4458,6 +4458,16 @@
       "rating": 6.7,
       "ratingUrl": "https://movie.douban.com/subject/35209727/",
       "fetchedAt": "2026-12-30T15:04:37.347Z"
+    },
+    "无名之辈：意义非凡": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/36311677/",
+      "fetchedAt": "2026-12-31T15:04:22.166Z"
+    },
+    "见春天": {
+      "rating": null,
+      "ratingUrl": "https://movie.douban.com/subject/37234528/",
+      "fetchedAt": "2026-12-31T15:04:27.974Z"
     }
   }
 }
