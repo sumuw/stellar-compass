@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-31",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 11,
+  "items": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 15611,
+      "delta": "1,251 stars today",
+      "rank": 1,
+      "tags": ["Agent Skills", "2D 游戏美术", "Python", "浏览器游戏", "生成式内容"],
+      "comment": "把 Agent 技能包从角色、动作与地图扩展到可在浏览器直接游玩的完整 2D 游戏，蝉联榜首但日增较昨日 2,252 回落约 44%。仍是「一句请求→可玩素材」链路最集中的垂类技能项目。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 363244,
+      "delta": "1,482 stars today",
+      "rank": 2,
+      "tags": ["Agent Skills", "Shell", "工程实践", "开发工具", "开源合集"],
+      "comment": "作者公开 .agents 目录中的实战技能集，今日 +1,482 为全榜增量第二并守住第 2 名；36 万总星说明技能包与工程规范仍是开发者高频收藏对象。"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 55819,
+      "delta": "178 stars today",
+      "rank": 3,
+      "tags": ["AI 安全", "渗透测试", "TypeScript", "漏洞验证", "Agent"],
+      "comment": "面向 Web 应用与 API 的 AI 渗透测试 Agent，能读源码、定位攻击面并执行真实利用以证明漏洞；12-13 至 12-15 上榜后回归第 3，但日增仅 178 星。"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 90311,
+      "delta": "971 stars today",
+      "rank": 4,
+      "tags": ["文档解析", "Python", "LLM 数据准备", "Agent 工作流", "OCR"],
+      "comment": "将 PDF、Office 等复杂文档转为 LLM 可直接使用的 Markdown/JSON，今日 +971 回升至增量第四，体现 Agent 工作流对高质量结构化输入的持续需求。"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 42689,
+      "delta": "134 stars today",
+      "rank": 5,
+      "tags": ["OSINT", "Python", "身份关联", "安全研究", "开源情报"],
+      "comment": "按用户名跨约 3 万个站点聚合公开档案的开源情报工具，本期新进第 5；与红队/安全项目同榜呼应年末安全工具热度，但日增仅 134 星。"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 227023,
+      "delta": "1,192 stars today",
+      "rank": 6,
+      "tags": ["Web 抓取", "Agent 基础设施", "TypeScript", "知识库", "LLM 数据"],
+      "comment": "为 Agent 提供网页抓取与知识基础设施，并接入自有资料库 Alexandria；今日 +1,192 较昨日 504 放量逾一倍，排第 6 同时位列增量第四。"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9128,
+      "delta": "430 stars today",
+      "rank": 7,
+      "tags": ["渲染引擎", "TypeScript", "3D", "AI 视频", "本地 GPU"],
+      "comment": "Render Anything Engine 让 AI 用 TypeScript（Solid + Three.js）在自有 GPU 上渲染视频、动效、3D 与游戏；12-30 出榜后回归第 7，本地创作渲染热度延续。"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8645,
+      "delta": "22 stars today",
+      "rank": 8,
+      "tags": ["工作流编排", "Go", "后台任务", "Agent 基础设施", "持久化执行"],
+      "comment": "面向后台任务、AI Agent 与持久化工作流的编排引擎，本期新进第 8 但日增仅 22 星，属年末榜单的长尾曝光席位。"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars": 88082,
+      "delta": "329 stars today",
+      "rank": 9,
+      "tags": ["SuperAgent", "Python", "沙箱", "多 Agent", "长周期任务"],
+      "comment": "字节跳动开源的长周期 SuperAgent 框架，集成沙箱、记忆、工具、技能与子 Agent，处理分钟到小时级任务；9 月首次上榜后今日回归第 9。"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 7187,
+      "delta": "1,777 stars today",
+      "rank": 10,
+      "tags": ["Rust", "UEFI", "NVIDIA GPU", "固件安全", "硬件解锁"],
+      "comment": "通过 UEFI 预驱动解锁 NVIDIA GPU 的 SS/ReBAR/GPC/TPC 等限制，今日 +1,777 反超成为全榜增量王却仅列第 10，名次与增量落差 9 位为近期最极端。"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 27914,
+      "delta": "208 stars today",
+      "rank": 11,
+      "tags": ["多模态大模型", "Python", "语音交互", "端侧模型", "开源模型"],
+      "comment": "强调「边看、边听、边说，边思考与行动」的 omni 多模态模型，本期新进第 11，日增 208 星处于榜单尾部。"
+    }
+  ]
+}
