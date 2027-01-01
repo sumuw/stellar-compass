@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-01",
+  "since": "daily",
+  "language": "all",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "limit": 25,
+  "pageCount": 15,
+  "items": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 8784,
+      "delta": "1,568 stars today",
+      "rank": 1,
+      "tags": ["Rust", "UEFI", "NVIDIA GPU", "固件安全", "硬件解锁"],
+      "comment": "通过 UEFI 预驱动解锁 NVIDIA GPU 的 SS/ReBAR/GPC/TPC 等限制，覆盖 Windows、Linux 与 Hackintosh；今日 +1,568 登顶并同时成为增量王，结束近期「榜首与增量脱钩」。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 364265,
+      "delta": "1,052 stars today",
+      "rank": 2,
+      "tags": ["Agent Skills", "Shell", "工程实践", "开发工具", "开源合集"],
+      "comment": "作者公开 .agents 目录中的实战技能集，今日 +1,052 稳居第 2 且为增量第二；36 万总星显示工程技能包仍是高频收藏对象。"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 227919,
+      "delta": "912 stars today",
+      "rank": 3,
+      "tags": ["Web 抓取", "Agent 基础设施", "TypeScript", "知识库", "LLM 数据"],
+      "comment": "为 Agent 提供网页抓取与知识基础设施，并接入自有资料库 Alexandria；今日 +912 排第 3，较 12-31 的 +1,192 略回落但仍处头部。"
+    },
+    {
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 6665,
+      "delta": "160 stars today",
+      "rank": 4,
+      "tags": ["远程连接", "Go", "SSH", "MCP", "桌面应用"],
+      "comment": "将 SSH、SFTP、端口转发、VNC/RDP 与 AI 助手/MCP 集成到单一原生 Go 窗口（无 webview），今日新进第 4；远程连接与 Agent 入口合流是新看点。"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42314,
+      "delta": "37 stars today",
+      "rank": 5,
+      "tags": ["Rust", "本地大模型", "硬件适配", "模型选型", "命令行工具"],
+      "comment": "一条命令在数百个模型与供应商中筛选适配本机硬件可运行的方案，本期回归第 5 但日增仅 37 星，属长尾曝光席位。"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 28242,
+      "delta": "365 stars today",
+      "rank": 6,
+      "tags": ["多模态大模型", "Python", "语音交互", "端侧模型", "开源模型"],
+      "comment": "强调「边看、边听、边说，边思考与行动」的 omni 多模态模型，今日 +365 升至第 6，较 12-31 的 +208 明显放量。"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 56251,
+      "delta": "450 stars today",
+      "rank": 7,
+      "tags": ["AI 安全", "渗透测试", "TypeScript", "漏洞验证", "Agent"],
+      "comment": "面向 Web 应用与 API 的 AI 渗透测试 Agent，能读源码、定位攻击面并执行真实利用；今日 +450 排第 7，较 12-31 的 +178 明显回升。"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 43416,
+      "delta": "683 stars today",
+      "rank": 8,
+      "tags": ["OSINT", "Python", "身份关联", "安全研究", "开源情报"],
+      "comment": "按用户名跨约 3 万个站点聚合公开档案的开源情报工具，今日 +683 升至第 8 并列全榜增量第四，安全/情报线持续走强。"
+    },
+    {
+      "name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "stars": 12440,
+      "delta": "160 stars today",
+      "rank": 9,
+      "tags": ["漏洞扫描", "Go", "供应链安全", "OSV", "安全工具"],
+      "comment": "Google 开源的 Go 漏洞扫描器，基于 osv.dev 数据检查依赖风险；今日新进第 9，大厂安全基建重新进入榜单。"
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73453,
+      "delta": "168 stars today",
+      "rank": 10,
+      "tags": ["浏览器", "Rust", "独立实现", "Web 引擎", "基础设施"],
+      "comment": "完全独立实现的 Web 浏览器，今日新进第 10、日增 168 星；浏览器底层基建在年初持续获得关注。"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86412,
+      "delta": "244 stars today",
+      "rank": 11,
+      "tags": ["本地训练", "Python", "LLM 微调", "扩散模型", "GGUF"],
+      "comment": "支持本地运行与训练 LLM 及扩散模型，覆盖 GGUF/MLX/Qwen4/DeepSeek-V4.1/Gemma 4/FLUX；本期回归第 11，日增 244 星。"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars": 14516,
+      "delta": "225 stars today",
+      "rank": 12,
+      "tags": ["语音 Agent", "Python", "开源模型", "语音交互", "Hugging Face"],
+      "comment": "Hugging Face 提供的开源语音 Agent 构建框架，今日新进第 12、日增 225 星，语音交互链路与 omni 模型热度呼应。"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8965,
+      "delta": "313 stars today",
+      "rank": 13,
+      "tags": ["工作流编排", "Go", "后台任务", "Agent 基础设施", "持久化执行"],
+      "comment": "面向后台任务、AI Agent 与持久化工作流的编排引擎，留存第 13，日增从 12-31 的 22 星回升至 313 星。"
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": 5517,
+      "delta": "153 stars today",
+      "rank": 14,
+      "tags": ["Agent 技能评估", "Python", "质量门禁", "安全扫描", "CI 模板"],
+      "comment": "NVIDIA 开源的多层 Agent 技能与插件评测框架，覆盖质量门禁、安全扫描、语义重叠检测与真实 Agent 行为评估；本期回归第 14。"
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars": 56273,
+      "delta": "374 stars today",
+      "rank": 15,
+      "tags": ["React", "Next.js", "组件库", "前端", "动效"],
+      "comment": "面向 React/Next.js 的大型动效与交互组件库，明确「为人类和 AI Agent 构建」，今日新进第 15，日增 374 星为尾部最高。"
+    }
+  ]
+}
