@@ -1,0 +1,26 @@
+{
+  "title": "AI技术晨报｜2027-01-02",
+  "date": "2027-01-02",
+  "draft": false,
+  "category": "ai-tech-daily",
+  "chapters": [
+    "一、今日重大动态",
+    "二、模型 / Agent / AI平台动态",
+    "三、AI开发技术更新（Java AI、Python AI）",
+    "四、AI开发工具与效率工具",
+    "五、GitHub / Hacker News / 社区热点",
+    "六、今日值得收藏",
+    "七、今日技术趋势总结"
+  ],
+  "sources": [
+    "https://hol.org/blog/ajax-9b-weights",
+    "https://tech-ish.com/2027/01/01/pewdiepie-ajax-ai-model-free-download/",
+    "https://github.com/dkaraush/tinyasr",
+    "https://dkaraush.github.io/tinyasr/benchmark.html",
+    "https://news.lavx.hu/article/dkaraush-tinyasr-brings-on-device-speech-recognition-to-phones-desktops-and-browsers-2027-01-01",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13884"
+  ]
+}
